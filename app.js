@@ -28,11 +28,57 @@
   }
   function clamp(n, min, max) { return Math.max(min, Math.min(max, n)); }
 
+  /* ============================ 自定义词库 ============================
+     用户在「词库管理」里添加的词存在 localStorage，与 data.js 的内置词
+     按场景合并。自定义词还可以带出新场景，场景 tab 会一起出现。 */
+  var BANK_KEY = "fluently.custom.v1";
+
+  function normalizeCustom(c, i) {
+    c = c || {};
+    return {
+      id: String(c.id || ("c" + Date.now() + "_" + i)),
+      scene: String(c.scene == null ? "" : c.scene).trim(),
+      word: String(c.word == null ? "" : c.word).trim(),
+      phonetic: String(c.phonetic == null ? "" : c.phonetic).trim() || "/ /",
+      type: String(c.type == null ? "" : c.type).trim() || "NOUN",
+      meaning: String(c.meaning == null ? "" : c.meaning).trim() || "（未填写释义）",
+      example: String(c.example == null ? "" : c.example).trim(),
+      translation: String(c.translation == null ? "" : c.translation).trim()
+    };
+  }
+
+  function loadBank() {
+    try {
+      var arr = JSON.parse(localStorage.getItem(BANK_KEY) || "[]");
+      if (!Array.isArray(arr)) return [];
+      return arr.filter(function (c) {
+        return c && typeof c === "object" &&
+          String(c.word || "").trim() && String(c.example || "").trim();
+      }).map(normalizeCustom);
+    } catch (e) { return []; }
+  }
+
+  var BANK = loadBank();
+
+  function saveBank() {
+    try { localStorage.setItem(BANK_KEY, JSON.stringify(BANK)); }
+    catch (e) { toast("本地存储不可用，词库未能保存"); }
+  }
+
+  function allScenes() {
+    var keys = D.sceneKeys.slice();
+    BANK.forEach(function (c) {
+      if (c.scene && keys.indexOf(c.scene) === -1) keys.push(c.scene);
+    });
+    return keys;
+  }
+
   /* ============================ 状态 ============================ */
   var KEY = "fluently.state.v1";
+  var DEFAULT_SCENE = "S3 学术话题";
   var defaults = function () {
     return {
-      scene: "S3 学术话题",
+      scene: DEFAULT_SCENE,
       index: 0,
       showTranslation: true,
       rate: 0.9,
@@ -61,7 +107,7 @@
         if (saved[k] !== undefined && saved[k] !== null) base[k] = saved[k];
       });
       // 防止脏数据导致崩溃
-      if (!D.vocabulary[base.scene]) base.scene = D.sceneKeys[0];
+      if (allScenes().indexOf(base.scene) === -1) base.scene = DEFAULT_SCENE;
       if (!Array.isArray(base.conv.messages)) base.conv.messages = [];
       if (!Array.isArray(base.records)) base.records = [];
       if (!base.week || typeof base.week !== "object") base.week = {};
@@ -133,18 +179,28 @@
   }
 
   /* ============================ 词汇卡 ============================ */
-  function wordsOf(scene) { return D.vocabulary[scene] || []; }
+  function wordsOf(scene) {
+    var base = D.vocabulary[scene] ? D.vocabulary[scene].slice() : [];
+    var extra = BANK.filter(function (c) { return c.scene === scene; })
+      .map(function (c) { return [c.word, c.phonetic, c.type, c.meaning, c.example, c.translation]; });
+    return base.concat(extra);
+  }
   function currentWord() {
     var arr = wordsOf(S.scene);
     if (!arr.length) return null;
     var row = arr[clamp(S.index, 0, arr.length - 1)];
-    return { word: row[0], phonetic: row[1], type: row[2], meaning: row[3], example: row[4], translation: row[5] };
+    return {
+      word: row[0], phonetic: row[1], type: row[2], meaning: row[3],
+      example: row[4] || "", translation: row[5] || "", synonyms: row[6] || ""
+    };
   }
 
   function renderSceneTabs() {
-    var html = D.sceneKeys.map(function (key) {
+    var html = allScenes().map(function (key) {
+      var custom = D.sceneKeys.indexOf(key) === -1;
       return '<button type="button" role="tab" class="scene-tab' + (key === S.scene ? " is-active" : "") +
-        '" data-scene="' + esc(key) + '" aria-selected="' + (key === S.scene) + '">' + esc(key) + "</button>";
+        '" data-scene="' + esc(key) + '" aria-selected="' + (key === S.scene) + '"' +
+        (custom ? ' title="自建场景"' : "") + ">" + esc(key) + "</button>";
     }).join("");
     $("sceneTabs").innerHTML = html;
   }
@@ -159,17 +215,26 @@
     $("wordPhonetic").textContent = w.phonetic;
     $("wordType").textContent = w.type;
     $("wordMeaning").textContent = w.meaning;
-    $("wordExample").textContent = "“" + w.example + "”";
+    // 516 核心词表新增词没有英文例句：不显示空白，改提示 + 同义替换
+    var hasExample = !!String(w.example || "").trim();
+    $("wordExample").textContent = hasExample
+      ? "“" + w.example + "”"
+      : "本词来自 516 核心词表，暂无例句；先听发音、记同义替换，再跟读下方句子。";
+    $("wordExample").classList.toggle("is-empty", !hasExample);
     $("wordTranslation").textContent = w.translation;
-    $("wordTranslation").hidden = !S.showTranslation;
+    $("wordTranslation").hidden = !hasExample || !S.showTranslation;
+    $("toggleTrans").hidden = !hasExample;
     $("toggleTrans").querySelector("span").textContent = S.showTranslation ? "隐藏翻译" : "显示翻译";
+    $("speakExample").hidden = !hasExample;
+    $("synRow").hidden = !w.synonyms;
+    $("wordSynonyms").textContent = w.synonyms || "";
     $("draft").placeholder = '尝试用 “' + w.word + '” 说 2–3 句完整的话（也可以点麦克风语音输入）。';
     renderConversationMeta();
     renderSentences(true);
   }
 
   function setScene(key) {
-    if (!D.vocabulary[key]) return;
+    if (allScenes().indexOf(key) === -1) return;
     var changed = key !== S.scene;
     S.scene = key;
     S.index = 0;
@@ -453,7 +518,8 @@
     var w = currentWord();
     var list = [];
     var seen = {};
-    if (w) {
+    // 无例句的核心词不生成空跟读句，只保留固定句
+    if (w && String(w.example || "").trim()) {
       list.push({
         text: w.example,
         focus: w.word,
@@ -860,8 +926,167 @@
     toast("已退出登录，记录继续保存在本机");
   }
 
+  /* ============================ 词库管理 ============================ */
+  function openWordBank() {
+    closeModal();
+    $("wordModal").hidden = false;
+    renderBank();
+  }
+  function closeWordBank() { $("wordModal").hidden = true; }
+
+  function bankMsg(text, isError) {
+    var el = $("bankMsg");
+    el.textContent = text;
+    el.hidden = false;
+    el.style.color = isError ? "#b4553f" : "#4b6a4c";
+  }
+
+  function builtinCount() {
+    return D.sceneKeys.reduce(function (n, k) { return n + D.vocabulary[k].length; }, 0);
+  }
+
+  function renderBank() {
+    $("bankStat").textContent = "内置 " + builtinCount() + " 词 / " + D.sceneKeys.length +
+      " 个场景 · 自定义 " + BANK.length + " 词 · 当前场景共 " + wordsOf(S.scene).length + " 词";
+    $("customCount").textContent = BANK.length;
+    $("sceneOptions").innerHTML = allScenes().map(function (k) {
+      return '<option value="' + esc(k) + '"></option>';
+    }).join("");
+    $("nwScene").placeholder = "留空 = 当前场景（" + S.scene + "）";
+    renderCustomList();
+  }
+
+  function renderCustomList() {
+    if (!BANK.length) {
+      $("customList").innerHTML = '<p class="bank-empty">还没有自定义词。用上面的表单加一个，或批量导入。</p>';
+      return;
+    }
+    $("customList").innerHTML = BANK.map(function (c) {
+      return '<div class="custom-item"><div><strong>' + esc(c.word) + "</strong>" +
+        '<span class="custom-scene">' + esc(c.scene) + "</span>" +
+        "<p>" + esc(c.meaning) + " · " + esc(c.example) + "</p></div>" +
+        '<button class="icon-btn" type="button" data-del="' + esc(c.id) + '" aria-label="删除 ' + esc(c.word) + '">' +
+        '<svg class="ic"><use href="#i-trash"/></svg></button></div>';
+    }).join("");
+  }
+
+  function wordExists(scene, word) {
+    var low = word.toLowerCase();
+    return wordsOf(scene).some(function (r) { return String(r[0]).toLowerCase() === low; });
+  }
+
+  function addCustom(c) {
+    var rec = normalizeCustom(c, BANK.length);
+    if (!rec.word || !rec.example) return { ok: false, reason: "缺少单词或例句" };
+    rec.scene = rec.scene || S.scene;
+    if (wordExists(rec.scene, rec.word)) return { ok: false, reason: "该场景里已有 “" + rec.word + "”" };
+    BANK.push(rec);
+    return { ok: true, rec: rec };
+  }
+
+  function refreshAfterBank(preferScene, preferWord) {
+    var scenes = allScenes();
+    if (preferScene && scenes.indexOf(preferScene) !== -1) S.scene = preferScene;
+    if (scenes.indexOf(S.scene) === -1 || !wordsOf(S.scene).length) S.scene = DEFAULT_SCENE;
+    var arr = wordsOf(S.scene);
+    if (preferWord) {
+      var at = -1;
+      arr.forEach(function (r, i) { if (String(r[0]).toLowerCase() === preferWord.toLowerCase()) at = i; });
+      S.index = at >= 0 ? at : 0;
+    }
+    S.index = clamp(S.index, 0, Math.max(0, arr.length - 1));
+    S.sentenceIndex = 0;
+    save();
+    saveBank();
+    clearRecording();
+    renderSceneTabs();
+    renderWord();
+    renderBank();
+  }
+
+  function handleAddWord() {
+    var c = {
+      word: $("nwWord").value,
+      phonetic: $("nwPhonetic").value,
+      type: $("nwType").value,
+      meaning: $("nwMeaning").value,
+      example: $("nwExample").value,
+      translation: $("nwTranslation").value,
+      scene: $("nwScene").value
+    };
+    var r = addCustom(c);
+    if (!r.ok) { bankMsg("未添加：" + r.reason, true); return; }
+    ["nwWord", "nwPhonetic", "nwMeaning", "nwExample", "nwTranslation"].forEach(function (id) { $(id).value = ""; });
+    refreshAfterBank(r.rec.scene, r.rec.word);
+    bankMsg("已添加 “" + r.rec.word + "” 到「" + r.rec.scene + "」，现在就能练。", false);
+    toast("已加入词库：" + r.rec.word);
+  }
+
+  function parseBulk(text) {
+    var t = String(text || "").trim();
+    if (!t) return [];
+    if (t.charAt(0) === "[") {
+      try {
+        var arr = JSON.parse(t);
+        if (!Array.isArray(arr)) return [];
+        return arr.map(function (x) {
+          if (Array.isArray(x)) {
+            return { word: x[0], phonetic: x[1], type: x[2], meaning: x[3], example: x[4], translation: x[5], scene: x[6] };
+          }
+          return x || {};
+        });
+      } catch (e) { return []; }
+    }
+    return t.split(/\r?\n/).map(function (line) {
+      var s = line.trim();
+      if (!s || s.charAt(0) === "#") return null;
+      var p = line.split("|").map(function (x) { return x.trim(); });
+      return { word: p[0], meaning: p[1], example: p[2], translation: p[3], phonetic: p[4], type: p[5], scene: p[6] };
+    }).filter(Boolean);
+  }
+
+  function handleImport() {
+    var items = parseBulk($("bankBulk").value);
+    if (!items.length) { bankMsg("没有解析到内容：请检查格式（前 3 项必填），或粘贴 JSON 数组。", true); return; }
+    var ok = 0, skip = 0, last = null;
+    items.forEach(function (c) {
+      var r = addCustom(c);
+      if (r.ok) { ok++; last = r.rec; } else skip++;
+    });
+    refreshAfterBank(last ? last.scene : null, last ? last.word : null);
+    bankMsg("导入完成：新增 " + ok + " 条，跳过 " + skip + " 条（重复或缺少必填项）。", ok === 0);
+  }
+
+  function handleExport() {
+    if (!BANK.length) { bankMsg("还没有自定义词可导出。", true); return; }
+    $("bankBulk").value = BANK.map(function (c) {
+      return [c.word, c.meaning, c.example, c.translation, c.phonetic, c.type, c.scene].join(" | ");
+    }).join("\n");
+    try { $("bankBulk").focus(); $("bankBulk").select(); } catch (e) { /* 部分浏览器不支持自动选中 */ }
+    bankMsg("已生成 " + BANK.length + " 条备份文本，请复制保存到别处。", false);
+  }
+
+  function handleTemplate() {
+    $("bankBulk").value = [
+      "commute | 通勤 | I commute to work by train. | 我坐火车通勤。",
+      "landlord | 房东 | The landlord fixed the heating quickly. | 房东很快修好了暖气。 | /ˈlændlɔːd/ | NOUN | S1 住宿租房",
+      "# 每行一条：单词 | 释义 | 英文例句 | 例句翻译 | 音标 | 词性 | 场景（后 4 项可省略）"
+    ].join("\n");
+    bankMsg("模板已填入，改成你自己的词再点「导入」。", false);
+  }
+
+  function handleDelete(id) {
+    var idx = -1;
+    BANK.forEach(function (c, i) { if (c.id === id) idx = i; });
+    if (idx < 0) return;
+    var gone = BANK.splice(idx, 1)[0];
+    refreshAfterBank(null, null);
+    bankMsg("已删除 “" + gone.word + "”。如需恢复，可从备份文本重新导入。", false);
+  }
+
   /* ============================ 弹层 / 导航 ============================ */
   function openModal() {
+    closeWordBank();
     $("nameInput").value = S.name || "";
     $("goalInput").value = S.dailyGoal || 5;
     cloudMsg("");
@@ -883,9 +1108,9 @@
       if (btn) setScene(btn.dataset.scene);
     });
     $("speakWord").addEventListener("click", function () { var w = currentWord(); if (w) speak(w.word); });
-    $("speakExample").addEventListener("click", function () { var w = currentWord(); if (w) speak(w.example); });
+    $("speakExample").addEventListener("click", function () { var w = currentWord(); if (w) speak(w.example || w.word); });
     $("playScene").addEventListener("click", function () {
-      speakSequence(wordsOf(S.scene).map(function (row) { return row[4]; }));
+      speakSequence(wordsOf(S.scene).map(function (row) { return row[4]; }).filter(Boolean));
     });
     $("toggleTrans").addEventListener("click", function () {
       S.showTranslation = !S.showTranslation;
@@ -930,12 +1155,27 @@
       renderWeek();
     });
 
+    // 词库管理
+    $("openWordBank").addEventListener("click", openWordBank);
+    $("addWordBtn").addEventListener("click", handleAddWord);
+    $("importWordsBtn").addEventListener("click", handleImport);
+    $("exportWordsBtn").addEventListener("click", handleExport);
+    $("templateBtn").addEventListener("click", handleTemplate);
+    $("wordModal").addEventListener("click", function (e) {
+      if (e.target.hasAttribute("data-close-bank")) { closeWordBank(); return; }
+      var del = e.target.closest("[data-del]");
+      if (del) handleDelete(del.dataset.del);
+    });
+    $("wordModal").addEventListener("keydown", function (e) {
+      if (e.key === "Enter" && e.target.tagName === "INPUT") { e.preventDefault(); handleAddWord(); }
+    });
+
     // 弹层 / 账号
     $("avatarBtn").addEventListener("click", openModal);
     $("syncBadge").addEventListener("click", openModal);
     $("progressTab").addEventListener("click", function (e) { e.preventDefault(); openModal(); });
     $("modal").addEventListener("click", function (e) { if (e.target.hasAttribute("data-close")) closeModal(); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") { closeModal(); closeWordBank(); } });
     $("saveProfile").addEventListener("click", function () {
       var name = $("nameInput").value.trim().slice(0, 20) || "同学";
       var goal = clamp(parseInt($("goalInput").value, 10) || 5, 1, 30);

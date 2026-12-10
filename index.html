@@ -35,6 +35,8 @@
     <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></symbol>
   </svg>
 
   <header class="topbar">
@@ -85,7 +87,8 @@
             </div>
             <div class="head-tags">
               <span class="tag tag-green" id="sceneTag">S3 学术话题</span>
-              <span class="tag tag-grey" id="wordCounter">词汇 01 / 09</span>
+              <span class="tag tag-grey" id="wordCounter">词汇 01 / 18</span>
+              <button id="openWordBank" class="text-btn bank-open" type="button" title="添加、导入、备份自定义单词"><svg class="ic"><use href="#i-plus"/></svg><span>管理词库</span></button>
             </div>
           </div>
 
@@ -109,6 +112,11 @@
           <div class="example-box">
             <p class="example-en" id="wordExample"></p>
             <p class="example-zh" id="wordTranslation"></p>
+          </div>
+
+          <div class="syn-row" id="synRow" hidden>
+            <span class="syn-label">同义替换 / 考点</span>
+            <span class="syn-text" id="wordSynonyms"></span>
           </div>
 
           <div class="vocab-foot">
@@ -273,6 +281,53 @@
         <p class="modal-note" id="modalNote"></p>
       </div>
       <div class="modal-foot"><button id="saveProfile" class="btn btn-primary" type="button">保存设置</button></div>
+    </div>
+  </div>
+
+  <!-- 词库管理弹层：自定义词存 localStorage，随页面即时生效 -->
+  <div id="wordModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close-bank></div>
+    <div class="modal-panel modal-wide" role="dialog" aria-modal="true" aria-labelledby="wordModalTitle">
+      <div class="modal-head">
+        <h2 id="wordModalTitle">词库管理</h2>
+        <button class="icon-btn" type="button" data-close-bank aria-label="关闭"><svg class="ic"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="modal-body">
+        <p class="bank-stat" id="bankStat"></p>
+
+        <div class="bank-section">
+          <h3>添加一个单词</h3>
+          <div class="bank-form">
+            <label class="field"><span>单词 *</span><input id="nwWord" type="text" placeholder="例如 commute" autocomplete="off" /></label>
+            <label class="field"><span>音标</span><input id="nwPhonetic" type="text" placeholder="/kəˈmjuːt/" autocomplete="off" /></label>
+            <label class="field"><span>词性</span><input id="nwType" type="text" value="NOUN" placeholder="NOUN / VERB" autocomplete="off" /></label>
+            <label class="field"><span>中文释义</span><input id="nwMeaning" type="text" placeholder="通勤" autocomplete="off" /></label>
+            <label class="field field-wide"><span>英文例句 *</span><input id="nwExample" type="text" placeholder="I commute to work by train." autocomplete="off" /></label>
+            <label class="field field-wide"><span>例句翻译</span><input id="nwTranslation" type="text" placeholder="我坐火车通勤。" autocomplete="off" /></label>
+            <label class="field field-wide"><span>所属场景</span><input id="nwScene" type="text" list="sceneOptions" placeholder="留空 = 当前场景" autocomplete="off" /><datalist id="sceneOptions"></datalist></label>
+            <button id="addWordBtn" class="btn btn-primary" type="button"><svg class="ic"><use href="#i-plus"/></svg>添加到词库</button>
+          </div>
+        </div>
+
+        <div class="bank-section">
+          <h3>批量导入 / 导出</h3>
+          <p class="bank-hint">每行一条，用 <code>|</code> 分隔，顺序：<b>单词 | 释义 | 英文例句 | 例句翻译 | 音标 | 词性 | 场景</b>。前 3 项必填，后 4 项可省略；也支持直接粘贴 JSON 数组。<code>#</code> 开头的行为注释。</p>
+          <textarea id="bankBulk" class="bank-textarea" rows="4" placeholder="commute | 通勤 | I commute to work by train. | 我坐火车通勤。"></textarea>
+          <div class="btn-row bank-actions">
+            <button id="importWordsBtn" class="btn btn-ghost" type="button">导入</button>
+            <button id="exportWordsBtn" class="btn btn-ghost" type="button">导出备份</button>
+            <button id="templateBtn" class="btn btn-ghost" type="button">填入模板</button>
+          </div>
+          <p class="cloud-msg" id="bankMsg" hidden></p>
+        </div>
+
+        <div class="bank-section">
+          <h3>我添加的词 <span id="customCount" class="bank-count">0</span></h3>
+          <div id="customList" class="custom-list"></div>
+        </div>
+
+        <p class="modal-note">自定义词只保存在这台设备的浏览器里，不随账号同步。换设备或清理缓存前，请先点「导出备份」把文本复制保存；之后用「导入」即可恢复。</p>
+      </div>
     </div>
   </div>
 

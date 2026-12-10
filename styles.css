@@ -156,6 +156,10 @@ a { color: inherit; text-decoration: none; }
 .example-box { margin-top: 24px; border-radius: 16px; background: var(--panel); padding: 17px 20px; }
 .example-en { margin: 0; font-size: 14px; line-height: 1.7; color: #405247; }
 .example-zh { margin: 7px 0 0; font-size: 12px; color: #96978e; }
+.example-en.is-empty { font-size: 12.5px; line-height: 1.6; color: #9a9c92; font-style: italic; }
+.syn-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-top: 12px; }
+.syn-label { flex: none; border-radius: 5px; background: var(--gold-soft); color: #9a7a3c; padding: 4px 8px; font-size: 10px; font-weight: 700; letter-spacing: .04em; }
+.syn-text { font-size: 12.5px; line-height: 1.6; color: #5b6b5d; }
 .vocab-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-top: 22px; }
 .hint-line { display: flex; align-items: center; gap: 6px; font-size: 11px; color: #96978e; flex-wrap: wrap; }
 .hint-line .ic { width: 14px; height: 14px; }
@@ -316,3 +320,37 @@ a { color: inherit; text-decoration: none; }
   font-size: 12px; box-shadow: 0 10px 30px rgba(20,40,30,.22); max-width: min(90vw, 420px);
 }
 @media (max-width: 1023px) { .toast { bottom: 86px; } }
+
+/* ===================== 词库管理弹层 ===================== */
+.modal-wide { width: min(600px, 100%); }
+.bank-open { margin-top: 1px; }
+.bank-stat { margin: 0; font-size: 11px; line-height: 1.7; color: #7d8477; }
+.bank-section { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 16px; }
+.bank-section h3 { margin: 0 0 12px; font-size: 13px; font-weight: 600; color: var(--ink-strong); }
+.bank-form { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+.bank-form .field { margin-bottom: 10px; }
+.bank-form .field-wide { grid-column: 1 / -1; }
+.bank-form .btn { grid-column: 1 / -1; margin-top: 4px; }
+.bank-hint { margin: 0 0 10px; font-size: 11px; line-height: 1.75; color: #8a8f84; }
+.bank-hint code { background: #f0f2ea; padding: 1px 5px; border-radius: 4px; color: #4a5c4d; }
+.bank-textarea {
+  width: 100%; resize: vertical; min-height: 76px; border: 1px solid #e2e4dc;
+  border-radius: 10px; background: #fafbf7; padding: 10px 12px;
+  font-size: 12px; line-height: 1.6; color: #39493d; outline: none;
+}
+.bank-textarea:focus { border-color: #7f9273; }
+.bank-actions { margin-top: 10px; }
+.bank-count { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: var(--green-soft); color: #5b6f5c; font-size: 10px; }
+.custom-list { max-height: 200px; overflow-y: auto; border: 1px solid #eceee6; border-radius: 12px; }
+.custom-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #f0f1eb; }
+.custom-item:last-child { border-bottom: none; }
+.custom-item strong { font-size: 12px; color: #35493b; }
+.custom-item p { margin: 2px 0 0; font-size: 10px; color: #94988e; line-height: 1.5; }
+.custom-item .icon-btn { flex: 0 0 auto; color: #b0a99c; }
+.custom-item .icon-btn:hover { background: #fbefea; color: var(--danger); }
+.custom-scene { margin-left: 8px; font-size: 10px; color: #7f9273; }
+.bank-empty { margin: 0; padding: 18px 12px; font-size: 11px; color: #a0a198; text-align: center; }
+@media (max-width: 560px) {
+  .bank-form { grid-template-columns: 1fr; }
+  .bank-actions .btn { flex: 1; }
+}

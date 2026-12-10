@@ -1,0 +1,4651 @@
+{
+ "source": "雅思听力核心词汇清单_520词_6.5分冲刺.pdf",
+ "note": "PDF 末尾标注总词条数 516；标题 520 为约数。字段为 PDF 原始 7 列。",
+ "total": 516,
+ "rows": [
+  {
+   "num": "1",
+   "scene": "S1 住宿租房",
+   "word": "accommodation",
+   "phonetic": "/əˌkɒməˈdeɪʃn/",
+   "type": "n.",
+   "meaning": "住宿；住处",
+   "syn": "housing / residence / lodging"
+  },
+  {
+   "num": "2",
+   "scene": "S1 住宿租房",
+   "word": "rent",
+   "phonetic": "/rent/",
+   "type": "n./v.",
+   "meaning": "租金；租用",
+   "syn": "lease / hire / rental fee"
+  },
+  {
+   "num": "3",
+   "scene": "S1 住宿租房",
+   "word": "deposit",
+   "phonetic": "/dɪˈpɒzɪt/",
+   "type": "n.",
+   "meaning": "押金；定金",
+   "syn": "security deposit / advance payment"
+  },
+  {
+   "num": "4",
+   "scene": "S1 住宿租房",
+   "word": "landlord",
+   "phonetic": "/ˈlændlɔːd/",
+   "type": "n.",
+   "meaning": "房东",
+   "syn": "property owner / lessor"
+  },
+  {
+   "num": "5",
+   "scene": "S1 住宿租房",
+   "word": "tenant",
+   "phonetic": "/ˈtenənt/",
+   "type": "n.",
+   "meaning": "房客；租户",
+   "syn": "occupant / renter / leaseholder"
+  },
+  {
+   "num": "6",
+   "scene": "S1 住宿租房",
+   "word": "furnished",
+   "phonetic": "/ˈfɜːnɪʃt/",
+   "type": "adj.",
+   "meaning": "带家具的",
+   "syn": "equipped / fully furnished"
+  },
+  {
+   "num": "7",
+   "scene": "S1 住宿租房",
+   "word": "unfurnished",
+   "phonetic": "/ʌnˈfɜːnɪʃt/",
+   "type": "adj.",
+   "meaning": "不带家具的",
+   "syn": "bare / without furniture"
+  },
+  {
+   "num": "8",
+   "scene": "S1 住宿租房",
+   "word": "utilities",
+   "phonetic": "/juːˈtɪlətiz/",
+   "type": "n.",
+   "meaning": "水电煤等公共设施费",
+   "syn": "bills / services / utility charges"
+  },
+  {
+   "num": "9",
+   "scene": "S1 住宿租房",
+   "word": "lease",
+   "phonetic": "/liːs/",
+   "type": "n./v.",
+   "meaning": "租约；租契",
+   "syn": "contract / tenancy agreement"
+  },
+  {
+   "num": "10",
+   "scene": "S1 住宿租房",
+   "word": "suburb",
+   "phonetic": "/ˈsʌbɜːb/",
+   "type": "n.",
+   "meaning": "郊区",
+   "syn": "outskirts / residential area"
+  },
+  {
+   "num": "11",
+   "scene": "S1 住宿租房",
+   "word": "campus",
+   "phonetic": "/ˈkæmpəs/",
+   "type": "n.",
+   "meaning": "校园",
+   "syn": "university grounds / college site"
+  },
+  {
+   "num": "12",
+   "scene": "S1 住宿租房",
+   "word": "hall of residence",
+   "phonetic": "/hɔːl əv ˈrezɪdəns/",
+   "type": "n.",
+   "meaning": "学生宿舍楼",
+   "syn": "dormitory / dorm / student hostel"
+  },
+  {
+   "num": "13",
+   "scene": "S1 住宿租房",
+   "word": "flatmate",
+   "phonetic": "/ˈflætmeɪt/",
+   "type": "n.",
+   "meaning": "合租室友",
+   "syn": "housemate / roommate"
+  },
+  {
+   "num": "14",
+   "scene": "S1 住宿租房",
+   "word": "shared",
+   "phonetic": "/ʃeərd/",
+   "type": "adj.",
+   "meaning": "共用的；合租的",
+   "syn": "communal / joint"
+  },
+  {
+   "num": "15",
+   "scene": "S1 住宿租房",
+   "word": "en-suite",
+   "phonetic": "/ˌɒn ˈswiːt/",
+   "type": "adj.",
+   "meaning": "带独立卫浴的",
+   "syn": "with private bathroom"
+  },
+  {
+   "num": "16",
+   "scene": "S1 住宿租房",
+   "word": "facility",
+   "phonetic": "/fəˈsɪləti/",
+   "type": "n.",
+   "meaning": "设施",
+   "syn": "amenity / equipment / provision"
+  },
+  {
+   "num": "17",
+   "scene": "S1 住宿租房",
+   "word": "available",
+   "phonetic": "/əˈveɪləbl/",
+   "type": "adj.",
+   "meaning": "可用的；可获得的",
+   "syn": "vacant / free / on offer"
+  },
+  {
+   "num": "18",
+   "scene": "S1 住宿租房",
+   "word": "vacant",
+   "phonetic": "/ˈveɪkənt/",
+   "type": "adj.",
+   "meaning": "空置的；无人住的",
+   "syn": "empty / unoccupied / available"
+  },
+  {
+   "num": "19",
+   "scene": "S1 住宿租房",
+   "word": "neighbourhood",
+   "phonetic": "/ˈneɪbəhʊd/",
+   "type": "n.",
+   "meaning": "街区；附近地区",
+   "syn": "area / locality / vicinity"
+  },
+  {
+   "num": "20",
+   "scene": "S1 住宿租房",
+   "word": "postcode",
+   "phonetic": "/ˈpəʊstkəʊd/",
+   "type": "n.",
+   "meaning": "邮政编码",
+   "syn": "zip code"
+  },
+  {
+   "num": "21",
+   "scene": "S1 住宿租房",
+   "word": "square metre",
+   "phonetic": "/skweə ˈmiːtə/",
+   "type": "n.",
+   "meaning": "平方米",
+   "syn": "sq m"
+  },
+  {
+   "num": "22",
+   "scene": "S1 住宿租房",
+   "word": "carpet",
+   "phonetic": "/ˈkɑːpɪt/",
+   "type": "n.",
+   "meaning": "地毯",
+   "syn": "rug / floor covering"
+  },
+  {
+   "num": "23",
+   "scene": "S1 住宿租房",
+   "word": "curtain",
+   "phonetic": "/ˈkɜːtn/",
+   "type": "n.",
+   "meaning": "窗帘",
+   "syn": "drape / blind"
+  },
+  {
+   "num": "24",
+   "scene": "S1 住宿租房",
+   "word": "mattress",
+   "phonetic": "/ˈmætrəs/",
+   "type": "n.",
+   "meaning": "床垫",
+   "syn": "bed padding"
+  },
+  {
+   "num": "25",
+   "scene": "S1 住宿租房",
+   "word": "wardrobe",
+   "phonetic": "/ˈwɔːdrəʊb/",
+   "type": "n.",
+   "meaning": "衣柜",
+   "syn": "closet / cupboard"
+  },
+  {
+   "num": "26",
+   "scene": "S1 住宿租房",
+   "word": "kettle",
+   "phonetic": "/ˈketl/",
+   "type": "n.",
+   "meaning": "电水壶",
+   "syn": "water boiler"
+  },
+  {
+   "num": "27",
+   "scene": "S1 住宿租房",
+   "word": "microwave",
+   "phonetic": "/ˈmaɪkrəweɪv/",
+   "type": "n.",
+   "meaning": "微波炉",
+   "syn": "oven / cooker"
+  },
+  {
+   "num": "28",
+   "scene": "S1 住宿租房",
+   "word": "laundry",
+   "phonetic": "/ˈlɔːndri/",
+   "type": "n.",
+   "meaning": "洗衣房；洗衣",
+   "syn": "washing room / launderette"
+  },
+  {
+   "num": "29",
+   "scene": "S1 住宿租房",
+   "word": "basement",
+   "phonetic": "/ˈbeɪsmənt/",
+   "type": "n.",
+   "meaning": "地下室",
+   "syn": "cellar / underground floor"
+  },
+  {
+   "num": "30",
+   "scene": "S1 住宿租房",
+   "word": "lobby",
+   "phonetic": "/ˈlɒbi/",
+   "type": "n.",
+   "meaning": "大堂；门厅",
+   "syn": "foyer / entrance hall"
+  },
+  {
+   "num": "31",
+   "scene": "S1 住宿租房",
+   "word": "corridor",
+   "phonetic": "/ˈkɒrɪdɔː/",
+   "type": "n.",
+   "meaning": "走廊",
+   "syn": "hallway / passage"
+  },
+  {
+   "num": "32",
+   "scene": "S1 住宿租房",
+   "word": "storage",
+   "phonetic": "/ˈstɔːrɪdʒ/",
+   "type": "n.",
+   "meaning": "储藏；储藏空间",
+   "syn": "store room / keeping"
+  },
+  {
+   "num": "33",
+   "scene": "S1 住宿租房",
+   "word": "heating",
+   "phonetic": "/ˈhiːtɪŋ/",
+   "type": "n.",
+   "meaning": "供暖系统",
+   "syn": "central heating / radiator"
+  },
+  {
+   "num": "34",
+   "scene": "S1 住宿租房",
+   "word": "noise",
+   "phonetic": "/nɔɪz/",
+   "type": "n.",
+   "meaning": "噪音",
+   "syn": "sound / disturbance / din"
+  },
+  {
+   "num": "35",
+   "scene": "S1 住宿租房",
+   "word": "contract",
+   "phonetic": "/ˈkɒntrækt/",
+   "type": "n.",
+   "meaning": "合同",
+   "syn": "agreement / deed"
+  },
+  {
+   "num": "36",
+   "scene": "S1 住宿租房",
+   "word": "expire",
+   "phonetic": "/ɪkˈspaɪə/",
+   "type": "v.",
+   "meaning": "到期",
+   "syn": "run out / end / terminate"
+  },
+  {
+   "num": "37",
+   "scene": "S1 住宿租房",
+   "word": "renew",
+   "phonetic": "/rɪˈnjuː/",
+   "type": "v.",
+   "meaning": "续订；延长",
+   "syn": "extend / prolong"
+  },
+  {
+   "num": "38",
+   "scene": "S1 住宿租房",
+   "word": "notice",
+   "phonetic": "/ˈnəʊtɪs/",
+   "type": "n./v.",
+   "meaning": "通知；提前告知期",
+   "syn": "notification / advance warning"
+  },
+  {
+   "num": "39",
+   "scene": "S1 住宿租房",
+   "word": "application form",
+   "phonetic": "/ˌæplɪˈkeɪʃn fɔːm/",
+   "type": "n.",
+   "meaning": "申请表",
+   "syn": "form / request sheet"
+  },
+  {
+   "num": "40",
+   "scene": "S1 住宿租房",
+   "word": "reference",
+   "phonetic": "/ˈrefrəns/",
+   "type": "n.",
+   "meaning": "推荐信；证明人",
+   "syn": "recommendation / testimonial"
+  },
+  {
+   "num": "41",
+   "scene": "S1 住宿租房",
+   "word": "insurance",
+   "phonetic": "/ɪnˈʃʊərəns/",
+   "type": "n.",
+   "meaning": "保险",
+   "syn": "cover / policy"
+  },
+  {
+   "num": "42",
+   "scene": "S1 住宿租房",
+   "word": "emergency",
+   "phonetic": "/iˈmɜːdʒənsi/",
+   "type": "n.",
+   "meaning": "紧急情况",
+   "syn": "crisis / urgent case"
+  },
+  {
+   "num": "43",
+   "scene": "S1 报名登记",
+   "word": "surname",
+   "phonetic": "/ˈsɜːneɪm/",
+   "type": "n.",
+   "meaning": "姓",
+   "syn": "family name / last name"
+  },
+  {
+   "num": "44",
+   "scene": "S1 报名登记",
+   "word": "forename",
+   "phonetic": "/ˈfɔːneɪm/",
+   "type": "n.",
+   "meaning": "名",
+   "syn": "first name / given name"
+  },
+  {
+   "num": "45",
+   "scene": "S1 报名登记",
+   "word": "initial",
+   "phonetic": "/ɪˈnɪʃl/",
+   "type": "n.",
+   "meaning": "姓名的首字母",
+   "syn": "first letter"
+  },
+  {
+   "num": "46",
+   "scene": "S1 报名登记",
+   "word": "nationality",
+   "phonetic": "/ˌnæʃəˈnæləti/",
+   "type": "n.",
+   "meaning": "国籍",
+   "syn": "citizenship / country of origin"
+  },
+  {
+   "num": "47",
+   "scene": "S1 报名登记",
+   "word": "occupation",
+   "phonetic": "/ˌɒkjuˈpeɪʃn/",
+   "type": "n.",
+   "meaning": "职业",
+   "syn": "job / profession / career"
+  },
+  {
+   "num": "48",
+   "scene": "S1 报名登记",
+   "word": "date of birth",
+   "phonetic": "/deɪt əv bɜːθ/",
+   "type": "n.",
+   "meaning": "出生日期",
+   "syn": "DOB / birthday"
+  },
+  {
+   "num": "49",
+   "scene": "S1 报名登记",
+   "word": "gender",
+   "phonetic": "/ˈdʒendə/",
+   "type": "n.",
+   "meaning": "性别",
+   "syn": "sex"
+  },
+  {
+   "num": "50",
+   "scene": "S1 报名登记",
+   "word": "marital status",
+   "phonetic": "/ˈmærɪtl ˈsteɪtəs/",
+   "type": "n.",
+   "meaning": "婚姻状况",
+   "syn": "single/married status"
+  },
+  {
+   "num": "51",
+   "scene": "S1 报名登记",
+   "word": "signature",
+   "phonetic": "/ˈsɪɡnətʃə/",
+   "type": "n.",
+   "meaning": "签名",
+   "syn": "autograph / signed name"
+  },
+  {
+   "num": "52",
+   "scene": "S1 报名登记",
+   "word": "valid",
+   "phonetic": "/ˈvælɪd/",
+   "type": "adj.",
+   "meaning": "有效的",
+   "syn": "legitimate / in force"
+  },
+  {
+   "num": "53",
+   "scene": "S1 报名登记",
+   "word": "expiry date",
+   "phonetic": "/ɪkˈspaɪəri deɪt/",
+   "type": "n.",
+   "meaning": "有效期限",
+   "syn": "date of expiry / use-by date"
+  },
+  {
+   "num": "54",
+   "scene": "S1 报名登记",
+   "word": "document",
+   "phonetic": "/ˈdɒkjumənt/",
+   "type": "n.",
+   "meaning": "文件；证件",
+   "syn": "paper / certificate / record"
+  },
+  {
+   "num": "55",
+   "scene": "S1 报名登记",
+   "word": "passport",
+   "phonetic": "/ˈpɑːspɔːt/",
+   "type": "n.",
+   "meaning": "护照",
+   "syn": "travel document / ID"
+  },
+  {
+   "num": "56",
+   "scene": "S1 报名登记",
+   "word": "visa",
+   "phonetic": "/ˈviːzə/",
+   "type": "n.",
+   "meaning": "签证",
+   "syn": "entry permit"
+  },
+  {
+   "num": "57",
+   "scene": "S1 报名登记",
+   "word": "tuition",
+   "phonetic": "/tjuˈɪʃn/",
+   "type": "n.",
+   "meaning": "学费；教学",
+   "syn": "tuition fee / course fee"
+  },
+  {
+   "num": "58",
+   "scene": "S1 报名登记",
+   "word": "fee",
+   "phonetic": "/fiː/",
+   "type": "n.",
+   "meaning": "费用",
+   "syn": "charge / cost / payment"
+  },
+  {
+   "num": "59",
+   "scene": "S1 报名登记",
+   "word": "scholarship",
+   "phonetic": "/ˈskɒləʃɪp/",
+   "type": "n.",
+   "meaning": "奖学金",
+   "syn": "grant / bursary / award"
+  },
+  {
+   "num": "60",
+   "scene": "S1 报名登记",
+   "word": "enrol",
+   "phonetic": "/ɪnˈrəʊl/",
+   "type": "v.",
+   "meaning": "注册；报名",
+   "syn": "register / sign up / matriculate"
+  },
+  {
+   "num": "61",
+   "scene": "S1 报名登记",
+   "word": "registration",
+   "phonetic": "/ˌredʒɪˈstreɪʃn/",
+   "type": "n.",
+   "meaning": "登记；注册",
+   "syn": "enrolment / sign-up"
+  },
+  {
+   "num": "62",
+   "scene": "S1 报名登记",
+   "word": "deadline",
+   "phonetic": "/ˈdedlaɪn/",
+   "type": "n.",
+   "meaning": "截止日期",
+   "syn": "cut-off date / due date"
+  },
+  {
+   "num": "63",
+   "scene": "S1 报名登记",
+   "word": "appointment",
+   "phonetic": "/əˈpɔɪntmənt/",
+   "type": "n.",
+   "meaning": "预约",
+   "syn": "booking / meeting / slot"
+  },
+  {
+   "num": "64",
+   "scene": "S1 报名登记",
+   "word": "schedule",
+   "phonetic": "/ˈʃedjuːl/",
+   "type": "n./v.",
+   "meaning": "日程安排；时间表",
+   "syn": "timetable / plan / arrange"
+  },
+  {
+   "num": "65",
+   "scene": "S1 报名登记",
+   "word": "confirm",
+   "phonetic": "/kənˈfɜːm/",
+   "type": "v.",
+   "meaning": "确认",
+   "syn": "verify / validate / check"
+  },
+  {
+   "num": "66",
+   "scene": "S1 报名登记",
+   "word": "cancel",
+   "phonetic": "/ˈkænsl/",
+   "type": "v.",
+   "meaning": "取消",
+   "syn": "call off / annul"
+  },
+  {
+   "num": "67",
+   "scene": "S1 报名登记",
+   "word": "reschedule",
+   "phonetic": "/ˌriːˈʃedjuːl/",
+   "type": "v.",
+   "meaning": "改期",
+   "syn": "rearrange / postpone"
+  },
+  {
+   "num": "68",
+   "scene": "S1 报名登记",
+   "word": "postpone",
+   "phonetic": "/pəˈspəʊn/",
+   "type": "v.",
+   "meaning": "推迟",
+   "syn": "delay / put off / defer"
+  },
+  {
+   "num": "69",
+   "scene": "S1 报名登记",
+   "word": "refund",
+   "phonetic": "/ˈriːfʌnd/",
+   "type": "n./v.",
+   "meaning": "退款",
+   "syn": "reimbursement / money back"
+  },
+  {
+   "num": "70",
+   "scene": "S1 报名登记",
+   "word": "receipt",
+   "phonetic": "/rɪˈsiːt/",
+   "type": "n.",
+   "meaning": "收据",
+   "syn": "proof of purchase / invoice"
+  },
+  {
+   "num": "71",
+   "scene": "S1 报名登记",
+   "word": "survey",
+   "phonetic": "/ˈsɜːveɪ/",
+   "type": "n./v.",
+   "meaning": "调查；问卷",
+   "syn": "questionnaire / poll / study"
+  },
+  {
+   "num": "72",
+   "scene": "S1 报名登记",
+   "word": "questionnaire",
+   "phonetic": "/ˌkwestʃəˈneə/",
+   "type": "n.",
+   "meaning": "问卷",
+   "syn": "survey form / form"
+  },
+  {
+   "num": "73",
+   "scene": "S1 报名登记",
+   "word": "participant",
+   "phonetic": "/pɑːˈtɪsɪpənt/",
+   "type": "n.",
+   "meaning": "参与者",
+   "syn": "volunteer / subject / attendee"
+  },
+  {
+   "num": "74",
+   "scene": "S1 报名登记",
+   "word": "volunteer",
+   "phonetic": "/ˌvɒlənˈtɪə/",
+   "type": "n./v.",
+   "meaning": "志愿者",
+   "syn": "unpaid helper / offer"
+  },
+  {
+   "num": "75",
+   "scene": "S1 报名登记",
+   "word": "membership",
+   "phonetic": "/ˈmembəʃɪp/",
+   "type": "n.",
+   "meaning": "会员资格",
+   "syn": "subscription / affiliation"
+  },
+  {
+   "num": "76",
+   "scene": "S1 报名登记",
+   "word": "annual",
+   "phonetic": "/ˈænjuəl/",
+   "type": "adj.",
+   "meaning": "每年的；年度的",
+   "syn": "yearly / per year"
+  },
+  {
+   "num": "77",
+   "scene": "S1 报名登记",
+   "word": "monthly",
+   "phonetic": "/ˈmʌnθli/",
+   "type": "adj.",
+   "meaning": "每月的",
+   "syn": "per month"
+  },
+  {
+   "num": "78",
+   "scene": "S1 报名登记",
+   "word": "installment",
+   "phonetic": "/ɪnˈstɔːlmənt/",
+   "type": "n.",
+   "meaning": "分期付款中的一期",
+   "syn": "part payment /分期"
+  },
+  {
+   "num": "79",
+   "scene": "S1 报名登记",
+   "word": "discount",
+   "phonetic": "/ˈdɪskaʊnt/",
+   "type": "n.",
+   "meaning": "折扣",
+   "syn": "reduction / concession / cut price"
+  },
+  {
+   "num": "80",
+   "scene": "S1 报名登记",
+   "word": "allowance",
+   "phonetic": "/əˈlaʊəns/",
+   "type": "n.",
+   "meaning": "津贴；限额",
+   "syn": "stipend / grant / quota"
+  },
+  {
+   "num": "81",
+   "scene": "S1 报名登记",
+   "word": "ground floor",
+   "phonetic": "/graʊnd flɔː/",
+   "type": "n.",
+   "meaning": "一楼（英式，即地面层）",
+   "syn": "first floor (US)"
+  },
+  {
+   "num": "82",
+   "scene": "S1 报名登记",
+   "word": "lift",
+   "phonetic": "/lɪft/",
+   "type": "n.",
+   "meaning": "电梯",
+   "syn": "elevator"
+  },
+  {
+   "num": "83",
+   "scene": "S1 报名登记",
+   "word": "entrance",
+   "phonetic": "/ˈentrəns/",
+   "type": "n.",
+   "meaning": "入口",
+   "syn": "entry / doorway / access"
+  },
+  {
+   "num": "84",
+   "scene": "S1 报名登记",
+   "word": "reception",
+   "phonetic": "/rɪˈsepʃn/",
+   "type": "n.",
+   "meaning": "接待处",
+   "syn": "front desk / lobby desk"
+  },
+  {
+   "num": "85",
+   "scene": "S1 医疗健康",
+   "word": "clinic",
+   "phonetic": "/ˈklɪnɪk/",
+   "type": "n.",
+   "meaning": "诊所；门诊部",
+   "syn": "medical centre / surgery"
+  },
+  {
+   "num": "86",
+   "scene": "S1 医疗健康",
+   "word": "symptom",
+   "phonetic": "/ˈsɪmptəm/",
+   "type": "n.",
+   "meaning": "症状",
+   "syn": "sign / indication"
+  },
+  {
+   "num": "87",
+   "scene": "S1 医疗健康",
+   "word": "prescription",
+   "phonetic": "/prɪˈskrɪpʃn/",
+   "type": "n.",
+   "meaning": "处方",
+   "syn": "script / medication order"
+  },
+  {
+   "num": "88",
+   "scene": "S1 医疗健康",
+   "word": "pharmacy",
+   "phonetic": "/ˈfɑːməsi/",
+   "type": "n.",
+   "meaning": "药房",
+   "syn": "chemist / drugstore"
+  },
+  {
+   "num": "89",
+   "scene": "S1 医疗健康",
+   "word": "appointment",
+   "phonetic": "/əˈpɔɪntmənt/",
+   "type": "n.",
+   "meaning": "预约就诊",
+   "syn": "booking / consultation slot"
+  },
+  {
+   "num": "90",
+   "scene": "S1 医疗健康",
+   "word": "dentist",
+   "phonetic": "/ˈdentɪst/",
+   "type": "n.",
+   "meaning": "牙医",
+   "syn": "dental surgeon"
+  },
+  {
+   "num": "91",
+   "scene": "S1 医疗健康",
+   "word": "insurance card",
+   "phonetic": "/ɪnˈʃʊərəns kɑːd/",
+   "type": "n.",
+   "meaning": "医保卡",
+   "syn": "health card / medical card"
+  },
+  {
+   "num": "92",
+   "scene": "S1 医疗健康",
+   "word": "allergic",
+   "phonetic": "/əˈlɜːdʒɪk/",
+   "type": "adj.",
+   "meaning": "过敏的",
+   "syn": "sensitive to / reactive"
+  },
+  {
+   "num": "93",
+   "scene": "S1 医疗健康",
+   "word": "injury",
+   "phonetic": "/ˈɪndʒəri/",
+   "type": "n.",
+   "meaning": "受伤；损伤",
+   "syn": "wound / harm / damage"
+  },
+  {
+   "num": "94",
+   "scene": "S1 医疗健康",
+   "word": "fracture",
+   "phonetic": "/ˈfræktʃə/",
+   "type": "n./v.",
+   "meaning": "骨折",
+   "syn": "break / crack"
+  },
+  {
+   "num": "95",
+   "scene": "S1 医疗健康",
+   "word": "treatment",
+   "phonetic": "/ˈtriːtmənt/",
+   "type": "n.",
+   "meaning": "治疗",
+   "syn": "therapy / care / cure"
+  },
+  {
+   "num": "96",
+   "scene": "S1 医疗健康",
+   "word": "therapy",
+   "phonetic": "/ˈθerəpi/",
+   "type": "n.",
+   "meaning": "疗法",
+   "syn": "treatment / rehabilitation"
+  },
+  {
+   "num": "97",
+   "scene": "S1 医疗健康",
+   "word": "diet",
+   "phonetic": "/ˈdaɪət/",
+   "type": "n.",
+   "meaning": "饮食；节食",
+   "syn": "nutrition / eating plan"
+  },
+  {
+   "num": "98",
+   "scene": "S1 医疗健康",
+   "word": "nutrition",
+   "phonetic": "/njuˈtrɪʃn/",
+   "type": "n.",
+   "meaning": "营养",
+   "syn": "nourishment / diet"
+  },
+  {
+   "num": "99",
+   "scene": "S1 医疗健康",
+   "word": "exercise",
+   "phonetic": "/ˈeksəsaɪz/",
+   "type": "n./v.",
+   "meaning": "锻炼",
+   "syn": "workout / physical activity"
+  },
+  {
+   "num": "100",
+   "scene": "S1 医疗健康",
+   "word": "stress",
+   "phonetic": "/stres/",
+   "type": "n.",
+   "meaning": "压力",
+   "syn": "pressure / tension / strain"
+  },
+  {
+   "num": "101",
+   "scene": "S1 医疗健康",
+   "word": "counsellor",
+   "phonetic": "/ˈkaʊnsələ/",
+   "type": "n.",
+   "meaning": "辅导员；咨询师",
+   "syn": "advisor / therapist"
+  },
+  {
+   "num": "102",
+   "scene": "S1 医疗健康",
+   "word": "first aid",
+   "phonetic": "/ˌfɜːst ˈeɪd/",
+   "type": "n.",
+   "meaning": "急救",
+   "syn": "emergency treatment"
+  },
+  {
+   "num": "103",
+   "scene": "S1 医疗健康",
+   "word": "vaccination",
+   "phonetic": "/ˌvæksɪˈneɪʃn/",
+   "type": "n.",
+   "meaning": "疫苗接种",
+   "syn": "immunisation / jab / shot"
+  },
+  {
+   "num": "104",
+   "scene": "S1 医疗健康",
+   "word": "dose",
+   "phonetic": "/dəʊs/",
+   "type": "n.",
+   "meaning": "剂量",
+   "syn": "amount / dosage"
+  },
+  {
+   "num": "105",
+   "scene": "S1 医疗健康",
+   "word": "infection",
+   "phonetic": "/ɪnˈfekʃn/",
+   "type": "n.",
+   "meaning": "感染",
+   "syn": "contagion / disease"
+  },
+  {
+   "num": "106",
+   "scene": "S1 医疗健康",
+   "word": "chronic",
+   "phonetic": "/ˈkrɒnɪk/",
+   "type": "adj.",
+   "meaning": "慢性的",
+   "syn": "long-term / persistent"
+  },
+  {
+   "num": "107",
+   "scene": "S1 医疗健康",
+   "word": "recover",
+   "phonetic": "/rɪˈkʌvə/",
+   "type": "v.",
+   "meaning": "康复；恢复",
+   "syn": "get better / heal / recuperate"
+  },
+  {
+   "num": "108",
+   "scene": "S1 医疗健康",
+   "word": "referral",
+   "phonetic": "/rɪˈfɜːrəl/",
+   "type": "n.",
+   "meaning": "转诊；转介",
+   "syn": "transfer / recommendation"
+  },
+  {
+   "num": "109",
+   "scene": "S1 医疗健康",
+   "word": "specialist",
+   "phonetic": "/ˈspeʃəlɪst/",
+   "type": "n.",
+   "meaning": "专科医生；专家",
+   "syn": "expert / consultant"
+  },
+  {
+   "num": "110",
+   "scene": "S1 医疗健康",
+   "word": "surgery",
+   "phonetic": "/ˈsɜːdʒəri/",
+   "type": "n.",
+   "meaning": "手术；诊所（英）",
+   "syn": "operation / doctor's office"
+  },
+  {
+   "num": "111",
+   "scene": "S1 医疗健康",
+   "word": "ward",
+   "phonetic": "/wɔːd/",
+   "type": "n.",
+   "meaning": "病房",
+   "syn": "hospital room / unit"
+  },
+  {
+   "num": "112",
+   "scene": "S1 医疗健康",
+   "word": "wheelchair",
+   "phonetic": "/ˈwiːltʃeə/",
+   "type": "n.",
+   "meaning": "轮椅",
+   "syn": "mobility chair"
+  },
+  {
+   "num": "113",
+   "scene": "S1 旅行交通",
+   "word": "itinerary",
+   "phonetic": "/aɪˈtɪnərəri/",
+   "type": "n.",
+   "meaning": "行程；旅行计划",
+   "syn": "travel plan / schedule / route"
+  },
+  {
+   "num": "114",
+   "scene": "S1 旅行交通",
+   "word": "destination",
+   "phonetic": "/ˌdestɪˈneɪʃn/",
+   "type": "n.",
+   "meaning": "目的地",
+   "syn": "end point / target place"
+  },
+  {
+   "num": "115",
+   "scene": "S1 旅行交通",
+   "word": "departure",
+   "phonetic": "/dɪˈpɑːtʃə/",
+   "type": "n.",
+   "meaning": "出发；离站",
+   "syn": "leaving / take-off / outward journey"
+  },
+  {
+   "num": "116",
+   "scene": "S1 旅行交通",
+   "word": "arrival",
+   "phonetic": "/əˈraɪvl/",
+   "type": "n.",
+   "meaning": "到达",
+   "syn": "coming in / landing"
+  },
+  {
+   "num": "117",
+   "scene": "S1 旅行交通",
+   "word": "return ticket",
+   "phonetic": "/rɪˈtɜːn ˈtɪkɪt/",
+   "type": "n.",
+   "meaning": "往返票",
+   "syn": "round trip / two-way ticket"
+  },
+  {
+   "num": "118",
+   "scene": "S1 旅行交通",
+   "word": "single ticket",
+   "phonetic": "/ˈsɪŋɡl ˈtɪkɪt/",
+   "type": "n.",
+   "meaning": "单程票",
+   "syn": "one-way ticket"
+  },
+  {
+   "num": "119",
+   "scene": "S1 旅行交通",
+   "word": "platform",
+   "phonetic": "/ˈplætfɔːm/",
+   "type": "n.",
+   "meaning": "站台",
+   "syn": "track / bay"
+  },
+  {
+   "num": "120",
+   "scene": "S1 旅行交通",
+   "word": "carriage",
+   "phonetic": "/ˈkærɪdʒ/",
+   "type": "n.",
+   "meaning": "车厢",
+   "syn": "coach / car"
+  },
+  {
+   "num": "121",
+   "scene": "S1 旅行交通",
+   "word": "seat reservation",
+   "phonetic": "/siːt ˌrezəˈveɪʃn/",
+   "type": "n.",
+   "meaning": "订座",
+   "syn": "booking / allocated seat"
+  },
+  {
+   "num": "122",
+   "scene": "S1 旅行交通",
+   "word": "boarding pass",
+   "phonetic": "/ˈbɔːdɪŋ pɑːs/",
+   "type": "n.",
+   "meaning": "登机牌",
+   "syn": "boarding card"
+  },
+  {
+   "num": "123",
+   "scene": "S1 旅行交通",
+   "word": "hand luggage",
+   "phonetic": "/hænd ˈlʌɡɪdʒ/",
+   "type": "n.",
+   "meaning": "手提行李",
+   "syn": "carry-on / cabin bag"
+  },
+  {
+   "num": "124",
+   "scene": "S1 旅行交通",
+   "word": "check-in",
+   "phonetic": "/ˈtʃek ɪn/",
+   "type": "n.",
+   "meaning": "办理登机/入住手续",
+   "syn": "registration / reception desk"
+  },
+  {
+   "num": "125",
+   "scene": "S1 旅行交通",
+   "word": "delay",
+   "phonetic": "/dɪˈleɪ/",
+   "type": "n./v.",
+   "meaning": "延误",
+   "syn": "hold-up / postpone / lag"
+  },
+  {
+   "num": "126",
+   "scene": "S1 旅行交通",
+   "word": "transfer",
+   "phonetic": "/ˈtrænsfɜː/",
+   "type": "n./v.",
+   "meaning": "换乘；转机",
+   "syn": "change / connection / switch"
+  },
+  {
+   "num": "127",
+   "scene": "S1 旅行交通",
+   "word": "shuttle",
+   "phonetic": "/ˈʃʌtl/",
+   "type": "n.",
+   "meaning": "穿梭巴士",
+   "syn": "minibus / bus service"
+  },
+  {
+   "num": "128",
+   "scene": "S1 旅行交通",
+   "word": "fare",
+   "phonetic": "/feə/",
+   "type": "n.",
+   "meaning": "车费；票价",
+   "syn": "price / charge / ticket cost"
+  },
+  {
+   "num": "129",
+   "scene": "S1 旅行交通",
+   "word": "route",
+   "phonetic": "/ruːt/",
+   "type": "n.",
+   "meaning": "路线",
+   "syn": "way / path / course"
+  },
+  {
+   "num": "130",
+   "scene": "S1 旅行交通",
+   "word": "passport control",
+   "phonetic": "/ˈpɑːspɔːt kənˈtrəʊl/",
+   "type": "n.",
+   "meaning": "护照查验处",
+   "syn": "immigration / border check"
+  },
+  {
+   "num": "131",
+   "scene": "S1 旅行交通",
+   "word": "customs",
+   "phonetic": "/ˈkʌstəmz/",
+   "type": "n.",
+   "meaning": "海关",
+   "syn": "border agency / duty office"
+  },
+  {
+   "num": "132",
+   "scene": "S1 旅行交通",
+   "word": "luggage claim",
+   "phonetic": "/ˈlʌɡɪdʒ kleɪm/",
+   "type": "n.",
+   "meaning": "行李提取处",
+   "syn": "baggage reclaim"
+  },
+  {
+   "num": "133",
+   "scene": "S1 旅行交通",
+   "word": "souvenir",
+   "phonetic": "/ˌsuːvəˈnɪə/",
+   "type": "n.",
+   "meaning": "纪念品",
+   "syn": "memento / keepsake"
+  },
+  {
+   "num": "134",
+   "scene": "S1 旅行交通",
+   "word": "excursion",
+   "phonetic": "/ɪkˈskɜːʃn/",
+   "type": "n.",
+   "meaning": "短途旅行",
+   "syn": "day trip / outing / tour"
+  },
+  {
+   "num": "135",
+   "scene": "S1 旅行交通",
+   "word": "guided tour",
+   "phonetic": "/ˈɡaɪdɪd tʊə/",
+   "type": "n.",
+   "meaning": "有导游的观光",
+   "syn": "escorted tour / walk"
+  },
+  {
+   "num": "136",
+   "scene": "S1 旅行交通",
+   "word": "scenery",
+   "phonetic": "/ˈsiːnəri/",
+   "type": "n.",
+   "meaning": "风景",
+   "syn": "landscape / view / surroundings"
+  },
+  {
+   "num": "137",
+   "scene": "S1 旅行交通",
+   "word": "view",
+   "phonetic": "/vjuː/",
+   "type": "n.",
+   "meaning": "景色；观点",
+   "syn": "sight / outlook / opinion"
+  },
+  {
+   "num": "138",
+   "scene": "S1 旅行交通",
+   "word": "coast",
+   "phonetic": "/kəʊst/",
+   "type": "n.",
+   "meaning": "海岸",
+   "syn": "seaside / shoreline"
+  },
+  {
+   "num": "139",
+   "scene": "S1 旅行交通",
+   "word": "harbour",
+   "phonetic": "/ˈhɑːbə/",
+   "type": "n.",
+   "meaning": "港口",
+   "syn": "port / dock / marina"
+  },
+  {
+   "num": "140",
+   "scene": "S1 旅行交通",
+   "word": "peak season",
+   "phonetic": "/piːk ˈsiːzn/",
+   "type": "n.",
+   "meaning": "旺季",
+   "syn": "high season / busy period"
+  },
+  {
+   "num": "141",
+   "scene": "S1 旅行交通",
+   "word": "off-peak",
+   "phonetic": "/ˌɒf ˈpiːk/",
+   "type": "adj.",
+   "meaning": "非高峰（优惠）时段",
+   "syn": "quiet period / discounted time"
+  },
+  {
+   "num": "142",
+   "scene": "S1 旅行交通",
+   "word": "package tour",
+   "phonetic": "/ˈpækɪdʒ tʊə/",
+   "type": "n.",
+   "meaning": "包价旅游",
+   "syn": "all-inclusive holiday"
+  },
+  {
+   "num": "143",
+   "scene": "S1 旅行交通",
+   "word": "travel agent",
+   "phonetic": "/ˈtrævl ˈeɪdʒənt/",
+   "type": "n.",
+   "meaning": "旅行社",
+   "syn": "tour operator / agency"
+  },
+  {
+   "num": "144",
+   "scene": "S1 旅行交通",
+   "word": "cancel",
+   "phonetic": "/ˈkænsl/",
+   "type": "v.",
+   "meaning": "取消（行程）",
+   "syn": "call off / annul"
+  },
+  {
+   "num": "145",
+   "scene": "S1 旅行交通",
+   "word": "suitcase",
+   "phonetic": "/ˈsuːtkeɪs/",
+   "type": "n.",
+   "meaning": "行李箱",
+   "syn": "case / bag / trunk"
+  },
+  {
+   "num": "146",
+   "scene": "S1 旅行交通",
+   "word": "backpack",
+   "phonetic": "/ˈbækpæk/",
+   "type": "n.",
+   "meaning": "背包",
+   "syn": "rucksack / daypack"
+  },
+  {
+   "num": "147",
+   "scene": "S1 旅行交通",
+   "word": "map",
+   "phonetic": "/mæp/",
+   "type": "n.",
+   "meaning": "地图",
+   "syn": "guide / chart / plan"
+  },
+  {
+   "num": "148",
+   "scene": "S1 旅行交通",
+   "word": "currency",
+   "phonetic": "/ˈkʌrənsi/",
+   "type": "n.",
+   "meaning": "货币",
+   "syn": "money / exchange"
+  },
+  {
+   "num": "149",
+   "scene": "S1 旅行交通",
+   "word": "exchange rate",
+   "phonetic": "/ɪksˈtʃeɪndʒ reɪt/",
+   "type": "n.",
+   "meaning": "汇率",
+   "syn": "rate / conversion"
+  },
+  {
+   "num": "150",
+   "scene": "S1 旅行交通",
+   "word": "booking fee",
+   "phonetic": "/ˈbʊkɪŋ fiː/",
+   "type": "n.",
+   "meaning": "订票手续费",
+   "syn": "service charge / handling fee"
+  },
+  {
+   "num": "151",
+   "scene": "S2 公共设施",
+   "word": "leisure centre",
+   "phonetic": "/ˈleʒə ˈsentə/",
+   "type": "n.",
+   "meaning": "休闲中心",
+   "syn": "sports centre / recreation complex"
+  },
+  {
+   "num": "152",
+   "scene": "S2 公共设施",
+   "word": "gym",
+   "phonetic": "/dʒɪm/",
+   "type": "n.",
+   "meaning": "健身房",
+   "syn": "fitness centre / health club"
+  },
+  {
+   "num": "153",
+   "scene": "S2 公共设施",
+   "word": "swimming pool",
+   "phonetic": "/ˈswɪmɪŋ puːl/",
+   "type": "n.",
+   "meaning": "游泳池",
+   "syn": "pool / baths"
+  },
+  {
+   "num": "154",
+   "scene": "S2 公共设施",
+   "word": "library",
+   "phonetic": "/ˈlaɪbrəri/",
+   "type": "n.",
+   "meaning": "图书馆",
+   "syn": "resource centre / reading room"
+  },
+  {
+   "num": "155",
+   "scene": "S2 公共设施",
+   "word": "museum",
+   "phonetic": "/mjuˈziːəm/",
+   "type": "n.",
+   "meaning": "博物馆",
+   "syn": "gallery / exhibition hall"
+  },
+  {
+   "num": "156",
+   "scene": "S2 公共设施",
+   "word": "gallery",
+   "phonetic": "/ˈɡæləri/",
+   "type": "n.",
+   "meaning": "美术馆；画廊",
+   "syn": "art museum / exhibition space"
+  },
+  {
+   "num": "157",
+   "scene": "S2 公共设施",
+   "word": "theatre",
+   "phonetic": "/ˈθɪətə/",
+   "type": "n.",
+   "meaning": "剧院",
+   "syn": "playhouse / auditorium"
+  },
+  {
+   "num": "158",
+   "scene": "S2 公共设施",
+   "word": "cinema",
+   "phonetic": "/ˈsɪnəmə/",
+   "type": "n.",
+   "meaning": "电影院",
+   "syn": "movie theatre / pictures"
+  },
+  {
+   "num": "159",
+   "scene": "S2 公共设施",
+   "word": "cafeteria",
+   "phonetic": "/ˌkæfəˈtɪəriə/",
+   "type": "n.",
+   "meaning": "自助餐厅",
+   "syn": "canteen / dining hall"
+  },
+  {
+   "num": "160",
+   "scene": "S2 公共设施",
+   "word": "playground",
+   "phonetic": "/ˈpleɪɡraʊnd/",
+   "type": "n.",
+   "meaning": "操场；游乐场",
+   "syn": "recreation area / park"
+  },
+  {
+   "num": "161",
+   "scene": "S2 公共设施",
+   "word": "renovation",
+   "phonetic": "/ˌrenəˈveɪʃn/",
+   "type": "n.",
+   "meaning": "翻新；整修",
+   "syn": "refurbishment / restoration"
+  },
+  {
+   "num": "162",
+   "scene": "S2 公共设施",
+   "word": "extension",
+   "phonetic": "/ɪkˈstenʃn/",
+   "type": "n.",
+   "meaning": "扩建；延期",
+   "syn": "addition / enlargement"
+  },
+  {
+   "num": "163",
+   "scene": "S2 公共设施",
+   "word": "car park",
+   "phonetic": "/ˈkɑː pɑːk/",
+   "type": "n.",
+   "meaning": "停车场",
+   "syn": "parking lot / parking area"
+  },
+  {
+   "num": "164",
+   "scene": "S2 公共设施",
+   "word": "accessible",
+   "phonetic": "/əkˈsesəbl/",
+   "type": "adj.",
+   "meaning": "可到达的；便于使用的",
+   "syn": "reachable / easy to get to"
+  },
+  {
+   "num": "165",
+   "scene": "S2 公共设施",
+   "word": "pedestrian",
+   "phonetic": "/pəˈdestriən/",
+   "type": "n.",
+   "meaning": "行人",
+   "syn": "walker / foot passenger"
+  },
+  {
+   "num": "166",
+   "scene": "S2 公共设施",
+   "word": "cycle path",
+   "phonetic": "/ˈsaɪkl pɑːθ/",
+   "type": "n.",
+   "meaning": "自行车道",
+   "syn": "bike lane / track"
+  },
+  {
+   "num": "167",
+   "scene": "S2 公共设施",
+   "word": "volunteer",
+   "phonetic": "/ˌvɒlənˈtɪə/",
+   "type": "n./v.",
+   "meaning": "志愿者",
+   "syn": "helper / unpaid worker"
+  },
+  {
+   "num": "168",
+   "scene": "S2 公共设施",
+   "word": "charity",
+   "phonetic": "/ˈtʃærəti/",
+   "type": "n.",
+   "meaning": "慈善机构",
+   "syn": "non-profit / good cause"
+  },
+  {
+   "num": "169",
+   "scene": "S2 公共设施",
+   "word": "fundraising",
+   "phonetic": "/ˈfʌndreɪzɪŋ/",
+   "type": "n.",
+   "meaning": "筹款",
+   "syn": "money-raising / appeal"
+  },
+  {
+   "num": "170",
+   "scene": "S2 公共设施",
+   "word": "donation",
+   "phonetic": "/dəʊˈneɪʃn/",
+   "type": "n.",
+   "meaning": "捐赠",
+   "syn": "gift / contribution"
+  },
+  {
+   "num": "171",
+   "scene": "S2 公共设施",
+   "word": "workshop",
+   "phonetic": "/ˈwɜːkʃɒp/",
+   "type": "n.",
+   "meaning": "工作坊；研讨会",
+   "syn": "seminar / class / session"
+  },
+  {
+   "num": "172",
+   "scene": "S2 公共设施",
+   "word": "exhibition",
+   "phonetic": "/ˌeksɪˈbɪʃn/",
+   "type": "n.",
+   "meaning": "展览",
+   "syn": "display / show / fair"
+  },
+  {
+   "num": "173",
+   "scene": "S2 公共设施",
+   "word": "festival",
+   "phonetic": "/ˈfestɪvl/",
+   "type": "n.",
+   "meaning": "节日；艺术节",
+   "syn": "celebration / fair / gala"
+  },
+  {
+   "num": "174",
+   "scene": "S2 公共设施",
+   "word": "concert",
+   "phonetic": "/ˈkɒnsət/",
+   "type": "n.",
+   "meaning": "音乐会",
+   "syn": "performance / recital"
+  },
+  {
+   "num": "175",
+   "scene": "S2 公共设施",
+   "word": "performance",
+   "phonetic": "/pəˈfɔːməns/",
+   "type": "n.",
+   "meaning": "演出；表现",
+   "syn": "show / act / production"
+  },
+  {
+   "num": "176",
+   "scene": "S2 公共设施",
+   "word": "auditorium",
+   "phonetic": "/ˌɔːdɪˈtɔːriəm/",
+   "type": "n.",
+   "meaning": "礼堂；观众席",
+   "syn": "hall / theatre"
+  },
+  {
+   "num": "177",
+   "scene": "S2 公共设施",
+   "word": "venue",
+   "phonetic": "/ˈvenjuː/",
+   "type": "n.",
+   "meaning": "场地；举办地点",
+   "syn": "location / site / place"
+  },
+  {
+   "num": "178",
+   "scene": "S2 公共设施",
+   "word": "admission",
+   "phonetic": "/ədˈmɪʃn/",
+   "type": "n.",
+   "meaning": "入场费；进入",
+   "syn": "entry / entrance fee"
+  },
+  {
+   "num": "179",
+   "scene": "S2 公共设施",
+   "word": "concession",
+   "phonetic": "/kənˈseʃn/",
+   "type": "n.",
+   "meaning": "优惠价",
+   "syn": "discount / reduced rate"
+  },
+  {
+   "num": "180",
+   "scene": "S2 公共设施",
+   "word": "opening hours",
+   "phonetic": "/ˈəʊpənɪŋ aʊəz/",
+   "type": "n.",
+   "meaning": "开放时间",
+   "syn": "business hours / hours of operation"
+  },
+  {
+   "num": "181",
+   "scene": "S2 公共设施",
+   "word": "capacity",
+   "phonetic": "/kəˈpæsəti/",
+   "type": "n.",
+   "meaning": "容量；容纳人数",
+   "syn": "maximum number / volume"
+  },
+  {
+   "num": "182",
+   "scene": "S2 公共设施",
+   "word": "refurbish",
+   "phonetic": "/ˌriːˈfɜːbɪʃ/",
+   "type": "v.",
+   "meaning": "翻新；装修",
+   "syn": "renovate / modernise / redecorate"
+  },
+  {
+   "num": "183",
+   "scene": "S2 公共设施",
+   "word": "landmark",
+   "phonetic": "/ˈlændmɑːk/",
+   "type": "n.",
+   "meaning": "地标",
+   "syn": "monument / notable building"
+  },
+  {
+   "num": "184",
+   "scene": "S2 公共设施",
+   "word": "heritage",
+   "phonetic": "/ˈherɪtɪdʒ/",
+   "type": "n.",
+   "meaning": "文化遗产",
+   "syn": "legacy / tradition / history"
+  },
+  {
+   "num": "185",
+   "scene": "S2 公共设施",
+   "word": "conservation",
+   "phonetic": "/ˌkɒnsəˈveɪʃn/",
+   "type": "n.",
+   "meaning": "保护；保存",
+   "syn": "preservation / protection"
+  },
+  {
+   "num": "186",
+   "scene": "S2 公共设施",
+   "word": "wildlife",
+   "phonetic": "/ˈwaɪldlaɪf/",
+   "type": "n.",
+   "meaning": "野生动物",
+   "syn": "animals / fauna"
+  },
+  {
+   "num": "187",
+   "scene": "S2 公共设施",
+   "word": "trail",
+   "phonetic": "/treɪl/",
+   "type": "n.",
+   "meaning": "小径；步道",
+   "syn": "path / track / walkway"
+  },
+  {
+   "num": "188",
+   "scene": "S2 公共设施",
+   "word": "picnic area",
+   "phonetic": "/ˈpɪknɪk ˈeəriə/",
+   "type": "n.",
+   "meaning": "野餐区",
+   "syn": "rest area / outdoor seating"
+  },
+  {
+   "num": "189",
+   "scene": "S2 公共设施",
+   "word": "waste",
+   "phonetic": "/weɪst/",
+   "type": "n./v.",
+   "meaning": "废弃物；浪费",
+   "syn": "rubbish / refuse / garbage"
+  },
+  {
+   "num": "190",
+   "scene": "S2 公共设施",
+   "word": "recycling",
+   "phonetic": "/ˌriːˈsaɪklɪŋ/",
+   "type": "n.",
+   "meaning": "回收利用",
+   "syn": "reuse / reprocessing"
+  },
+  {
+   "num": "191",
+   "scene": "S2 公共设施",
+   "word": "staff",
+   "phonetic": "/stɑːf/",
+   "type": "n.",
+   "meaning": "员工；工作人员",
+   "syn": "employees / workforce / personnel"
+  },
+  {
+   "num": "192",
+   "scene": "S2 公共设施",
+   "word": "supervisor",
+   "phonetic": "/ˈsuːpəvaɪzə/",
+   "type": "n.",
+   "meaning": "主管；监督人",
+   "syn": "manager / overseer / coordinator"
+  },
+  {
+   "num": "193",
+   "scene": "S2 参观导览",
+   "word": "attraction",
+   "phonetic": "/əˈtrækʃn/",
+   "type": "n.",
+   "meaning": "景点；吸引人的事物",
+   "syn": "site / draw / point of interest"
+  },
+  {
+   "num": "194",
+   "scene": "S2 参观导览",
+   "word": "tour",
+   "phonetic": "/tʊə/",
+   "type": "n./v.",
+   "meaning": "参观；旅游",
+   "syn": "trip / visit / excursion"
+  },
+  {
+   "num": "195",
+   "scene": "S2 参观导览",
+   "word": "visitor",
+   "phonetic": "/ˈvɪzɪtə/",
+   "type": "n.",
+   "meaning": "游客；访客",
+   "syn": "guest / tourist / caller"
+  },
+  {
+   "num": "196",
+   "scene": "S2 参观导览",
+   "word": "brochure",
+   "phonetic": "/ˈbrəʊʃə/",
+   "type": "n.",
+   "meaning": "宣传册",
+   "syn": "leaflet / pamphlet / booklet"
+  },
+  {
+   "num": "197",
+   "scene": "S2 参观导览",
+   "word": "leaflet",
+   "phonetic": "/ˈliːflət/",
+   "type": "n.",
+   "meaning": "传单",
+   "syn": "flyer / handout"
+  },
+  {
+   "num": "198",
+   "scene": "S2 参观导览",
+   "word": "ranger",
+   "phonetic": "/ˈreɪndʒə/",
+   "type": "n.",
+   "meaning": "（公园）管理员",
+   "syn": "park keeper / warden"
+  },
+  {
+   "num": "199",
+   "scene": "S2 参观导览",
+   "word": "conservation area",
+   "phonetic": "/ˌkɒnsəˈveɪʃn ˈeəriə/",
+   "type": "n.",
+   "meaning": "保护区",
+   "syn": "protected zone / reserve"
+  },
+  {
+   "num": "200",
+   "scene": "S2 参观导览",
+   "word": "national park",
+   "phonetic": "/ˈnæʃnəl pɑːk/",
+   "type": "n.",
+   "meaning": "国家公园",
+   "syn": "protected parkland"
+  },
+  {
+   "num": "201",
+   "scene": "S2 参观导览",
+   "word": "viewpoint",
+   "phonetic": "/ˈvjuːpɔɪnt/",
+   "type": "n.",
+   "meaning": "观景点",
+   "syn": "lookout / vantage point"
+  },
+  {
+   "num": "202",
+   "scene": "S2 参观导览",
+   "word": "waterfall",
+   "phonetic": "/ˈwɔːtəfɔːl/",
+   "type": "n.",
+   "meaning": "瀑布",
+   "syn": "falls / cascade"
+  },
+  {
+   "num": "203",
+   "scene": "S2 参观导览",
+   "word": "valley",
+   "phonetic": "/ˈvæli/",
+   "type": "n.",
+   "meaning": "山谷",
+   "syn": "vale / dale / glen"
+  },
+  {
+   "num": "204",
+   "scene": "S2 参观导览",
+   "word": "cliff",
+   "phonetic": "/klɪf/",
+   "type": "n.",
+   "meaning": "悬崖",
+   "syn": "rock face / precipice"
+  },
+  {
+   "num": "205",
+   "scene": "S2 参观导览",
+   "word": "castle",
+   "phonetic": "/ˈkɑːsl/",
+   "type": "n.",
+   "meaning": "城堡",
+   "syn": "fortress / stronghold"
+  },
+  {
+   "num": "206",
+   "scene": "S2 参观导览",
+   "word": "cathedral",
+   "phonetic": "/kəˈθiːdrəl/",
+   "type": "n.",
+   "meaning": "大教堂",
+   "syn": "minster / church"
+  },
+  {
+   "num": "207",
+   "scene": "S2 参观导览",
+   "word": "monument",
+   "phonetic": "/ˈmɒnjumənt/",
+   "type": "n.",
+   "meaning": "纪念碑",
+   "syn": "memorial / statue"
+  },
+  {
+   "num": "208",
+   "scene": "S2 参观导览",
+   "word": "ruins",
+   "phonetic": "/ˈruːɪnz/",
+   "type": "n.",
+   "meaning": "废墟；遗址",
+   "syn": "remains / relics"
+  },
+  {
+   "num": "209",
+   "scene": "S2 参观导览",
+   "word": "architecture",
+   "phonetic": "/ˈɑːkɪtektʃə/",
+   "type": "n.",
+   "meaning": "建筑；建筑风格",
+   "syn": "building style / design"
+  },
+  {
+   "num": "210",
+   "scene": "S2 参观导览",
+   "word": "exhibit",
+   "phonetic": "/ɪɡˈzɪbɪt/",
+   "type": "n./v.",
+   "meaning": "展品；展出",
+   "syn": "display / showpiece"
+  },
+  {
+   "num": "211",
+   "scene": "S2 参观导览",
+   "word": "collection",
+   "phonetic": "/kəˈlekʃn/",
+   "type": "n.",
+   "meaning": "收藏品",
+   "syn": "assortment / archive"
+  },
+  {
+   "num": "212",
+   "scene": "S2 参观导览",
+   "word": "artefact",
+   "phonetic": "/ˈɑːtɪfækt/",
+   "type": "n.",
+   "meaning": "手工艺品；文物",
+   "syn": "relic / object / antiquity"
+  },
+  {
+   "num": "213",
+   "scene": "S2 参观导览",
+   "word": "display",
+   "phonetic": "/dɪˈspleɪ/",
+   "type": "n./v.",
+   "meaning": "展示；陈列",
+   "syn": "exhibition / presentation"
+  },
+  {
+   "num": "214",
+   "scene": "S2 参观导览",
+   "word": "interactive",
+   "phonetic": "/ˌɪntərˈæktɪv/",
+   "type": "adj.",
+   "meaning": "互动的",
+   "syn": "hands-on / participatory"
+  },
+  {
+   "num": "215",
+   "scene": "S2 参观导览",
+   "word": "audio guide",
+   "phonetic": "/ˈɔːdiəʊ ɡaɪd/",
+   "type": "n.",
+   "meaning": "语音导览",
+   "syn": "headset tour / recorded guide"
+  },
+  {
+   "num": "216",
+   "scene": "S2 参观导览",
+   "word": "entrance fee",
+   "phonetic": "/ˈentrəns fiː/",
+   "type": "n.",
+   "meaning": "门票费",
+   "syn": "admission charge / entry price"
+  },
+  {
+   "num": "217",
+   "scene": "S2 参观导览",
+   "word": "queue",
+   "phonetic": "/kjuː/",
+   "type": "n./v.",
+   "meaning": "队伍；排队",
+   "syn": "line / wait in line"
+  },
+  {
+   "num": "218",
+   "scene": "S2 参观导览",
+   "word": "booking",
+   "phonetic": "/ˈbʊkɪŋ/",
+   "type": "n.",
+   "meaning": "预订",
+   "syn": "reservation / advance order"
+  },
+  {
+   "num": "219",
+   "scene": "S3 作业与课程",
+   "word": "assignment",
+   "phonetic": "/əˈsaɪnmənt/",
+   "type": "n.",
+   "meaning": "作业；任务",
+   "syn": "task / coursework / project"
+  },
+  {
+   "num": "220",
+   "scene": "S3 作业与课程",
+   "word": "essay",
+   "phonetic": "/ˈeseɪ/",
+   "type": "n.",
+   "meaning": "论文；短文",
+   "syn": "paper / composition / piece"
+  },
+  {
+   "num": "221",
+   "scene": "S3 作业与课程",
+   "word": "dissertation",
+   "phonetic": "/ˌdɪsəˈteɪʃn/",
+   "type": "n.",
+   "meaning": "学位论文",
+   "syn": "thesis / final project"
+  },
+  {
+   "num": "222",
+   "scene": "S3 作业与课程",
+   "word": "thesis",
+   "phonetic": "/ˈθiːsɪs/",
+   "type": "n.",
+   "meaning": "论文；论点",
+   "syn": "argument / dissertation / claim"
+  },
+  {
+   "num": "223",
+   "scene": "S3 作业与课程",
+   "word": "coursework",
+   "phonetic": "/ˈkɔːswɜːk/",
+   "type": "n.",
+   "meaning": "平时作业（计入成绩）",
+   "syn": "continuous assessment / assignments"
+  },
+  {
+   "num": "224",
+   "scene": "S3 作业与课程",
+   "word": "deadline",
+   "phonetic": "/ˈdedlaɪn/",
+   "type": "n.",
+   "meaning": "截止期限",
+   "syn": "due date / cut-off"
+  },
+  {
+   "num": "225",
+   "scene": "S3 作业与课程",
+   "word": "extension",
+   "phonetic": "/ɪkˈstenʃn/",
+   "type": "n.",
+   "meaning": "延期",
+   "syn": "postponement / extra time"
+  },
+  {
+   "num": "226",
+   "scene": "S3 作业与课程",
+   "word": "draft",
+   "phonetic": "/drɑːft/",
+   "type": "n./v.",
+   "meaning": "草稿",
+   "syn": "rough version / outline"
+  },
+  {
+   "num": "227",
+   "scene": "S3 作业与课程",
+   "word": "outline",
+   "phonetic": "/ˈaʊtlaɪn/",
+   "type": "n./v.",
+   "meaning": "提纲；概要",
+   "syn": "plan / structure / summary"
+  },
+  {
+   "num": "228",
+   "scene": "S3 作业与课程",
+   "word": "structure",
+   "phonetic": "/ˈstrʌktʃə/",
+   "type": "n./v.",
+   "meaning": "结构",
+   "syn": "framework / organisation"
+  },
+  {
+   "num": "229",
+   "scene": "S3 作业与课程",
+   "word": "reference",
+   "phonetic": "/ˈrefrəns/",
+   "type": "n./v.",
+   "meaning": "参考文献；引用",
+   "syn": "citation / source"
+  },
+  {
+   "num": "230",
+   "scene": "S3 作业与课程",
+   "word": "bibliography",
+   "phonetic": "/ˌbɪbliˈɒɡrəfi/",
+   "type": "n.",
+   "meaning": "参考书目",
+   "syn": "reference list / works cited"
+  },
+  {
+   "num": "231",
+   "scene": "S3 作业与课程",
+   "word": "citation",
+   "phonetic": "/saɪˈteɪʃn/",
+   "type": "n.",
+   "meaning": "引文；引用",
+   "syn": "quotation / reference"
+  },
+  {
+   "num": "232",
+   "scene": "S3 作业与课程",
+   "word": "plagiarism",
+   "phonetic": "/ˈpleɪdʒərɪzəm/",
+   "type": "n.",
+   "meaning": "抄袭",
+   "syn": "copying / academic dishonesty"
+  },
+  {
+   "num": "233",
+   "scene": "S3 作业与课程",
+   "word": "source",
+   "phonetic": "/sɔːs/",
+   "type": "n.",
+   "meaning": "资料来源",
+   "syn": "origin / reference / material"
+  },
+  {
+   "num": "234",
+   "scene": "S3 作业与课程",
+   "word": "questionnaire",
+   "phonetic": "/ˌkwestʃəˈneə/",
+   "type": "n.",
+   "meaning": "问卷",
+   "syn": "survey / form"
+  },
+  {
+   "num": "235",
+   "scene": "S3 作业与课程",
+   "word": "interview",
+   "phonetic": "/ˈɪntəvjuː/",
+   "type": "n./v.",
+   "meaning": "访谈；面试",
+   "syn": "discussion / consultation"
+  },
+  {
+   "num": "236",
+   "scene": "S3 作业与课程",
+   "word": "sample",
+   "phonetic": "/ˈsɑːmpl/",
+   "type": "n.",
+   "meaning": "样本",
+   "syn": "specimen / selection / group"
+  },
+  {
+   "num": "237",
+   "scene": "S3 作业与课程",
+   "word": "data",
+   "phonetic": "/ˈdeɪtə/",
+   "type": "n.",
+   "meaning": "数据",
+   "syn": "statistics / figures / information"
+  },
+  {
+   "num": "238",
+   "scene": "S3 作业与课程",
+   "word": "analysis",
+   "phonetic": "/əˈnæləsɪs/",
+   "type": "n.",
+   "meaning": "分析",
+   "syn": "examination / study / evaluation"
+  },
+  {
+   "num": "239",
+   "scene": "S3 作业与课程",
+   "word": "method",
+   "phonetic": "/ˈmeθəd/",
+   "type": "n.",
+   "meaning": "方法",
+   "syn": "approach / technique / procedure"
+  },
+  {
+   "num": "240",
+   "scene": "S3 作业与课程",
+   "word": "methodology",
+   "phonetic": "/ˌmeθəˈdɒlədʒi/",
+   "type": "n.",
+   "meaning": "方法论",
+   "syn": "research approach / framework"
+  },
+  {
+   "num": "241",
+   "scene": "S3 作业与课程",
+   "word": "result",
+   "phonetic": "/rɪˈzʌlt/",
+   "type": "n.",
+   "meaning": "结果",
+   "syn": "finding / outcome / conclusion"
+  },
+  {
+   "num": "242",
+   "scene": "S3 作业与课程",
+   "word": "finding",
+   "phonetic": "/ˈfaɪndɪŋ/",
+   "type": "n.",
+   "meaning": "研究结果；发现",
+   "syn": "result / conclusion / discovery"
+  },
+  {
+   "num": "243",
+   "scene": "S3 作业与课程",
+   "word": "conclusion",
+   "phonetic": "/kənˈkluːʒn/",
+   "type": "n.",
+   "meaning": "结论",
+   "syn": "deduction / judgement / summary"
+  },
+  {
+   "num": "244",
+   "scene": "S3 作业与课程",
+   "word": "hypothesis",
+   "phonetic": "/haɪˈpɒθəsɪs/",
+   "type": "n.",
+   "meaning": "假设",
+   "syn": "theory / proposition / assumption"
+  },
+  {
+   "num": "245",
+   "scene": "S3 作业与课程",
+   "word": "theory",
+   "phonetic": "/ˈθɪəri/",
+   "type": "n.",
+   "meaning": "理论",
+   "syn": "idea / model / framework"
+  },
+  {
+   "num": "246",
+   "scene": "S3 作业与课程",
+   "word": "evidence",
+   "phonetic": "/ˈevɪdəns/",
+   "type": "n.",
+   "meaning": "证据",
+   "syn": "proof / data / support"
+  },
+  {
+   "num": "247",
+   "scene": "S3 作业与课程",
+   "word": "argument",
+   "phonetic": "/ˈɑːɡjumənt/",
+   "type": "n.",
+   "meaning": "论点；论证",
+   "syn": "point / case / reasoning"
+  },
+  {
+   "num": "248",
+   "scene": "S3 作业与课程",
+   "word": "critical",
+   "phonetic": "/ˈkrɪtɪkl/",
+   "type": "adj.",
+   "meaning": "批判性的；关键的",
+   "syn": "analytical / evaluative / crucial"
+  },
+  {
+   "num": "249",
+   "scene": "S3 作业与课程",
+   "word": "evaluate",
+   "phonetic": "/ɪˈvæljueɪt/",
+   "type": "v.",
+   "meaning": "评估",
+   "syn": "assess / appraise / judge"
+  },
+  {
+   "num": "250",
+   "scene": "S3 作业与课程",
+   "word": "compare",
+   "phonetic": "/kəmˈpeə/",
+   "type": "v.",
+   "meaning": "比较",
+   "syn": "contrast / weigh up"
+  },
+  {
+   "num": "251",
+   "scene": "S3 作业与课程",
+   "word": "contrast",
+   "phonetic": "/ˈkɒntrɑːst/",
+   "type": "n./v.",
+   "meaning": "对比；对照",
+   "syn": "difference / comparison"
+  },
+  {
+   "num": "252",
+   "scene": "S3 作业与课程",
+   "word": "summarise",
+   "phonetic": "/ˈsʌməraɪz/",
+   "type": "v.",
+   "meaning": "总结",
+   "syn": "sum up / outline / recap"
+  },
+  {
+   "num": "253",
+   "scene": "S3 作业与课程",
+   "word": "paraphrase",
+   "phonetic": "/ˈpærəfreɪz/",
+   "type": "v.",
+   "meaning": "改写；释义",
+   "syn": "reword / restate"
+  },
+  {
+   "num": "254",
+   "scene": "S3 作业与课程",
+   "word": "academic",
+   "phonetic": "/ˌækəˈdemɪk/",
+   "type": "adj.",
+   "meaning": "学术的",
+   "syn": "scholarly / educational"
+  },
+  {
+   "num": "255",
+   "scene": "S3 作业与课程",
+   "word": "seminar",
+   "phonetic": "/ˈsemɪnɑː/",
+   "type": "n.",
+   "meaning": "研讨课",
+   "syn": "discussion group / tutorial"
+  },
+  {
+   "num": "256",
+   "scene": "S3 作业与课程",
+   "word": "tutorial",
+   "phonetic": "/tjuːˈtɔːriəl/",
+   "type": "n.",
+   "meaning": "辅导课",
+   "syn": "small class / supervision"
+  },
+  {
+   "num": "257",
+   "scene": "S3 作业与课程",
+   "word": "lecture",
+   "phonetic": "/ˈlektʃə/",
+   "type": "n./v.",
+   "meaning": "讲座",
+   "syn": "talk / presentation / address"
+  },
+  {
+   "num": "258",
+   "scene": "S3 作业与课程",
+   "word": "supervisor",
+   "phonetic": "/ˈsuːpəvaɪzə/",
+   "type": "n.",
+   "meaning": "导师",
+   "syn": "advisor / tutor / mentor"
+  },
+  {
+   "num": "259",
+   "scene": "S3 作业与课程",
+   "word": "feedback",
+   "phonetic": "/ˈfiːdbæk/",
+   "type": "n.",
+   "meaning": "反馈",
+   "syn": "comments / response / advice"
+  },
+  {
+   "num": "260",
+   "scene": "S3 作业与课程",
+   "word": "mark",
+   "phonetic": "/mɑːk/",
+   "type": "n./v.",
+   "meaning": "分数；评分",
+   "syn": "grade / score / rating"
+  },
+  {
+   "num": "261",
+   "scene": "S3 作业与课程",
+   "word": "assessment",
+   "phonetic": "/əˈsesmənt/",
+   "type": "n.",
+   "meaning": "评估；考核",
+   "syn": "evaluation / appraisal / test"
+  },
+  {
+   "num": "262",
+   "scene": "S3 作业与课程",
+   "word": "criteria",
+   "phonetic": "/kraɪˈtɪəriə/",
+   "type": "n.",
+   "meaning": "标准（复数）",
+   "syn": "standards / requirements / guidelines"
+  },
+  {
+   "num": "263",
+   "scene": "S3 作业与课程",
+   "word": "group work",
+   "phonetic": "/ɡruːp wɜːk/",
+   "type": "n.",
+   "meaning": "小组作业",
+   "syn": "teamwork / collaborative task"
+  },
+  {
+   "num": "264",
+   "scene": "S3 作业与课程",
+   "word": "presentation",
+   "phonetic": "/ˌpreznˈteɪʃn/",
+   "type": "n.",
+   "meaning": "展示；演讲",
+   "syn": "talk / demo / speech"
+  },
+  {
+   "num": "265",
+   "scene": "S3 作业与课程",
+   "word": "handout",
+   "phonetic": "/ˈhændaʊt/",
+   "type": "n.",
+   "meaning": "讲义；散发材料",
+   "syn": "leaflet / notes / printout"
+  },
+  {
+   "num": "266",
+   "scene": "S3 作业与课程",
+   "word": "reading list",
+   "phonetic": "/ˈriːdɪŋ lɪst/",
+   "type": "n.",
+   "meaning": "阅读书目",
+   "syn": "recommended reading"
+  },
+  {
+   "num": "267",
+   "scene": "S3 作业与课程",
+   "word": "semester",
+   "phonetic": "/sɪˈmestə/",
+   "type": "n.",
+   "meaning": "学期",
+   "syn": "term / academic period"
+  },
+  {
+   "num": "268",
+   "scene": "S3 作业与课程",
+   "word": "term",
+   "phonetic": "/tɜːm/",
+   "type": "n.",
+   "meaning": "学期；术语",
+   "syn": "semester / expression"
+  },
+  {
+   "num": "269",
+   "scene": "S3 作业与课程",
+   "word": "timetable",
+   "phonetic": "/ˈtaɪmteɪbl/",
+   "type": "n.",
+   "meaning": "课程表；时间表",
+   "syn": "schedule / programme"
+  },
+  {
+   "num": "270",
+   "scene": "S3 作业与课程",
+   "word": "enrolment",
+   "phonetic": "/ɪnˈrəʊlmənt/",
+   "type": "n.",
+   "meaning": "注册；入学",
+   "syn": "registration / admission"
+  },
+  {
+   "num": "271",
+   "scene": "S3 作业与课程",
+   "word": "tutor",
+   "phonetic": "/ˈtjuːtə/",
+   "type": "n.",
+   "meaning": "导师；辅导教师",
+   "syn": "teacher / instructor / mentor"
+  },
+  {
+   "num": "272",
+   "scene": "S3 作业与课程",
+   "word": "department",
+   "phonetic": "/dɪˈpɑːtmənt/",
+   "type": "n.",
+   "meaning": "院系",
+   "syn": "faculty / school / division"
+  },
+  {
+   "num": "273",
+   "scene": "S3 作业与课程",
+   "word": "faculty",
+   "phonetic": "/ˈfækəlti/",
+   "type": "n.",
+   "meaning": "学院；全体教员",
+   "syn": "department / school / staff"
+  },
+  {
+   "num": "274",
+   "scene": "S3 作业与课程",
+   "word": "tuition fee",
+   "phonetic": "/tjuˈɪʃn fiː/",
+   "type": "n.",
+   "meaning": "学费",
+   "syn": "course fee / tuition"
+  },
+  {
+   "num": "275",
+   "scene": "S3 学术话题",
+   "word": "environment",
+   "phonetic": "/ɪnˈvaɪrənmənt/",
+   "type": "n.",
+   "meaning": "环境",
+   "syn": "surroundings / habitat / ecosystem"
+  },
+  {
+   "num": "276",
+   "scene": "S3 学术话题",
+   "word": "climate change",
+   "phonetic": "/ˈklaɪmət tʃeɪndʒ/",
+   "type": "n.",
+   "meaning": "气候变化",
+   "syn": "global warming / climate crisis"
+  },
+  {
+   "num": "277",
+   "scene": "S3 学术话题",
+   "word": "pollution",
+   "phonetic": "/pəˈluːʃn/",
+   "type": "n.",
+   "meaning": "污染",
+   "syn": "contamination / dirt"
+  },
+  {
+   "num": "278",
+   "scene": "S3 学术话题",
+   "word": "sustainability",
+   "phonetic": "/səˌsteɪnəˈbɪləti/",
+   "type": "n.",
+   "meaning": "可持续性",
+   "syn": "long-term viability / green practice"
+  },
+  {
+   "num": "279",
+   "scene": "S3 学术话题",
+   "word": "energy",
+   "phonetic": "/ˈenədʒi/",
+   "type": "n.",
+   "meaning": "能源；精力",
+   "syn": "power / fuel / vigour"
+  },
+  {
+   "num": "280",
+   "scene": "S3 学术话题",
+   "word": "renewable",
+   "phonetic": "/rɪˈnjuːəbl/",
+   "type": "adj.",
+   "meaning": "可再生的",
+   "syn": "sustainable / replaceable"
+  },
+  {
+   "num": "281",
+   "scene": "S3 学术话题",
+   "word": "carbon",
+   "phonetic": "/ˈkɑːbən/",
+   "type": "n.",
+   "meaning": "碳",
+   "syn": "emissions / CO2"
+  },
+  {
+   "num": "282",
+   "scene": "S3 学术话题",
+   "word": "emission",
+   "phonetic": "/ɪˈmɪʃn/",
+   "type": "n.",
+   "meaning": "排放",
+   "syn": "discharge / release"
+  },
+  {
+   "num": "283",
+   "scene": "S3 学术话题",
+   "word": "conservation",
+   "phonetic": "/ˌkɒnsəˈveɪʃn/",
+   "type": "n.",
+   "meaning": "保护（自然）",
+   "syn": "preservation / protection"
+  },
+  {
+   "num": "284",
+   "scene": "S3 学术话题",
+   "word": "ecosystem",
+   "phonetic": "/ˈiːkəʊsɪstəm/",
+   "type": "n.",
+   "meaning": "生态系统",
+   "syn": "habitat / environment"
+  },
+  {
+   "num": "285",
+   "scene": "S3 学术话题",
+   "word": "species",
+   "phonetic": "/ˈspiːʃiːz/",
+   "type": "n.",
+   "meaning": "物种",
+   "syn": "kind / type / organism"
+  },
+  {
+   "num": "286",
+   "scene": "S3 学术话题",
+   "word": "biodiversity",
+   "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+   "type": "n.",
+   "meaning": "生物多样性",
+   "syn": "variety of life"
+  },
+  {
+   "num": "287",
+   "scene": "S3 学术话题",
+   "word": "habitat",
+   "phonetic": "/ˈhæbɪtæt/",
+   "type": "n.",
+   "meaning": "栖息地",
+   "syn": "home / environment / territory"
+  },
+  {
+   "num": "288",
+   "scene": "S3 学术话题",
+   "word": "population",
+   "phonetic": "/ˌpɒpjuˈleɪʃn/",
+   "type": "n.",
+   "meaning": "人口；种群",
+   "syn": "inhabitants / numbers / community"
+  },
+  {
+   "num": "289",
+   "scene": "S3 学术话题",
+   "word": "urban",
+   "phonetic": "/ˈɜːbən/",
+   "type": "adj.",
+   "meaning": "城市的",
+   "syn": "city / metropolitan / built-up"
+  },
+  {
+   "num": "290",
+   "scene": "S3 学术话题",
+   "word": "rural",
+   "phonetic": "/ˈrʊərəl/",
+   "type": "adj.",
+   "meaning": "农村的",
+   "syn": "country / agricultural / farming"
+  },
+  {
+   "num": "291",
+   "scene": "S3 学术话题",
+   "word": "migration",
+   "phonetic": "/maɪˈɡreɪʃn/",
+   "type": "n.",
+   "meaning": "迁移；迁徙",
+   "syn": "movement / relocation / drift"
+  },
+  {
+   "num": "292",
+   "scene": "S3 学术话题",
+   "word": "agriculture",
+   "phonetic": "/ˈæɡrɪkʌltʃə/",
+   "type": "n.",
+   "meaning": "农业",
+   "syn": "farming / cultivation"
+  },
+  {
+   "num": "293",
+   "scene": "S3 学术话题",
+   "word": "industry",
+   "phonetic": "/ˈɪndəstri/",
+   "type": "n.",
+   "meaning": "工业；行业",
+   "syn": "manufacturing / sector / business"
+  },
+  {
+   "num": "294",
+   "scene": "S3 学术话题",
+   "word": "economy",
+   "phonetic": "/ɪˈkɒnəmi/",
+   "type": "n.",
+   "meaning": "经济",
+   "syn": "financial system / market"
+  },
+  {
+   "num": "295",
+   "scene": "S3 学术话题",
+   "word": "technology",
+   "phonetic": "/tekˈnɒlədʒi/",
+   "type": "n.",
+   "meaning": "科技",
+   "syn": "innovation / IT / tech"
+  },
+  {
+   "num": "296",
+   "scene": "S3 学术话题",
+   "word": "communication",
+   "phonetic": "/kəˌmjuːnɪˈkeɪʃn/",
+   "type": "n.",
+   "meaning": "交流；通信",
+   "syn": "contact / interaction / exchange"
+  },
+  {
+   "num": "297",
+   "scene": "S3 学术话题",
+   "word": "education",
+   "phonetic": "/ˌedʒuˈkeɪʃn/",
+   "type": "n.",
+   "meaning": "教育",
+   "syn": "schooling / teaching / learning"
+  },
+  {
+   "num": "298",
+   "scene": "S3 学术话题",
+   "word": "psychology",
+   "phonetic": "/saɪˈkɒlədʒi/",
+   "type": "n.",
+   "meaning": "心理学",
+   "syn": "study of mind / behaviour"
+  },
+  {
+   "num": "299",
+   "scene": "S3 学术话题",
+   "word": "behaviour",
+   "phonetic": "/bɪˈheɪvjə/",
+   "type": "n.",
+   "meaning": "行为",
+   "syn": "conduct / action / manner"
+  },
+  {
+   "num": "300",
+   "scene": "S3 学术话题",
+   "word": "cognitive",
+   "phonetic": "/ˈkɒɡnətɪv/",
+   "type": "adj.",
+   "meaning": "认知的",
+   "syn": "mental / intellectual"
+  },
+  {
+   "num": "301",
+   "scene": "S3 学术话题",
+   "word": "motivation",
+   "phonetic": "/ˌməʊtɪˈveɪʃn/",
+   "type": "n.",
+   "meaning": "动机；积极性",
+   "syn": "drive / incentive / encouragement"
+  },
+  {
+   "num": "302",
+   "scene": "S3 学术话题",
+   "word": "attitude",
+   "phonetic": "/ˈætɪtjuːd/",
+   "type": "n.",
+   "meaning": "态度",
+   "syn": "view / outlook / stance"
+  },
+  {
+   "num": "303",
+   "scene": "S3 学术话题",
+   "word": "theory",
+   "phonetic": "/ˈθɪəri/",
+   "type": "n.",
+   "meaning": "理论；学说",
+   "syn": "model / principle / idea"
+  },
+  {
+   "num": "304",
+   "scene": "S3 学术话题",
+   "word": "research",
+   "phonetic": "/rɪˈsɜːtʃ/",
+   "type": "n./v.",
+   "meaning": "研究",
+   "syn": "study / investigation / inquiry"
+  },
+  {
+   "num": "305",
+   "scene": "S3 学术话题",
+   "word": "experiment",
+   "phonetic": "/ɪkˈsperɪmənt/",
+   "type": "n./v.",
+   "meaning": "实验",
+   "syn": "test / trial / study"
+  },
+  {
+   "num": "306",
+   "scene": "S3 学术话题",
+   "word": "observation",
+   "phonetic": "/ˌɒbzəˈveɪʃn/",
+   "type": "n.",
+   "meaning": "观察",
+   "syn": "monitoring / watching / note"
+  },
+  {
+   "num": "307",
+   "scene": "S3 学术话题",
+   "word": "measurement",
+   "phonetic": "/ˈmeʒəmənt/",
+   "type": "n.",
+   "meaning": "测量；尺寸",
+   "syn": "assessment / calculation / dimension"
+  },
+  {
+   "num": "308",
+   "scene": "S3 学术话题",
+   "word": "factor",
+   "phonetic": "/ˈfæktə/",
+   "type": "n.",
+   "meaning": "因素",
+   "syn": "element / cause / influence"
+  },
+  {
+   "num": "309",
+   "scene": "S3 学术话题",
+   "word": "impact",
+   "phonetic": "/ˈɪmpækt/",
+   "type": "n./v.",
+   "meaning": "影响；冲击",
+   "syn": "effect / influence / consequence"
+  },
+  {
+   "num": "310",
+   "scene": "S3 学术话题",
+   "word": "benefit",
+   "phonetic": "/ˈbenɪfɪt/",
+   "type": "n./v.",
+   "meaning": "益处",
+   "syn": "advantage / gain / profit"
+  },
+  {
+   "num": "311",
+   "scene": "S3 学术话题",
+   "word": "drawback",
+   "phonetic": "/ˈdrɔːbæk/",
+   "type": "n.",
+   "meaning": "缺点；不利之处",
+   "syn": "disadvantage / downside / weakness"
+  },
+  {
+   "num": "312",
+   "scene": "S3 学术话题",
+   "word": "advantage",
+   "phonetic": "/ədˈvɑːntɪdʒ/",
+   "type": "n.",
+   "meaning": "优势；好处",
+   "syn": "benefit / edge / plus"
+  },
+  {
+   "num": "313",
+   "scene": "S3 学术话题",
+   "word": "limitation",
+   "phonetic": "/ˌlɪmɪˈteɪʃn/",
+   "type": "n.",
+   "meaning": "局限；限制",
+   "syn": "restriction / constraint / weakness"
+  },
+  {
+   "num": "314",
+   "scene": "S3 学术话题",
+   "word": "significant",
+   "phonetic": "/sɪɡˈnɪfɪkənt/",
+   "type": "adj.",
+   "meaning": "显著的；重要的",
+   "syn": "notable / considerable / important"
+  },
+  {
+   "num": "315",
+   "scene": "S3 学术话题",
+   "word": "trend",
+   "phonetic": "/trend/",
+   "type": "n.",
+   "meaning": "趋势",
+   "syn": "tendency / pattern / movement"
+  },
+  {
+   "num": "316",
+   "scene": "S3 学术话题",
+   "word": "fluctuate",
+   "phonetic": "/ˈflʌktʃueɪt/",
+   "type": "v.",
+   "meaning": "波动",
+   "syn": "vary / rise and fall / shift"
+  },
+  {
+   "num": "317",
+   "scene": "S3 学术话题",
+   "word": "decline",
+   "phonetic": "/dɪˈklaɪn/",
+   "type": "n./v.",
+   "meaning": "下降；衰退",
+   "syn": "decrease / drop / fall"
+  },
+  {
+   "num": "318",
+   "scene": "S3 学术话题",
+   "word": "increase",
+   "phonetic": "/ɪnˈkriːs/",
+   "type": "n./v.",
+   "meaning": "增加",
+   "syn": "rise / grow / climb"
+  },
+  {
+   "num": "319",
+   "scene": "S3 学术话题",
+   "word": "remain stable",
+   "phonetic": "/rɪˈmeɪn ˈsteɪbl/",
+   "type": "v.",
+   "meaning": "保持稳定",
+   "syn": "stay steady / level off"
+  },
+  {
+   "num": "320",
+   "scene": "S3 学术话题",
+   "word": "proportion",
+   "phonetic": "/prəˈpɔːʃn/",
+   "type": "n.",
+   "meaning": "比例；部分",
+   "syn": "percentage / share / fraction"
+  },
+  {
+   "num": "321",
+   "scene": "S3 学术话题",
+   "word": "percentage",
+   "phonetic": "/pəˈsentɪdʒ/",
+   "type": "n.",
+   "meaning": "百分比",
+   "syn": "proportion / rate / share"
+  },
+  {
+   "num": "322",
+   "scene": "S3 学术话题",
+   "word": "majority",
+   "phonetic": "/məˈdʒɒrəti/",
+   "type": "n.",
+   "meaning": "大多数",
+   "syn": "most / bulk / greater part"
+  },
+  {
+   "num": "323",
+   "scene": "S3 学术话题",
+   "word": "minority",
+   "phonetic": "/maɪˈnɒrəti/",
+   "type": "n.",
+   "meaning": "少数",
+   "syn": "small number / few"
+  },
+  {
+   "num": "324",
+   "scene": "S4 讲座学术",
+   "word": "archaeology",
+   "phonetic": "/ˌɑːkiˈɒlədʒi/",
+   "type": "n.",
+   "meaning": "考古学",
+   "syn": "study of the past / excavation"
+  },
+  {
+   "num": "325",
+   "scene": "S4 讲座学术",
+   "word": "excavation",
+   "phonetic": "/ˌekskəˈveɪʃn/",
+   "type": "n.",
+   "meaning": "挖掘；发掘",
+   "syn": "dig / unearthing"
+  },
+  {
+   "num": "326",
+   "scene": "S4 讲座学术",
+   "word": "civilisation",
+   "phonetic": "/ˌsɪvəlaɪˈzeɪʃn/",
+   "type": "n.",
+   "meaning": "文明",
+   "syn": "society / culture / empire"
+  },
+  {
+   "num": "327",
+   "scene": "S4 讲座学术",
+   "word": "ancestor",
+   "phonetic": "/ˈænsestə/",
+   "type": "n.",
+   "meaning": "祖先",
+   "syn": "forebear / predecessor"
+  },
+  {
+   "num": "328",
+   "scene": "S4 讲座学术",
+   "word": "settlement",
+   "phonetic": "/ˈsetlmənt/",
+   "type": "n.",
+   "meaning": "定居点",
+   "syn": "village / community / colony"
+  },
+  {
+   "num": "329",
+   "scene": "S4 讲座学术",
+   "word": "pottery",
+   "phonetic": "/ˈpɒtəri/",
+   "type": "n.",
+   "meaning": "陶器",
+   "syn": "ceramics / earthenware"
+  },
+  {
+   "num": "330",
+   "scene": "S4 讲座学术",
+   "word": "tool",
+   "phonetic": "/tuːl/",
+   "type": "n.",
+   "meaning": "工具",
+   "syn": "implement / instrument / device"
+  },
+  {
+   "num": "331",
+   "scene": "S4 讲座学术",
+   "word": "remains",
+   "phonetic": "/rɪˈmeɪnz/",
+   "type": "n.",
+   "meaning": "遗迹；遗骸",
+   "syn": "remnants / relics / ruins"
+  },
+  {
+   "num": "332",
+   "scene": "S4 讲座学术",
+   "word": "preserve",
+   "phonetic": "/prɪˈzɜːv/",
+   "type": "v.",
+   "meaning": "保存；保护",
+   "syn": "conserve / maintain / protect"
+  },
+  {
+   "num": "333",
+   "scene": "S4 讲座学术",
+   "word": "dating",
+   "phonetic": "/ˈdeɪtɪŋ/",
+   "type": "n.",
+   "meaning": "断代；测定年代",
+   "syn": "age estimation / chronology"
+  },
+  {
+   "num": "334",
+   "scene": "S4 讲座学术",
+   "word": "geology",
+   "phonetic": "/dʒiˈɒlədʒi/",
+   "type": "n.",
+   "meaning": "地质学",
+   "syn": "earth science / rock study"
+  },
+  {
+   "num": "335",
+   "scene": "S4 讲座学术",
+   "word": "sediment",
+   "phonetic": "/ˈsedɪmənt/",
+   "type": "n.",
+   "meaning": "沉积物",
+   "syn": "deposit / silt / residue"
+  },
+  {
+   "num": "336",
+   "scene": "S4 讲座学术",
+   "word": "erosion",
+   "phonetic": "/ɪˈrəʊʒn/",
+   "type": "n.",
+   "meaning": "侵蚀",
+   "syn": "wearing away / weathering"
+  },
+  {
+   "num": "337",
+   "scene": "S4 讲座学术",
+   "word": "fossil",
+   "phonetic": "/ˈfɒsl/",
+   "type": "n.",
+   "meaning": "化石",
+   "syn": "remains / relic"
+  },
+  {
+   "num": "338",
+   "scene": "S4 讲座学术",
+   "word": "species",
+   "phonetic": "/ˈspiːʃiːz/",
+   "type": "n.",
+   "meaning": "物种",
+   "syn": "kind / organism / breed"
+  },
+  {
+   "num": "339",
+   "scene": "S4 讲座学术",
+   "word": "evolution",
+   "phonetic": "/ˌiːvəˈluːʃn/",
+   "type": "n.",
+   "meaning": "进化；演变",
+   "syn": "development / adaptation / change"
+  },
+  {
+   "num": "340",
+   "scene": "S4 讲座学术",
+   "word": "adapt",
+   "phonetic": "/əˈdæpt/",
+   "type": "v.",
+   "meaning": "适应",
+   "syn": "adjust / modify / acclimatise"
+  },
+  {
+   "num": "341",
+   "scene": "S4 讲座学术",
+   "word": "extinct",
+   "phonetic": "/ɪkˈstɪŋkt/",
+   "type": "adj.",
+   "meaning": "灭绝的",
+   "syn": "died out / vanished"
+  },
+  {
+   "num": "342",
+   "scene": "S4 讲座学术",
+   "word": "predator",
+   "phonetic": "/ˈpredətə/",
+   "type": "n.",
+   "meaning": "捕食者",
+   "syn": "hunter / killer"
+  },
+  {
+   "num": "343",
+   "scene": "S4 讲座学术",
+   "word": "prey",
+   "phonetic": "/preɪ/",
+   "type": "n.",
+   "meaning": "猎物",
+   "syn": "quarry / victim"
+  },
+  {
+   "num": "344",
+   "scene": "S4 讲座学术",
+   "word": "organism",
+   "phonetic": "/ˈɔːɡənɪzəm/",
+   "type": "n.",
+   "meaning": "生物体",
+   "syn": "creature / life form"
+  },
+  {
+   "num": "345",
+   "scene": "S4 讲座学术",
+   "word": "behaviour",
+   "phonetic": "/bɪˈheɪvjə/",
+   "type": "n.",
+   "meaning": "行为模式",
+   "syn": "conduct / habit / pattern"
+  },
+  {
+   "num": "346",
+   "scene": "S4 讲座学术",
+   "word": "pattern",
+   "phonetic": "/ˈpætn/",
+   "type": "n.",
+   "meaning": "模式；规律",
+   "syn": "regularity / trend / arrangement"
+  },
+  {
+   "num": "347",
+   "scene": "S4 讲座学术",
+   "word": "function",
+   "phonetic": "/ˈfʌŋkʃn/",
+   "type": "n./v.",
+   "meaning": "功能；作用",
+   "syn": "role / purpose / operate"
+  },
+  {
+   "num": "348",
+   "scene": "S4 讲座学术",
+   "word": "structure",
+   "phonetic": "/ˈstrʌktʃə/",
+   "type": "n.",
+   "meaning": "构造",
+   "syn": "framework / make-up"
+  },
+  {
+   "num": "349",
+   "scene": "S4 讲座学术",
+   "word": "process",
+   "phonetic": "/ˈprəʊses/",
+   "type": "n./v.",
+   "meaning": "过程",
+   "syn": "procedure / method / handle"
+  },
+  {
+   "num": "350",
+   "scene": "S4 讲座学术",
+   "word": "cycle",
+   "phonetic": "/ˈsaɪkl/",
+   "type": "n.",
+   "meaning": "循环；周期",
+   "syn": "rotation / sequence / loop"
+  },
+  {
+   "num": "351",
+   "scene": "S4 讲座学术",
+   "word": "capacity",
+   "phonetic": "/kəˈpæsəti/",
+   "type": "n.",
+   "meaning": "能力；容量",
+   "syn": "ability / volume / potential"
+  },
+  {
+   "num": "352",
+   "scene": "S4 讲座学术",
+   "word": "efficiency",
+   "phonetic": "/ɪˈfɪʃnsi/",
+   "type": "n.",
+   "meaning": "效率",
+   "syn": "productivity / effectiveness"
+  },
+  {
+   "num": "353",
+   "scene": "S4 讲座学术",
+   "word": "innovation",
+   "phonetic": "/ˌɪnəˈveɪʃn/",
+   "type": "n.",
+   "meaning": "创新",
+   "syn": "invention / breakthrough / novelty"
+  },
+  {
+   "num": "354",
+   "scene": "S4 讲座学术",
+   "word": "invention",
+   "phonetic": "/ɪnˈvenʃn/",
+   "type": "n.",
+   "meaning": "发明",
+   "syn": "creation / discovery / device"
+  },
+  {
+   "num": "355",
+   "scene": "S4 讲座学术",
+   "word": "device",
+   "phonetic": "/dɪˈvaɪs/",
+   "type": "n.",
+   "meaning": "装置；设备",
+   "syn": "instrument / gadget / apparatus"
+  },
+  {
+   "num": "356",
+   "scene": "S4 讲座学术",
+   "word": "equipment",
+   "phonetic": "/ɪˈkwɪpmənt/",
+   "type": "n.",
+   "meaning": "设备（不可数）",
+   "syn": "gear / apparatus / tools"
+  },
+  {
+   "num": "357",
+   "scene": "S4 讲座学术",
+   "word": "material",
+   "phonetic": "/məˈtɪəriəl/",
+   "type": "n.",
+   "meaning": "材料",
+   "syn": "substance / matter / fabric"
+  },
+  {
+   "num": "358",
+   "scene": "S4 讲座学术",
+   "word": "substance",
+   "phonetic": "/ˈsʌbstəns/",
+   "type": "n.",
+   "meaning": "物质",
+   "syn": "material / matter / element"
+  },
+  {
+   "num": "359",
+   "scene": "S4 讲座学术",
+   "word": "chemical",
+   "phonetic": "/ˈkemɪkl/",
+   "type": "n./adj.",
+   "meaning": "化学品；化学的",
+   "syn": "compound / synthetic"
+  },
+  {
+   "num": "360",
+   "scene": "S4 讲座学术",
+   "word": "temperature",
+   "phonetic": "/ˈtemprətʃə/",
+   "type": "n.",
+   "meaning": "温度",
+   "syn": "heat level / warmth"
+  },
+  {
+   "num": "361",
+   "scene": "S4 讲座学术",
+   "word": "pressure",
+   "phonetic": "/ˈpreʃə/",
+   "type": "n.",
+   "meaning": "压力",
+   "syn": "force / strain / stress"
+  },
+  {
+   "num": "362",
+   "scene": "S4 讲座学术",
+   "word": "gravity",
+   "phonetic": "/ˈɡrævəti/",
+   "type": "n.",
+   "meaning": "重力",
+   "syn": "gravitational force / pull"
+  },
+  {
+   "num": "363",
+   "scene": "S4 讲座学术",
+   "word": "energy",
+   "phonetic": "/ˈenədʒi/",
+   "type": "n.",
+   "meaning": "能量",
+   "syn": "power / force / vigour"
+  },
+  {
+   "num": "364",
+   "scene": "S4 讲座学术",
+   "word": "theory",
+   "phonetic": "/ˈθɪəri/",
+   "type": "n.",
+   "meaning": "理论",
+   "syn": "hypothesis / model / doctrine"
+  },
+  {
+   "num": "365",
+   "scene": "S4 讲座学术",
+   "word": "principle",
+   "phonetic": "/ˈprɪnsəpl/",
+   "type": "n.",
+   "meaning": "原理；原则",
+   "syn": "rule / law / basis"
+  },
+  {
+   "num": "366",
+   "scene": "S4 讲座学术",
+   "word": "evidence",
+   "phonetic": "/ˈevɪdəns/",
+   "type": "n.",
+   "meaning": "证据",
+   "syn": "proof / data / testimony"
+  },
+  {
+   "num": "367",
+   "scene": "S4 讲座学术",
+   "word": "analysis",
+   "phonetic": "/əˈnæləsɪs/",
+   "type": "n.",
+   "meaning": "分析",
+   "syn": "examination / breakdown / study"
+  },
+  {
+   "num": "368",
+   "scene": "S4 讲座学术",
+   "word": "conclusion",
+   "phonetic": "/kənˈkluːʒn/",
+   "type": "n.",
+   "meaning": "结论",
+   "syn": "deduction / finding / verdict"
+  },
+  {
+   "num": "369",
+   "scene": "S4 讲座学术",
+   "word": "hypothesis",
+   "phonetic": "/haɪˈpɒθəsɪs/",
+   "type": "n.",
+   "meaning": "假说",
+   "syn": "proposition / theory / premise"
+  },
+  {
+   "num": "370",
+   "scene": "S4 讲座学术",
+   "word": "debate",
+   "phonetic": "/dɪˈbeɪt/",
+   "type": "n./v.",
+   "meaning": "争论；辩论",
+   "syn": "discussion / argument / dispute"
+  },
+  {
+   "num": "371",
+   "scene": "S4 讲座学术",
+   "word": "controversial",
+   "phonetic": "/ˌkɒntrəˈvɜːʃl/",
+   "type": "adj.",
+   "meaning": "有争议的",
+   "syn": "disputed / contentious / debatable"
+  },
+  {
+   "num": "372",
+   "scene": "S4 讲座学术",
+   "word": "consensus",
+   "phonetic": "/kənˈsensəs/",
+   "type": "n.",
+   "meaning": "共识",
+   "syn": "agreement / general view"
+  },
+  {
+   "num": "373",
+   "scene": "S4 讲座学术",
+   "word": "assumption",
+   "phonetic": "/əˈsʌmpʃn/",
+   "type": "n.",
+   "meaning": "假设；臆断",
+   "syn": "presumption / belief / premise"
+  },
+  {
+   "num": "374",
+   "scene": "S4 讲座学术",
+   "word": "perspective",
+   "phonetic": "/pəˈspektɪv/",
+   "type": "n.",
+   "meaning": "视角；观点",
+   "syn": "viewpoint / angle / outlook"
+  },
+  {
+   "num": "375",
+   "scene": "S4 讲座学术",
+   "word": "approach",
+   "phonetic": "/əˈprəʊtʃ/",
+   "type": "n./v.",
+   "meaning": "方法；途径",
+   "syn": "method / strategy / way"
+  },
+  {
+   "num": "376",
+   "scene": "S4 讲座学术",
+   "word": "framework",
+   "phonetic": "/ˈfreɪmwɜːk/",
+   "type": "n.",
+   "meaning": "框架",
+   "syn": "structure / model / system"
+  },
+  {
+   "num": "377",
+   "scene": "S4 讲座学术",
+   "word": "context",
+   "phonetic": "/ˈkɒntekst/",
+   "type": "n.",
+   "meaning": "背景；语境",
+   "syn": "setting / background / situation"
+  },
+  {
+   "num": "378",
+   "scene": "S4 讲座学术",
+   "word": "scope",
+   "phonetic": "/skəʊp/",
+   "type": "n.",
+   "meaning": "范围",
+   "syn": "range / extent / reach"
+  },
+  {
+   "num": "379",
+   "scene": "S4 讲座学术",
+   "word": "factor",
+   "phonetic": "/ˈfæktə/",
+   "type": "n.",
+   "meaning": "因素",
+   "syn": "element / cause / variable"
+  },
+  {
+   "num": "380",
+   "scene": "S4 讲座学术",
+   "word": "variable",
+   "phonetic": "/ˈveəriəbl/",
+   "type": "n./adj.",
+   "meaning": "变量",
+   "syn": "factor / changeable element"
+  },
+  {
+   "num": "381",
+   "scene": "S4 讲座学术",
+   "word": "correlation",
+   "phonetic": "/ˌkɒrəˈleɪʃn/",
+   "type": "n.",
+   "meaning": "相关性",
+   "syn": "link / connection / relationship"
+  },
+  {
+   "num": "382",
+   "scene": "S4 讲座学术",
+   "word": "cause",
+   "phonetic": "/kɔːz/",
+   "type": "n./v.",
+   "meaning": "原因；导致",
+   "syn": "reason / lead to / result in"
+  },
+  {
+   "num": "383",
+   "scene": "S4 讲座学术",
+   "word": "consequence",
+   "phonetic": "/ˈkɒnsɪkwəns/",
+   "type": "n.",
+   "meaning": "结果；后果",
+   "syn": "result / effect / outcome"
+  },
+  {
+   "num": "384",
+   "scene": "S4 讲座学术",
+   "word": "predict",
+   "phonetic": "/prɪˈdɪkt/",
+   "type": "v.",
+   "meaning": "预测",
+   "syn": "forecast / foresee / project"
+  },
+  {
+   "num": "385",
+   "scene": "S4 讲座学术",
+   "word": "estimate",
+   "phonetic": "/ˈestɪmeɪt/",
+   "type": "n./v.",
+   "meaning": "估计",
+   "syn": "calculate roughly / assess"
+  },
+  {
+   "num": "386",
+   "scene": "S4 讲座学术",
+   "word": "monitor",
+   "phonetic": "/ˈmɒnɪtə/",
+   "type": "v./n.",
+   "meaning": "监测",
+   "syn": "track / observe / check"
+  },
+  {
+   "num": "387",
+   "scene": "S4 讲座学术",
+   "word": "demonstrate",
+   "phonetic": "/ˈdemənstreɪt/",
+   "type": "v.",
+   "meaning": "证明；演示",
+   "syn": "show / prove / illustrate"
+  },
+  {
+   "num": "388",
+   "scene": "S4 讲座学术",
+   "word": "indicate",
+   "phonetic": "/ˈɪndɪkeɪt/",
+   "type": "v.",
+   "meaning": "表明；指示",
+   "syn": "show / suggest / signal"
+  },
+  {
+   "num": "389",
+   "scene": "S4 讲座学术",
+   "word": "reveal",
+   "phonetic": "/rɪˈviːl/",
+   "type": "v.",
+   "meaning": "揭示",
+   "syn": "show / disclose / uncover"
+  },
+  {
+   "num": "390",
+   "scene": "S4 讲座学术",
+   "word": "contribute",
+   "phonetic": "/kənˈtrɪbjuːt/",
+   "type": "v.",
+   "meaning": "促成；贡献",
+   "syn": "add to / lead to / donate"
+  },
+  {
+   "num": "391",
+   "scene": "S4 讲座学术",
+   "word": "influence",
+   "phonetic": "/ˈɪnfluəns/",
+   "type": "n./v.",
+   "meaning": "影响",
+   "syn": "affect / shape / impact"
+  },
+  {
+   "num": "392",
+   "scene": "S4 讲座学术",
+   "word": "substitute",
+   "phonetic": "/ˈsʌbstɪtjuːt/",
+   "type": "n./v.",
+   "meaning": "替代品；替代",
+   "syn": "replacement / swap"
+  },
+  {
+   "num": "393",
+   "scene": "S4 讲座学术",
+   "word": "alternative",
+   "phonetic": "/ɔːlˈtɜːnətɪv/",
+   "type": "n./adj.",
+   "meaning": "替代方案；另类的",
+   "syn": "option / substitute / choice"
+  },
+  {
+   "num": "394",
+   "scene": "S4 讲座学术",
+   "word": "barrier",
+   "phonetic": "/ˈbæriə/",
+   "type": "n.",
+   "meaning": "障碍",
+   "syn": "obstacle / hindrance / hurdle"
+  },
+  {
+   "num": "395",
+   "scene": "S4 讲座学术",
+   "word": "solution",
+   "phonetic": "/səˈluːʃn/",
+   "type": "n.",
+   "meaning": "解决办法",
+   "syn": "answer / remedy / fix"
+  },
+  {
+   "num": "396",
+   "scene": "S4 讲座学术",
+   "word": "resource",
+   "phonetic": "/rɪˈsɔːs/",
+   "type": "n.",
+   "meaning": "资源",
+   "syn": "supply / asset / material"
+  },
+  {
+   "num": "397",
+   "scene": "S4 讲座学术",
+   "word": "demand",
+   "phonetic": "/dɪˈmɑːnd/",
+   "type": "n./v.",
+   "meaning": "需求",
+   "syn": "need / requirement / request"
+  },
+  {
+   "num": "398",
+   "scene": "S4 讲座学术",
+   "word": "supply",
+   "phonetic": "/səˈplaɪ/",
+   "type": "n./v.",
+   "meaning": "供应",
+   "syn": "provision / stock / provide"
+  },
+  {
+   "num": "399",
+   "scene": "S4 讲座学术",
+   "word": "distribution",
+   "phonetic": "/ˌdɪstrɪˈbjuːʃn/",
+   "type": "n.",
+   "meaning": "分布；分配",
+   "syn": "spread / allocation / arrangement"
+  },
+  {
+   "num": "400",
+   "scene": "S4 讲座学术",
+   "word": "proportion",
+   "phonetic": "/prəˈpɔːʃn/",
+   "type": "n.",
+   "meaning": "比例",
+   "syn": "ratio / share / fraction"
+  },
+  {
+   "num": "401",
+   "scene": "S4 讲座学术",
+   "word": "maximum",
+   "phonetic": "/ˈmæksɪməm/",
+   "type": "n./adj.",
+   "meaning": "最大值",
+   "syn": "highest / peak / upper limit"
+  },
+  {
+   "num": "402",
+   "scene": "S4 讲座学术",
+   "word": "minimum",
+   "phonetic": "/ˈmɪnɪməm/",
+   "type": "n./adj.",
+   "meaning": "最小值",
+   "syn": "lowest / least / bottom limit"
+  },
+  {
+   "num": "403",
+   "scene": "S4 讲座学术",
+   "word": "average",
+   "phonetic": "/ˈævərɪdʒ/",
+   "type": "n./adj.",
+   "meaning": "平均值",
+   "syn": "mean / typical / normal"
+  },
+  {
+   "num": "404",
+   "scene": "S4 讲座学术",
+   "word": "rate",
+   "phonetic": "/reɪt/",
+   "type": "n.",
+   "meaning": "比率；速度",
+   "syn": "speed / ratio / frequency"
+  },
+  {
+   "num": "405",
+   "scene": "S4 讲座学术",
+   "word": "gradual",
+   "phonetic": "/ˈɡrædʒuəl/",
+   "type": "adj.",
+   "meaning": "渐进的；缓慢的",
+   "syn": "slow / steady / progressive"
+  },
+  {
+   "num": "406",
+   "scene": "S4 讲座学术",
+   "word": "dramatic",
+   "phonetic": "/drəˈmætɪk/",
+   "type": "adj.",
+   "meaning": "急剧的；显著的",
+   "syn": "sharp / substantial / striking"
+  },
+  {
+   "num": "407",
+   "scene": "S4 讲座学术",
+   "word": "slight",
+   "phonetic": "/slaɪt/",
+   "type": "adj.",
+   "meaning": "轻微的",
+   "syn": "small / minor / modest"
+  },
+  {
+   "num": "408",
+   "scene": "S4 讲座学术",
+   "word": "approximately",
+   "phonetic": "/əˈprɒksɪmətli/",
+   "type": "adv.",
+   "meaning": "大约",
+   "syn": "about / roughly / around"
+  },
+  {
+   "num": "409",
+   "scene": "S4 讲座学术",
+   "word": "respectively",
+   "phonetic": "/rɪˈspektɪvli/",
+   "type": "adv.",
+   "meaning": "分别地",
+   "syn": "in turn / separately"
+  },
+  {
+   "num": "410",
+   "scene": "S1 求职与银行",
+   "word": "vacancy",
+   "phonetic": "/ˈveɪkənsi/",
+   "type": "n.",
+   "meaning": "空缺职位",
+   "syn": "opening / position / job"
+  },
+  {
+   "num": "411",
+   "scene": "S1 求职与银行",
+   "word": "applicant",
+   "phonetic": "/ˈæplɪkənt/",
+   "type": "n.",
+   "meaning": "申请人",
+   "syn": "candidate / job-seeker"
+  },
+  {
+   "num": "412",
+   "scene": "S1 求职与银行",
+   "word": "employer",
+   "phonetic": "/ɪmˈplɔɪə/",
+   "type": "n.",
+   "meaning": "雇主",
+   "syn": "boss / company / management"
+  },
+  {
+   "num": "413",
+   "scene": "S1 求职与银行",
+   "word": "employee",
+   "phonetic": "/ɪmˈplɔɪiː/",
+   "type": "n.",
+   "meaning": "雇员",
+   "syn": "worker / staff member"
+  },
+  {
+   "num": "414",
+   "scene": "S1 求职与银行",
+   "word": "wage",
+   "phonetic": "/weɪdʒ/",
+   "type": "n.",
+   "meaning": "工资（按小时/周）",
+   "syn": "pay / salary / earnings"
+  },
+  {
+   "num": "415",
+   "scene": "S1 求职与银行",
+   "word": "salary",
+   "phonetic": "/ˈsæləri/",
+   "type": "n.",
+   "meaning": "薪水（按月/年）",
+   "syn": "pay / income / earnings"
+  },
+  {
+   "num": "416",
+   "scene": "S1 求职与银行",
+   "word": "shift",
+   "phonetic": "/ʃɪft/",
+   "type": "n.",
+   "meaning": "班次",
+   "syn": "rota / turn / period"
+  },
+  {
+   "num": "417",
+   "scene": "S1 求职与银行",
+   "word": "full-time",
+   "phonetic": "/ˌfʊl ˈtaɪm/",
+   "type": "adj.",
+   "meaning": "全职的",
+   "syn": "permanent / all-week"
+  },
+  {
+   "num": "418",
+   "scene": "S1 求职与银行",
+   "word": "part-time",
+   "phonetic": "/ˌpɑːt ˈtaɪm/",
+   "type": "adj.",
+   "meaning": "兼职的",
+   "syn": "casual / temporary"
+  },
+  {
+   "num": "419",
+   "scene": "S1 求职与银行",
+   "word": "experience",
+   "phonetic": "/ɪkˈspɪəriəns/",
+   "type": "n.",
+   "meaning": "经验",
+   "syn": "background / practice / exposure"
+  },
+  {
+   "num": "420",
+   "scene": "S1 求职与银行",
+   "word": "qualification",
+   "phonetic": "/ˌkwɒlɪfɪˈkeɪʃn/",
+   "type": "n.",
+   "meaning": "资格；资历",
+   "syn": "credential / certificate / degree"
+  },
+  {
+   "num": "421",
+   "scene": "S1 求职与银行",
+   "word": "training",
+   "phonetic": "/ˈtreɪnɪŋ/",
+   "type": "n.",
+   "meaning": "培训",
+   "syn": "instruction / coaching / course"
+  },
+  {
+   "num": "422",
+   "scene": "S1 求职与银行",
+   "word": "interview",
+   "phonetic": "/ˈɪntəvjuː/",
+   "type": "n./v.",
+   "meaning": "面试",
+   "syn": "meeting / assessment"
+  },
+  {
+   "num": "423",
+   "scene": "S1 求职与银行",
+   "word": "CV",
+   "phonetic": "/ˌsiː ˈviː/",
+   "type": "n.",
+   "meaning": "简历",
+   "syn": "résumé / curriculum vitae"
+  },
+  {
+   "num": "424",
+   "scene": "S1 求职与银行",
+   "word": "responsibility",
+   "phonetic": "/rɪˌspɒnsəˈbɪləti/",
+   "type": "n.",
+   "meaning": "职责",
+   "syn": "duty / task / obligation"
+  },
+  {
+   "num": "425",
+   "scene": "S1 求职与银行",
+   "word": "staff discount",
+   "phonetic": "/stɑːf ˈdɪskaʊnt/",
+   "type": "n.",
+   "meaning": "员工折扣",
+   "syn": "employee reduction"
+  },
+  {
+   "num": "426",
+   "scene": "S1 求职与银行",
+   "word": "holiday",
+   "phonetic": "/ˈhɒlədeɪ/",
+   "type": "n.",
+   "meaning": "假期",
+   "syn": "vacation / break / leave"
+  },
+  {
+   "num": "427",
+   "scene": "S1 求职与银行",
+   "word": "pension",
+   "phonetic": "/ˈpenʃn/",
+   "type": "n.",
+   "meaning": "养老金",
+   "syn": "retirement fund"
+  },
+  {
+   "num": "428",
+   "scene": "S1 求职与银行",
+   "word": "account",
+   "phonetic": "/əˈkaʊnt/",
+   "type": "n.",
+   "meaning": "账户",
+   "syn": "account number / ledger"
+  },
+  {
+   "num": "429",
+   "scene": "S1 求职与银行",
+   "word": "balance",
+   "phonetic": "/ˈbæləns/",
+   "type": "n.",
+   "meaning": "余额",
+   "syn": "remainder / amount left"
+  },
+  {
+   "num": "430",
+   "scene": "S1 求职与银行",
+   "word": "withdraw",
+   "phonetic": "/wɪðˈdrɔː/",
+   "type": "v.",
+   "meaning": "取款",
+   "syn": "take out / remove"
+  },
+  {
+   "num": "431",
+   "scene": "S1 求职与银行",
+   "word": "deposit money",
+   "phonetic": "/dɪˈpɒzɪt ˈmʌni/",
+   "type": "v.",
+   "meaning": "存钱",
+   "syn": "pay in / credit"
+  },
+  {
+   "num": "432",
+   "scene": "S1 求职与银行",
+   "word": "transfer",
+   "phonetic": "/ˈtrænsfɜː/",
+   "type": "n./v.",
+   "meaning": "转账",
+   "syn": "send / move funds"
+  },
+  {
+   "num": "433",
+   "scene": "S1 求职与银行",
+   "word": "interest rate",
+   "phonetic": "/ˈɪntrəst reɪt/",
+   "type": "n.",
+   "meaning": "利率",
+   "syn": "rate of return"
+  },
+  {
+   "num": "434",
+   "scene": "S1 求职与银行",
+   "word": "overdraft",
+   "phonetic": "/ˈəʊvədrɑːft/",
+   "type": "n.",
+   "meaning": "透支额",
+   "syn": "credit limit / deficit"
+  },
+  {
+   "num": "435",
+   "scene": "S1 求职与银行",
+   "word": "statement",
+   "phonetic": "/ˈsteɪtmənt/",
+   "type": "n.",
+   "meaning": "对账单；陈述",
+   "syn": "record / report / account summary"
+  },
+  {
+   "num": "436",
+   "scene": "S1 求职与银行",
+   "word": "PIN",
+   "phonetic": "/pɪn/",
+   "type": "n.",
+   "meaning": "银行卡密码",
+   "syn": "personal number / code"
+  },
+  {
+   "num": "437",
+   "scene": "S1 求职与银行",
+   "word": "branch",
+   "phonetic": "/brɑːntʃ/",
+   "type": "n.",
+   "meaning": "分行；分支机构",
+   "syn": "office / outlet / division"
+  },
+  {
+   "num": "438",
+   "scene": "S1 求职与银行",
+   "word": "cash machine",
+   "phonetic": "/kæʃ məˈʃiːn/",
+   "type": "n.",
+   "meaning": "取款机",
+   "syn": "ATM / cashpoint"
+  },
+  {
+   "num": "439",
+   "scene": "S1 求职与银行",
+   "word": "currency exchange",
+   "phonetic": "/ˈkʌrənsi ɪksˈtʃeɪndʒ/",
+   "type": "n.",
+   "meaning": "货币兑换",
+   "syn": "bureau de change / forex"
+  },
+  {
+   "num": "440",
+   "scene": "S1 求职与银行",
+   "word": "loan",
+   "phonetic": "/ləʊn/",
+   "type": "n.",
+   "meaning": "贷款",
+   "syn": "advance / credit / mortgage"
+  },
+  {
+   "num": "441",
+   "scene": "S1 求职与银行",
+   "word": "budget",
+   "phonetic": "/ˈbʌdʒɪt/",
+   "type": "n./v.",
+   "meaning": "预算",
+   "syn": "allowance / financial plan"
+  },
+  {
+   "num": "442",
+   "scene": "S2 方位与指路",
+   "word": "opposite",
+   "phonetic": "/ˈɒpəzɪt/",
+   "type": "prep.",
+   "meaning": "在……对面",
+   "syn": "across from / facing"
+  },
+  {
+   "num": "443",
+   "scene": "S2 方位与指路",
+   "word": "opposite to",
+   "phonetic": "/ˈɒpəzɪt tuː/",
+   "type": "prep.",
+   "meaning": "与……相对",
+   "syn": "facing / across from"
+  },
+  {
+   "num": "444",
+   "scene": "S2 方位与指路",
+   "word": "next to",
+   "phonetic": "/nekst tuː/",
+   "type": "prep.",
+   "meaning": "紧邻",
+   "syn": "beside / adjacent to / alongside"
+  },
+  {
+   "num": "445",
+   "scene": "S2 方位与指路",
+   "word": "beside",
+   "phonetic": "/bɪˈsaɪd/",
+   "type": "prep.",
+   "meaning": "在旁边",
+   "syn": "next to / alongside / by"
+  },
+  {
+   "num": "446",
+   "scene": "S2 方位与指路",
+   "word": "behind",
+   "phonetic": "/bɪˈhaɪnd/",
+   "type": "prep.",
+   "meaning": "在……后面",
+   "syn": "at the back of / to the rear of"
+  },
+  {
+   "num": "447",
+   "scene": "S2 方位与指路",
+   "word": "in front of",
+   "phonetic": "/ɪn frʌnt əv/",
+   "type": "prep.",
+   "meaning": "在……前面",
+   "syn": "ahead of / before"
+  },
+  {
+   "num": "448",
+   "scene": "S2 方位与指路",
+   "word": "between",
+   "phonetic": "/bɪˈtwiːn/",
+   "type": "prep.",
+   "meaning": "在两者之间",
+   "syn": "among / amid"
+  },
+  {
+   "num": "449",
+   "scene": "S2 方位与指路",
+   "word": "at the corner of",
+   "phonetic": "/ət ðə ˈkɔːnə əv/",
+   "type": "prep.",
+   "meaning": "在……拐角",
+   "syn": "on the corner / at the junction"
+  },
+  {
+   "num": "450",
+   "scene": "S2 方位与指路",
+   "word": "at the end of",
+   "phonetic": "/ət ði end əv/",
+   "type": "prep.",
+   "meaning": "在……尽头",
+   "syn": "at the far end / bottom of"
+  },
+  {
+   "num": "451",
+   "scene": "S2 方位与指路",
+   "word": "junction",
+   "phonetic": "/ˈdʒʌŋkʃn/",
+   "type": "n.",
+   "meaning": "交叉路口",
+   "syn": "intersection / crossroads"
+  },
+  {
+   "num": "452",
+   "scene": "S2 方位与指路",
+   "word": "crossroads",
+   "phonetic": "/ˈkrɒsrəʊdz/",
+   "type": "n.",
+   "meaning": "十字路口",
+   "syn": "intersection / junction"
+  },
+  {
+   "num": "453",
+   "scene": "S2 方位与指路",
+   "word": "roundabout",
+   "phonetic": "/ˈraʊndəbaʊt/",
+   "type": "n.",
+   "meaning": "环岛",
+   "syn": "traffic circle / rotary"
+  },
+  {
+   "num": "454",
+   "scene": "S2 方位与指路",
+   "word": "traffic lights",
+   "phonetic": "/ˈtræfɪk laɪts/",
+   "type": "n.",
+   "meaning": "红绿灯",
+   "syn": "signals / lights"
+  },
+  {
+   "num": "455",
+   "scene": "S2 方位与指路",
+   "word": "straight ahead",
+   "phonetic": "/streɪt əˈhed/",
+   "type": "adv.",
+   "meaning": "一直向前",
+   "syn": "directly on / forward"
+  },
+  {
+   "num": "456",
+   "scene": "S2 方位与指路",
+   "word": "go past",
+   "phonetic": "/ɡəʊ pɑːst/",
+   "type": "v.",
+   "meaning": "经过",
+   "syn": "pass by / go beyond"
+  },
+  {
+   "num": "457",
+   "scene": "S2 方位与指路",
+   "word": "turn left",
+   "phonetic": "/tɜːn left/",
+   "type": "v.",
+   "meaning": "左转",
+   "syn": "take a left / bear left"
+  },
+  {
+   "num": "458",
+   "scene": "S2 方位与指路",
+   "word": "turn right",
+   "phonetic": "/tɜːn raɪt/",
+   "type": "v.",
+   "meaning": "右转",
+   "syn": "take a right / bear right"
+  },
+  {
+   "num": "459",
+   "scene": "S2 方位与指路",
+   "word": "follow",
+   "phonetic": "/ˈfɒləʊ/",
+   "type": "v.",
+   "meaning": "沿着……走",
+   "syn": "go along / keep to"
+  },
+  {
+   "num": "460",
+   "scene": "S2 方位与指路",
+   "word": "along",
+   "phonetic": "/əˈlɒŋ/",
+   "type": "prep.",
+   "meaning": "沿着",
+   "syn": "down / beside"
+  },
+  {
+   "num": "461",
+   "scene": "S2 方位与指路",
+   "word": "across from",
+   "phonetic": "/əˈkrɒs frɒm/",
+   "type": "prep.",
+   "meaning": "在……对面",
+   "syn": "opposite / facing"
+  },
+  {
+   "num": "462",
+   "scene": "S2 方位与指路",
+   "word": "north",
+   "phonetic": "/nɔːθ/",
+   "type": "n./adj.",
+   "meaning": "北",
+   "syn": "northern / up"
+  },
+  {
+   "num": "463",
+   "scene": "S2 方位与指路",
+   "word": "south",
+   "phonetic": "/saʊθ/",
+   "type": "n./adj.",
+   "meaning": "南",
+   "syn": "southern / down"
+  },
+  {
+   "num": "464",
+   "scene": "S2 方位与指路",
+   "word": "east",
+   "phonetic": "/iːst/",
+   "type": "n./adj.",
+   "meaning": "东",
+   "syn": "eastern"
+  },
+  {
+   "num": "465",
+   "scene": "S2 方位与指路",
+   "word": "west",
+   "phonetic": "/west/",
+   "type": "n./adj.",
+   "meaning": "西",
+   "syn": "western"
+  },
+  {
+   "num": "466",
+   "scene": "S2 方位与指路",
+   "word": "entrance",
+   "phonetic": "/ˈentrəns/",
+   "type": "n.",
+   "meaning": "入口",
+   "syn": "entry / way in / access"
+  },
+  {
+   "num": "467",
+   "scene": "S2 方位与指路",
+   "word": "exit",
+   "phonetic": "/ˈeksɪt/",
+   "type": "n.",
+   "meaning": "出口",
+   "syn": "way out / egress"
+  },
+  {
+   "num": "468",
+   "scene": "S2 方位与指路",
+   "word": "pedestrian crossing",
+   "phonetic": "/pəˈdestriən ˈkrɒsɪŋ/",
+   "type": "n.",
+   "meaning": "人行横道",
+   "syn": "zebra crossing / crosswalk"
+  },
+  {
+   "num": "469",
+   "scene": "S2 方位与指路",
+   "word": "pavement",
+   "phonetic": "/ˈpeɪvmənt/",
+   "type": "n.",
+   "meaning": "人行道",
+   "syn": "sidewalk / footpath"
+  },
+  {
+   "num": "470",
+   "scene": "S2 方位与指路",
+   "word": "footpath",
+   "phonetic": "/ˈfʊtpɑːθ/",
+   "type": "n.",
+   "meaning": "小径；人行小路",
+   "syn": "path / walkway / trail"
+  },
+  {
+   "num": "471",
+   "scene": "S2 方位与指路",
+   "word": "bridge",
+   "phonetic": "/brɪdʒ/",
+   "type": "n.",
+   "meaning": "桥",
+   "syn": "crossing / overpass"
+  },
+  {
+   "num": "472",
+   "scene": "S2 方位与指路",
+   "word": "tunnel",
+   "phonetic": "/ˈtʌnl/",
+   "type": "n.",
+   "meaning": "隧道",
+   "syn": "underpass / passage"
+  },
+  {
+   "num": "473",
+   "scene": "S2 方位与指路",
+   "word": "flyover",
+   "phonetic": "/ˈflaɪəʊvə/",
+   "type": "n.",
+   "meaning": "高架桥",
+   "syn": "overpass / elevated road"
+  },
+  {
+   "num": "474",
+   "scene": "S2 方位与指路",
+   "word": "one-way street",
+   "phonetic": "/ˌwʌn ˈweɪ striːt/",
+   "type": "n.",
+   "meaning": "单行道",
+   "syn": "single direction road"
+  },
+  {
+   "num": "475",
+   "scene": "S2 方位与指路",
+   "word": "postcode",
+   "phonetic": "/ˈpəʊstkəʊd/",
+   "type": "n.",
+   "meaning": "邮编",
+   "syn": "zip code"
+  },
+  {
+   "num": "476",
+   "scene": "S2 方位与指路",
+   "word": "block",
+   "phonetic": "/blɒk/",
+   "type": "n.",
+   "meaning": "街区",
+   "syn": "street section / building"
+  },
+  {
+   "num": "477",
+   "scene": "S2 方位与指路",
+   "word": "landmark",
+   "phonetic": "/ˈlændmɑːk/",
+   "type": "n.",
+   "meaning": "地标建筑",
+   "syn": "reference point / monument"
+  },
+  {
+   "num": "478",
+   "scene": "S2 方位与指路",
+   "word": "distance",
+   "phonetic": "/ˈdɪstəns/",
+   "type": "n.",
+   "meaning": "距离",
+   "syn": "gap / span / stretch"
+  },
+  {
+   "num": "479",
+   "scene": "S2 方位与指路",
+   "word": "minute",
+   "phonetic": "/ˈmɪnɪt/",
+   "type": "n.",
+   "meaning": "分钟",
+   "syn": "moment / short time"
+  },
+  {
+   "num": "480",
+   "scene": "拼写易错词",
+   "word": "February",
+   "phonetic": "/ˈfebruəri/",
+   "type": "n.",
+   "meaning": "二月（注意第一个 r）",
+   "syn": "Feb"
+  },
+  {
+   "num": "481",
+   "scene": "拼写易错词",
+   "word": "Wednesday",
+   "phonetic": "/ˈwenzdeɪ/",
+   "type": "n.",
+   "meaning": "星期三（d 不发音）",
+   "syn": "Wed"
+  },
+  {
+   "num": "482",
+   "scene": "拼写易错词",
+   "word": "restaurant",
+   "phonetic": "/ˈrestrɒnt/",
+   "type": "n.",
+   "meaning": "餐厅",
+   "syn": "café / eatery / diner"
+  },
+  {
+   "num": "483",
+   "scene": "拼写易错词",
+   "word": "accommodation",
+   "phonetic": "/əˌkɒməˈdeɪʃn/",
+   "type": "n.",
+   "meaning": "住宿（双 c 双 m）",
+   "syn": "housing / lodging"
+  },
+  {
+   "num": "484",
+   "scene": "拼写易错词",
+   "word": "necessary",
+   "phonetic": "/ˈnesəsəri/",
+   "type": "adj.",
+   "meaning": "必要的（一个 c 两个 s）",
+   "syn": "essential / required / needed"
+  },
+  {
+   "num": "485",
+   "scene": "拼写易错词",
+   "word": "recommend",
+   "phonetic": "/ˌrekəˈmend/",
+   "type": "v.",
+   "meaning": "推荐（一个 c 两个 m）",
+   "syn": "suggest / advise / endorse"
+  },
+  {
+   "num": "486",
+   "scene": "拼写易错词",
+   "word": "environment",
+   "phonetic": "/ɪnˈvaɪrənmənt/",
+   "type": "n.",
+   "meaning": "环境（中间有 n）",
+   "syn": "surroundings / setting"
+  },
+  {
+   "num": "487",
+   "scene": "拼写易错词",
+   "word": "government",
+   "phonetic": "/ˈɡʌvənmənt/",
+   "type": "n.",
+   "meaning": "政府（中间有 n）",
+   "syn": "authority / administration"
+  },
+  {
+   "num": "488",
+   "scene": "拼写易错词",
+   "word": "committee",
+   "phonetic": "/kəˈmɪti/",
+   "type": "n.",
+   "meaning": "委员会（双 m 双 t 双 e）",
+   "syn": "board / panel / group"
+  },
+  {
+   "num": "489",
+   "scene": "拼写易错词",
+   "word": "schedule",
+   "phonetic": "/ˈʃedjuːl/",
+   "type": "n./v.",
+   "meaning": "日程（sch 开头）",
+   "syn": "timetable / plan"
+  },
+  {
+   "num": "490",
+   "scene": "拼写易错词",
+   "word": "receipt",
+   "phonetic": "/rɪˈsiːt/",
+   "type": "n.",
+   "meaning": "收据（p 不发音）",
+   "syn": "proof of payment / slip"
+  },
+  {
+   "num": "491",
+   "scene": "拼写易错词",
+   "word": "colleague",
+   "phonetic": "/ˈkɒliːɡ/",
+   "type": "n.",
+   "meaning": "同事（-league）",
+   "syn": "coworker / associate"
+  },
+  {
+   "num": "492",
+   "scene": "拼写易错词",
+   "word": "questionnaire",
+   "phonetic": "/ˌkwestʃəˈneə/",
+   "type": "n.",
+   "meaning": "问卷（双 n）",
+   "syn": "survey / form"
+  },
+  {
+   "num": "493",
+   "scene": "拼写易错词",
+   "word": "foreign",
+   "phonetic": "/ˈfɒrən/",
+   "type": "adj.",
+   "meaning": "外国的（ei）",
+   "syn": "overseas / international"
+  },
+  {
+   "num": "494",
+   "scene": "拼写易错词",
+   "word": "science",
+   "phonetic": "/ˈsaɪəns/",
+   "type": "n.",
+   "meaning": "科学（sc）",
+   "syn": "study / discipline"
+  },
+  {
+   "num": "495",
+   "scene": "拼写易错词",
+   "word": "exercise",
+   "phonetic": "/ˈeksəsaɪz/",
+   "type": "n./v.",
+   "meaning": "锻炼（x 后接 e）",
+   "syn": "workout / activity"
+  },
+  {
+   "num": "496",
+   "scene": "拼写易错词",
+   "word": "business",
+   "phonetic": "/ˈbɪznəs/",
+   "type": "n.",
+   "meaning": "商业（双 s）",
+   "syn": "commerce / trade / company"
+  },
+  {
+   "num": "497",
+   "scene": "拼写易错词",
+   "word": "successful",
+   "phonetic": "/səkˈsesfl/",
+   "type": "adj.",
+   "meaning": "成功的（双 c 双 s）",
+   "syn": "prosperous / thriving"
+  },
+  {
+   "num": "498",
+   "scene": "拼写易错词",
+   "word": "opportunity",
+   "phonetic": "/ˌɒpəˈtjuːnəti/",
+   "type": "n.",
+   "meaning": "机会（双 p）",
+   "syn": "chance / opening / prospect"
+  },
+  {
+   "num": "499",
+   "scene": "拼写易错词",
+   "word": "exaggerate",
+   "phonetic": "/ɪɡˈzædʒəreɪt/",
+   "type": "v.",
+   "meaning": "夸大（双 g）",
+   "syn": "overstate / inflate"
+  },
+  {
+   "num": "500",
+   "scene": "拼写易错词",
+   "word": "occasion",
+   "phonetic": "/əˈkeɪʒn/",
+   "type": "n.",
+   "meaning": "场合（双 c 一个 s）",
+   "syn": "event / instance / time"
+  },
+  {
+   "num": "501",
+   "scene": "拼写易错词",
+   "word": "profession",
+   "phonetic": "/prəˈfeʃn/",
+   "type": "n.",
+   "meaning": "职业（双 s）",
+   "syn": "career / occupation"
+  },
+  {
+   "num": "502",
+   "scene": "拼写易错词",
+   "word": "address",
+   "phonetic": "/əˈdres/",
+   "type": "n./v.",
+   "meaning": "地址（双 d 双 s）",
+   "syn": "location / residence"
+  },
+  {
+   "num": "503",
+   "scene": "拼写易错词",
+   "word": "equipment",
+   "phonetic": "/ɪˈkwɪpmənt/",
+   "type": "n.",
+   "meaning": "设备（不可数）",
+   "syn": "apparatus / gear"
+  },
+  {
+   "num": "504",
+   "scene": "拼写易错词",
+   "word": "advertisement",
+   "phonetic": "/ədˈvɜːtɪsmənt/",
+   "type": "n.",
+   "meaning": "广告",
+   "syn": "ad / promotion / notice"
+  },
+  {
+   "num": "505",
+   "scene": "拼写易错词",
+   "word": "temperature",
+   "phonetic": "/ˈtemprətʃə/",
+   "type": "n.",
+   "meaning": "温度（-pera-）",
+   "syn": "heat / warmth"
+  },
+  {
+   "num": "506",
+   "scene": "拼写易错词",
+   "word": "catalogue",
+   "phonetic": "/ˈkætəlɒɡ/",
+   "type": "n.",
+   "meaning": "目录（-logue）",
+   "syn": "list / directory / index"
+  },
+  {
+   "num": "507",
+   "scene": "拼写易错词",
+   "word": "knowledge",
+   "phonetic": "/ˈnɒlɪdʒ/",
+   "type": "n.",
+   "meaning": "知识（k 在开头）",
+   "syn": "understanding / awareness"
+  },
+  {
+   "num": "508",
+   "scene": "拼写易错词",
+   "word": "judgement",
+   "phonetic": "/ˈdʒʌdʒmənt/",
+   "type": "n.",
+   "meaning": "判断（保留 e）",
+   "syn": "assessment / opinion"
+  },
+  {
+   "num": "509",
+   "scene": "拼写易错词",
+   "word": "argue",
+   "phonetic": "/ˈɑːɡjuː/",
+   "type": "v.",
+   "meaning": "争论（-gue 结尾）",
+   "syn": "debate / claim / dispute"
+  },
+  {
+   "num": "510",
+   "scene": "拼写易错词",
+   "word": "building",
+   "phonetic": "/ˈbɪldɪŋ/",
+   "type": "n.",
+   "meaning": "建筑物（d 在 l 前）",
+   "syn": "structure / construction"
+  },
+  {
+   "num": "511",
+   "scene": "拼写易错词",
+   "word": "receive",
+   "phonetic": "/rɪˈsiːv/",
+   "type": "v.",
+   "meaning": "收到（ei）",
+   "syn": "get / obtain / accept"
+  },
+  {
+   "num": "512",
+   "scene": "拼写易错词",
+   "word": "believe",
+   "phonetic": "/bɪˈliːv/",
+   "type": "v.",
+   "meaning": "相信（ie）",
+   "syn": "think / trust / accept"
+  },
+  {
+   "num": "513",
+   "scene": "拼写易错词",
+   "word": "achievement",
+   "phonetic": "/əˈtʃiːvmənt/",
+   "type": "n.",
+   "meaning": "成就（ie）",
+   "syn": "accomplishment / success"
+  },
+  {
+   "num": "514",
+   "scene": "拼写易错词",
+   "word": "definitely",
+   "phonetic": "/ˈdefɪnətli/",
+   "type": "adv.",
+   "meaning": "肯定地",
+   "syn": "certainly / surely"
+  },
+  {
+   "num": "515",
+   "scene": "拼写易错词",
+   "word": "separate",
+   "phonetic": "/ˈsepəreɪt/",
+   "type": "adj./v.",
+   "meaning": "分开的（-para-）",
+   "syn": "divide / distinct / split"
+  },
+  {
+   "num": "516",
+   "scene": "拼写易错词",
+   "word": "maintenance",
+   "phonetic": "/ˈmeɪntənəns/",
+   "type": "n.",
+   "meaning": "维护；保养（-ten-）",
+   "syn": "upkeep / servicing / repair"
+  }
+ ]
+}
