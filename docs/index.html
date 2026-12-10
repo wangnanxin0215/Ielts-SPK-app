@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="stylesheet" href="main-BBH4KZVP.css" /></head><body><div id="app"></div><div id="root"></div><script>;(() => {
+  const installed = Symbol.for('web-creator:anchor-navigation')
+  if (document[installed]) return
+  document[installed] = true
+
+  document.addEventListener('click', (event) => {
+    if (
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return
+    }
+
+    const link = event.target?.closest?.('a[href]')
+    if (
+      !link ||
+      link.hasAttribute('download') ||
+      (link.target && link.target.toLowerCase() !== '_self')
+    ) {
+      return
+    }
+
+    let url
+    let id
+    try {
+      url = new URL(link.href, document.baseURI)
+      id = decodeURIComponent(url.hash.slice(1))
+    } catch {
+      return
+    }
+
+    if (
+      url.origin !== location.origin ||
+      url.pathname !== location.pathname ||
+      url.search !== location.search ||
+      !id ||
+      id.startsWith('/') ||
+      id.startsWith('!')
+    ) {
+      return
+    }
+
+    const target = document.getElementById(id)
+    if (!target) return
+
+    // HashRouter owns the URL hash. Scroll to existing sections without
+    // turning their IDs into routes and unmounting the current page.
+    event.preventDefault()
+    target.scrollIntoView({ block: 'start' })
+  })
+})()
+</script><script src="main-HU35H64M.js"></script></body></html>
