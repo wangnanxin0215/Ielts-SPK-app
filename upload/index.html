@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#26483c" />
+  <meta name="description" content="fluently · 雅思词汇与听说练习工作台：按听力场景刷词、情景对话、发音跟读与学习进度追踪。" />
+  <title>fluently · 雅思听说工作台</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 图标精灵：全部内联，零外部请求，离线可用 -->
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-audio" viewBox="0 0 24 24"><path d="M2 10v4M6 7v10M10 4v16M14 8v8M18 6v12M22 10v4"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-9-1 2-2 3-3 3 0-3-1-5-3-7 0 4-4 6-4 13 0 4 3 7 7 7Z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 0 4 22V4.5ZM4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5ZM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8V4Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 4h4v16H7zM13 4h4v16h-4z"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><path d="M5 5h14v14H5z"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 1-2Zm16 0h-3v6h2a2 2 0 0 0 2-2v-2a2 2 0 0 0-1-2Z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM19 17l.7 2.3L22 20l-2.3.7L19 23l-.7-2.3L16 20l2.3-.7L19 17Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 1-1 1.7M12 17h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m3 11 18-8-8 18-2-8-8-2Z"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h11a4 4 0 0 0 .5-8A6 6 0 0 0 6.6 8.5 4.8 4.8 0 0 0 7 18Z"/></symbol>
+    <symbol id="i-cloud-off" viewBox="0 0 24 24"><path d="M3 3l18 18M7 18h11a4 4 0 0 0 2.5-7.1M6.6 8.5A6 6 0 0 0 6.2 10 4.8 4.8 0 0 0 7 18"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="fluently 首页">
+      <span class="brand-mark"><svg class="ic"><use href="#i-audio"/></svg></span>
+      <span class="brand-name">fluent<span>ly</span></span>
+    </a>
+    <nav class="topnav" aria-label="主导航">
+      <a href="#vocabulary" class="is-active">今日学习</a>
+      <a href="#conversation">情景对话</a>
+      <a href="#practice">发音练习</a>
+    </nav>
+    <div class="topbar-right">
+      <button id="syncBadge" class="sync-badge" type="button" title="查看同步状态">
+        <svg class="ic"><use href="#i-cloud-off"/></svg><span>本地模式</span>
+      </button>
+      <span class="streak-badge"><svg class="ic"><use href="#i-flame"/></svg><span id="streakText">0 天连学</span></span>
+      <button id="avatarBtn" class="avatar" type="button" aria-label="个人设置">L</button>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="welcome">
+      <div class="welcome-left">
+        <p class="eyebrow" id="todayLabel">TODAY</p>
+        <h1 id="greeting">早上好 <span class="sun">☀</span></h1>
+        <p class="subtitle">每天一点进步，让流利成为习惯。</p>
+      </div>
+      <div class="goal-card">
+        <span class="goal-icon"><svg class="ic"><use href="#i-book"/></svg></span>
+        <div class="goal-body">
+          <div class="goal-row"><span class="goal-title">今日学习目标</span><span class="goal-count" id="goalCount">0 / 5</span></div>
+          <div class="progress-track"><div class="progress-fill" id="goalFill" style="width:0%"></div></div>
+          <p class="goal-note" id="goalNote">刷词、对话或跟读任意一项即计入目标</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <!-- 左列 -->
+      <div class="col">
+        <!-- 词汇卡 -->
+        <section id="vocabulary" class="card vocab-card">
+          <div class="card-head">
+            <div>
+              <div class="kicker"><span class="dot"></span>TODAY'S VOCABULARY</div>
+              <p class="kicker-sub">按听力场景刷词，贴近真题语境。</p>
+            </div>
+            <div class="head-tags">
+              <span class="tag tag-green" id="sceneTag">S3 学术话题</span>
+              <span class="tag tag-grey" id="wordCounter">词汇 01 / 09</span>
+            </div>
+          </div>
+
+          <div class="scene-tabs" id="sceneTabs" role="tablist" aria-label="听力场景"></div>
+
+          <div class="word-block">
+            <div class="word-main">
+              <div class="word-line">
+                <h2 id="wordText">sustainable</h2>
+                <button id="speakWord" class="round-btn" type="button" aria-label="听单词发音"><svg class="ic"><use href="#i-volume"/></svg></button>
+                <span class="phonetic" id="wordPhonetic"></span>
+              </div>
+              <div class="word-meta">
+                <span class="pos" id="wordType"></span>
+                <span class="meaning" id="wordMeaning"></span>
+              </div>
+            </div>
+            <button id="toggleTrans" class="text-btn" type="button"><svg class="ic"><use href="#i-help"/></svg><span>隐藏翻译</span></button>
+          </div>
+
+          <div class="example-box">
+            <p class="example-en" id="wordExample"></p>
+            <p class="example-zh" id="wordTranslation"></p>
+          </div>
+
+          <div class="vocab-foot">
+            <div class="hint-line">
+              <svg class="ic"><use href="#i-headphones"/></svg>
+              <span>美式发音 · 跟读练习</span>
+              <span class="sep">·</span>
+              <div class="rate-switch" id="rateSwitch" role="group" aria-label="朗读语速">
+                <button type="button" data-rate="0.75">0.75×</button>
+                <button type="button" data-rate="0.9" class="is-active">0.9×</button>
+                <button type="button" data-rate="1">1.0×</button>
+              </div>
+            </div>
+            <div class="btn-row">
+              <button id="playScene" class="btn btn-ghost" type="button" title="连续朗读本场景全部例句"><svg class="ic"><use href="#i-headphones"/></svg>听本场景</button>
+              <button id="speakExample" class="btn btn-ghost" type="button"><svg class="ic"><use href="#i-play"/></svg>跟读例句</button>
+              <button id="knowWord" class="btn btn-primary" type="button">认识 <svg class="ic"><use href="#i-right"/></svg></button>
+            </div>
+          </div>
+          <p class="speaking-tip" id="speakingTip" hidden><svg class="ic"><use href="#i-audio"/></svg>正在朗读…</p>
+        </section>
+
+        <!-- 发音跟读卡 -->
+        <section id="practice" class="card pron-card">
+          <div class="card-head">
+            <div class="kicker kicker-light"><svg class="ic"><use href="#i-mic"/></svg>PRONUNCIATION STUDIO</div>
+            <span class="tag tag-outline">跟读练习</span>
+          </div>
+          <h2 class="pron-title">让每个音节都更清晰</h2>
+          <p class="pron-sub">按顺序跟读每一句，也可以返回前面重复练习。</p>
+
+          <div class="sentence-box">
+            <p class="sentence-en" id="sentenceText"></p>
+            <p class="sentence-meta">重点词：<strong id="sentenceFocus"></strong> <span id="sentencePhonetic"></span></p>
+            <p class="sentence-tip" id="sentenceTip"></p>
+          </div>
+
+          <div class="btn-row pron-actions">
+            <button id="speakSentence" class="btn btn-outline-light" type="button"><svg class="ic"><use href="#i-volume"/></svg>听标准发音</button>
+            <button id="recordBtn" class="btn btn-gold" type="button"><svg class="ic"><use href="#i-mic"/></svg><span>开始跟读</span></button>
+          </div>
+
+          <div class="record-timer" id="recordTimer" hidden><span class="rec-dot"></span><span id="recordSeconds">0.0</span> s</div>
+          <p class="notice" id="pronNotice" aria-live="polite" hidden></p>
+          <div class="playback" id="playback" hidden>
+            <audio id="audioPlayer" controls></audio>
+            <span>听一遍自己的发音，再对照上方提示做微调。</span>
+          </div>
+
+          <div class="pron-foot">
+            <span id="sentenceCounter">句子 1 / 4</span>
+            <div class="btn-row">
+              <button id="prevSentence" class="pill" type="button"><svg class="ic"><use href="#i-left"/></svg>上一句</button>
+              <button id="nextSentence" class="pill" type="button">下一句<svg class="ic"><use href="#i-right"/></svg></button>
+            </div>
+          </div>
+          <p class="disclaimer">发音识别与自动评分需连接语音分析服务；当前提供录音、本地回放、标准发音参考与重点发音提示。</p>
+        </section>
+      </div>
+
+      <!-- 右列 -->
+      <div class="col">
+        <!-- 情景对话卡 -->
+        <section id="conversation" class="card conv-card">
+          <div class="card-head">
+            <div class="kicker"><span class="mini-icon"><svg class="ic"><use href="#i-audio"/></svg></span>REAL-LIFE SPEAKING</div>
+            <span class="tag tag-green">PART 2</span>
+          </div>
+          <h2 class="conv-title" id="convTitle">围绕当前单词说一段话</h2>
+          <p class="conv-sub" id="convSubtitle"></p>
+
+          <div class="chat" id="chat" aria-live="polite"></div>
+
+          <div class="composer">
+            <textarea id="draft" rows="2" placeholder="用 2–3 句英文回答上面的问题，或点击麦克风语音输入。"></textarea>
+            <div class="composer-actions">
+              <button id="speechBtn" class="btn btn-ghost" type="button"><svg class="ic"><use href="#i-mic"/></svg><span>语音输入</span></button>
+              <button id="sendBtn" class="btn btn-primary" type="button">发送<svg class="ic"><use href="#i-send"/></svg></button>
+            </div>
+            <div class="composer-foot">
+              <span id="composerHint">练习重点：sustainable · make a difference</span>
+              <button id="resetConv" class="text-btn" type="button"><svg class="ic"><use href="#i-reset"/></svg>重置对话</button>
+            </div>
+            <p class="speech-hint" id="speechHint" hidden></p>
+          </div>
+        </section>
+
+        <!-- 本周学习卡 -->
+        <section id="progressNav" class="card progress-card">
+          <div class="card-head">
+            <h2 class="section-title">本周学习</h2>
+            <button id="toggleWeek" class="icon-btn" type="button" aria-label="展开本周明细"><svg class="ic"><use href="#i-chevron"/></svg></button>
+          </div>
+          <div class="chart" id="weekChart"></div>
+          <div class="week-detail" id="weekDetail" hidden></div>
+          <div class="week-foot"><span>本周累计学习</span><strong id="weekTotal">0 分钟</strong></div>
+        </section>
+
+        <!-- 复习提示 -->
+        <div class="review-note">
+          <span class="review-icon"><svg class="ic"><use href="#i-sparkles"/></svg></span>
+          <div>
+            <p class="review-title">间隔复习正合适</p>
+            <p class="review-body" id="reviewText">先认识几个词，系统会自动为你安排复习。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <span>每天 10 分钟，让英语自然发生。</span>
+      <span class="footer-right"><svg class="ic"><use href="#i-clock"/></svg>记得保持你的学习节奏</span>
+    </footer>
+  </main>
+
+  <!-- 移动端底部导航 -->
+  <nav class="mobile-tabs" aria-label="移动端导航">
+    <a href="#vocabulary" class="is-active"><svg class="ic"><use href="#i-book"/></svg><span>今日学习</span></a>
+    <a href="#conversation"><svg class="ic"><use href="#i-audio"/></svg><span>情景对话</span></a>
+    <a href="#practice"><svg class="ic"><use href="#i-mic"/></svg><span>发音练习</span></a>
+    <a href="#progressNav" id="progressTab"><svg class="ic"><use href="#i-user"/></svg><span>我的</span></a>
+  </nav>
+
+  <!-- 个人 / 同步 弹层 -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle">个人设置</h2>
+        <button class="icon-btn" type="button" data-close aria-label="关闭"><svg class="ic"><use href="#i-close"/></svg></button>
+      </div>
+
+      <div class="modal-body">
+        <label class="field">
+          <span>称呼</span>
+          <input id="nameInput" type="text" maxlength="20" placeholder="怎么称呼你" />
+        </label>
+        <label class="field">
+          <span>每日目标（次）</span>
+          <input id="goalInput" type="number" min="1" max="30" step="1" />
+        </label>
+
+        <div class="sync-panel">
+          <div class="sync-head">
+            <svg class="ic"><use href="#i-cloud"/></svg>
+            <div><strong>学习记录云同步</strong><p id="syncDesc">当前为本地模式，记录保存在这台设备。</p></div>
+          </div>
+          <div id="cloudSignedOut" class="cloud-form">
+            <label class="field"><span>邮箱</span><input id="emailInput" type="email" autocomplete="email" placeholder="you@example.com" /></label>
+            <button id="sendCodeBtn" class="btn btn-ghost" type="button">获取验证码</button>
+            <label class="field"><span>验证码</span><input id="codeInput" type="text" inputmode="numeric" maxlength="8" placeholder="6 位验证码" /></label>
+            <label class="field"><span>密码（仅首次注册需要，至少 6 位）</span><input id="passwordInput" type="password" autocomplete="new-password" placeholder="已注册用户可留空" /></label>
+            <button id="signInBtn" class="btn btn-primary" type="button">登录 / 注册并同步</button>
+            <p class="cloud-msg" id="cloudMsg" hidden></p>
+          </div>
+          <div id="cloudSignedIn" class="cloud-signed" hidden>
+            <p><svg class="ic"><use href="#i-check"/></svg><span id="cloudUser"></span></p>
+            <button id="signOutBtn" class="btn btn-ghost" type="button">退出登录</button>
+          </div>
+        </div>
+
+        <p class="modal-note" id="modalNote"></p>
+      </div>
+      <div class="modal-foot"><button id="saveProfile" class="btn btn-primary" type="button">保存设置</button></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
