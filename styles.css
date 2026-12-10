@@ -183,6 +183,30 @@ a { color: inherit; text-decoration: none; }
 .speaking-tip { display: flex; align-items: center; gap: 6px; margin: 14px 0 0; font-size: 11px; color: #829170; }
 .speaking-tip .ic { width: 13px; height: 13px; }
 
+/* ---------- 场景朗读字幕 ---------- */
+.scene-caption {
+  margin-top: 16px; border-radius: 16px; padding: 15px 18px 17px;
+  background: var(--green-card); color: #eef3ea;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07);
+}
+.caption-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.caption-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 10px; font-weight: 700; letter-spacing: .06em; color: #c9dcc4; }
+.caption-badge .ic { width: 13px; height: 13px; }
+.caption-count { font-size: 11px; color: #f0d28e; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.caption-track { height: 4px; border-radius: 999px; background: rgba(255, 255, 255, .16); margin: 11px 0 14px; overflow: hidden; }
+.caption-fill { height: 100%; width: 0; border-radius: 999px; background: var(--gold); transition: width .28s ease; }
+.caption-word { display: flex; flex-wrap: wrap; align-items: baseline; gap: 9px; }
+.caption-word strong { font-size: 18px; font-weight: 600; letter-spacing: -.02em; word-break: break-word; }
+.caption-phonetic { font-size: 12px; color: #aebfae; }
+.caption-pos { border-radius: 4px; background: rgba(255, 255, 255, .12); padding: 3px 7px; font-size: 9px; font-weight: 700; letter-spacing: .1em; color: #dfe8d9; }
+.caption-en { margin: 11px 0 0; font-size: 15px; line-height: 1.8; white-space: pre-wrap; word-break: break-word; }
+.cap-w { border-radius: 4px; padding: 1px 1px; transition: background .12s ease, color .12s ease; }
+.cap-w.is-current { background: var(--gold); color: #2b3b30; font-weight: 600; }
+.caption-zh { margin: 8px 0 0; font-size: 12px; line-height: 1.6; color: #c2cec1; }
+.caption-syn { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 9px 0 0; padding-top: 9px; border-top: 1px solid rgba(255, 255, 255, .12); font-size: 11px; color: #aebfae; }
+.caption-syn span { flex: none; color: #f0d28e; }
+.caption-syn b { font-weight: 500; color: #dfe8d9; }
+
 /* ---------- 发音跟读卡 ---------- */
 .pron-card { background: var(--green-card); border-color: transparent; color: #fff; box-shadow: 0 8px 25px rgba(30,55,43,.1); }
 .kicker-light { color: #c1cbb8; }
@@ -353,4 +377,7 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 560px) {
   .bank-form { grid-template-columns: 1fr; }
   .bank-actions .btn { flex: 1; }
+  .scene-caption { padding: 13px 14px 15px; }
+  .caption-word strong { font-size: 16px; }
+  .caption-en { font-size: 14px; }
 }

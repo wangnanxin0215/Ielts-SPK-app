@@ -131,11 +131,29 @@
               </div>
             </div>
             <div class="btn-row">
-              <button id="playScene" class="btn btn-ghost" type="button" title="连续朗读本场景全部例句"><svg class="ic"><use href="#i-headphones"/></svg>听本场景</button>
+              <button id="playScene" class="btn btn-ghost" type="button" title="逐条朗读本场景全部词条，字幕同步跟随"><svg class="ic"><use href="#i-headphones"/></svg>听本场景</button>
               <button id="speakExample" class="btn btn-ghost" type="button"><svg class="ic"><use href="#i-play"/></svg>跟读例句</button>
               <button id="knowWord" class="btn btn-primary" type="button">认识 <svg class="ic"><use href="#i-right"/></svg></button>
             </div>
           </div>
+
+          <!-- 场景朗读字幕：随「听本场景」逐条切换，停止或播完自动隐藏并还原词卡 -->
+          <div class="scene-caption" id="sceneCaption" hidden aria-live="polite">
+            <div class="caption-head">
+              <span class="caption-badge"><svg class="ic"><use href="#i-audio"/></svg><span id="captionMode">场景字幕 · 正在朗读</span></span>
+              <span class="caption-count" id="captionCount">01 / 01</span>
+            </div>
+            <div class="caption-track"><div class="caption-fill" id="captionFill" style="width:0%"></div></div>
+            <div class="caption-word">
+              <strong id="captionWord"></strong>
+              <span class="caption-phonetic" id="captionPhonetic"></span>
+              <span class="caption-pos" id="captionPos"></span>
+            </div>
+            <p class="caption-en" id="captionEn"></p>
+            <p class="caption-zh" id="captionZh"></p>
+            <p class="caption-syn" id="captionSyn" hidden><span>同义替换</span><b id="captionSynText"></b></p>
+          </div>
+
           <p class="speaking-tip" id="speakingTip" hidden><svg class="ic"><use href="#i-audio"/></svg>正在朗读…</p>
         </section>
 

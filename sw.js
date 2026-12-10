@@ -2,7 +2,7 @@
    策略：network-first。永远优先取线上最新版本，只有断网时才回退到缓存，
    避免「改了代码但页面还是旧的」。跨域请求（云 SDK CDN）完全不拦截。 */
 /* 改动任何静态资源后请把版本号 +1，activate 时才会清掉旧的预缓存。 */
-var CACHE = "fluently-v3";
+var CACHE = "fluently-v4";
 var ASSETS = [
   "./", "./index.html", "./styles.css", "./app.js",
   "./data.js", "./config.js", "./icon.svg", "./manifest.webmanifest"

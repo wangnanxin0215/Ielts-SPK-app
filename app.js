@@ -205,7 +205,7 @@
     $("sceneTabs").innerHTML = html;
   }
 
-  function renderWord() {
+  function renderWord(keepSentenceIndex) {
     var w = currentWord();
     if (!w) return;
     var arr = wordsOf(S.scene);
@@ -230,11 +230,12 @@
     $("wordSynonyms").textContent = w.synonyms || "";
     $("draft").placeholder = '尝试用 “' + w.word + '” 说 2–3 句完整的话（也可以点麦克风语音输入）。';
     renderConversationMeta();
-    renderSentences(true);
+    renderSentences(!keepSentenceIndex);
   }
 
   function setScene(key) {
     if (allScenes().indexOf(key) === -1) return;
+    if (TTS.sequenceRunning) endSequence(true);   // 换场景时停掉字幕播放
     var changed = key !== S.scene;
     S.scene = key;
     S.index = 0;
@@ -247,6 +248,7 @@
   }
 
   function nextWord(markKnown) {
+    if (TTS.sequenceRunning) endSequence(true);   // 翻词前先还原词卡
     var w = currentWord();
     if (!w) return;
     if (markKnown) {
@@ -290,11 +292,14 @@
 
   function setSpeaking(on) {
     TTS.active = on;
-    $("speakingTip").hidden = !on;
-    $("speakWord").classList.toggle("is-playing", on);
+    // 序列播放由字幕面板承担状态提示，句间不再让「正在朗读…」闪烁
+    $("speakingTip").hidden = TTS.sequenceRunning || !on;
+    $("speakWord").classList.toggle("is-playing", on || TTS.sequenceRunning);
   }
 
-  function speak(text, rate, onDone) {
+  function speak(text, rate, onDone, onBoundary, fromSequence) {
+    // 单句朗读会 cancel 掉合成队列；若正在「听本场景」，先收尾再读，避免字幕跳句
+    if (!fromSequence && TTS.sequenceRunning) endSequence(true);
     if (!("speechSynthesis" in window) || !text) {
       toast("当前浏览器不支持语音朗读，建议使用 Chrome / Edge / Safari");
       if (onDone) onDone(false);
@@ -312,6 +317,13 @@
     u.pitch = 1;
     u.volume = 1;
     if (TTS.voice) u.voice = TTS.voice;
+    // onboundary 只在 Chrome / Edge 等内核可用，取不到 charIndex 时自动降级为整句字幕
+    if (typeof onBoundary === "function") {
+      u.onboundary = function (ev) {
+        try { onBoundary(typeof ev.charIndex === "number" ? ev.charIndex : -1); }
+        catch (e) { /* ignore */ }
+      };
+    }
     var settled = false;
     function finish(ok) {
       if (settled) return;
@@ -327,26 +339,112 @@
     setTimeout(function () { finish(true); }, Math.min(30000, 2500 + text.length * 90));
   }
 
-  function speakSequence(texts) {
-    if (TTS.sequenceRunning) {
-      TTS.sequenceRunning = false;
-      try { window.speechSynthesis.cancel(); } catch (e) { /* ignore */ }
-      setSpeaking(false);
-      $("playScene").innerHTML = '<svg class="ic"><use href="#i-headphones"/></svg>听本场景';
-      return;
+  /* ---------- 场景朗读字幕 ----------
+     每个场景里只有十余个词条带英文例句（516 核心词表大多没有），旧的
+     「听本场景」只朗读这些例句，页面文字却一直停在当前词，看起来就是
+     字幕不跟随。现在按词条逐条朗读：有例句读例句，无例句读单词本身；
+     字幕面板、词卡、进度条与逐词高亮同步，播完 / 停止后自动还原。 */
+  function captionItems() {
+    return wordsOf(S.scene).map(function (row) {
+      var example = String(row[4] || "").trim();
+      var word = String(row[0] || "").trim();
+      return {
+        word: word, phonetic: row[1] || "", type: row[2] || "", meaning: row[3] || "",
+        example: example, translation: row[5] || "", synonyms: row[6] || "",
+        text: example || word, hasExample: !!example
+      };
+    }).filter(function (it) { return !!it.text; });
+  }
+
+  function renderWordPreview(item, i, total) {
+    // 只更新词卡显示，不改 S.index、不写 localStorage；播放结束由 renderWord 还原
+    $("sceneTag").textContent = S.scene;
+    $("wordCounter").textContent = "字幕 " + pad2(i + 1) + " / " + pad2(total);
+    $("wordText").textContent = item.word;
+    $("wordPhonetic").textContent = item.phonetic;
+    $("wordType").textContent = item.type;
+    $("wordMeaning").textContent = item.meaning;
+    $("wordExample").textContent = item.hasExample
+      ? "“" + item.example + "”"
+      : "本词来自 516 核心词表，暂无例句；先听发音、记同义替换，再跟读下方句子。";
+    $("wordExample").classList.toggle("is-empty", !item.hasExample);
+    $("wordTranslation").textContent = item.translation;
+    $("wordTranslation").hidden = !item.hasExample || !S.showTranslation;
+    $("toggleTrans").hidden = !item.hasExample;
+    $("toggleTrans").querySelector("span").textContent = S.showTranslation ? "隐藏翻译" : "显示翻译";
+    $("speakExample").hidden = !item.hasExample;
+    $("synRow").hidden = !item.synonyms;
+    $("wordSynonyms").textContent = item.synonyms || "";
+  }
+
+  function renderCaption(item, i, total) {
+    $("sceneCaption").hidden = false;
+    $("captionMode").textContent = item.hasExample ? "场景字幕 · 例句朗读" : "场景字幕 · 词条朗读";
+    $("captionCount").textContent = pad2(i + 1) + " / " + pad2(total);
+    $("captionFill").style.width = ((i + 1) / total * 100).toFixed(2) + "%";
+    $("captionWord").textContent = item.word;
+    $("captionPhonetic").textContent = item.phonetic || "";
+    $("captionPos").textContent = item.type || "";
+    $("captionZh").textContent = item.hasExample ? (item.translation || item.meaning) : item.meaning;
+    $("captionZh").hidden = !S.showTranslation;
+    $("captionSyn").hidden = !item.synonyms;
+    $("captionSynText").textContent = item.synonyms || "";
+    // 英文按词拆成 span，onboundary 用 charIndex 定位逐词高亮
+    var parts = (item.text || "").match(/\S+\s*/g) || [];
+    var pos = 0;
+    $("captionEn").innerHTML = parts.map(function (p) {
+      var start = pos; pos += p.length;
+      return '<span class="cap-w" data-start="' + start + '" data-end="' + pos + '">' + esc(p) + "</span>";
+    }).join("");
+    renderWordPreview(item, i, total);
+  }
+
+  function highlightCaption(charIndex) {
+    var spans = $("captionEn").querySelectorAll(".cap-w");
+    if (!spans.length || typeof charIndex !== "number" || charIndex < 0) return;
+    var active = null;
+    for (var i = 0; i < spans.length; i++) {
+      if (charIndex >= Number(spans[i].getAttribute("data-start")) &&
+          charIndex < Number(spans[i].getAttribute("data-end"))) { active = spans[i]; break; }
     }
-    if (!texts.length) return;
+    for (var j = 0; j < spans.length; j++) spans[j].classList.toggle("is-current", spans[j] === active);
+  }
+
+  function hideCaption() {
+    $("sceneCaption").hidden = true;
+    $("captionEn").innerHTML = "";
+    $("captionFill").style.width = "0%";
+  }
+
+  function endSequence(doCancel) {
+    TTS.sequenceRunning = false;
+    if (doCancel) { try { window.speechSynthesis.cancel(); } catch (e) { /* ignore */ } }
+    setSpeaking(false);
+    $("playScene").innerHTML = '<svg class="ic"><use href="#i-headphones"/></svg>听本场景';
+    hideCaption();
+    renderWord(true);   // 还原播放前的词卡，但保留跟读句进度
+  }
+
+  function speakSequence(items) {
+    if (TTS.sequenceRunning) { endSequence(true); return; }
+    var list = (items || []).map(function (it) {
+      return typeof it === "string"
+        ? { text: it, word: "", phonetic: "", type: "", meaning: "", example: it, translation: "", synonyms: "", hasExample: true }
+        : it;
+    }).filter(function (it) { return it && String(it.text || "").trim(); });
+    if (!list.length) { toast("当前场景没有可朗读的内容"); return; }
     TTS.sequenceRunning = true;
     $("playScene").innerHTML = '<svg class="ic"><use href="#i-pause"/></svg>停止播放';
     var i = 0;
     function step() {
-      if (!TTS.sequenceRunning || i >= texts.length) {
-        TTS.sequenceRunning = false;
-        $("playScene").innerHTML = '<svg class="ic"><use href="#i-headphones"/></svg>听本场景';
-        setSpeaking(false);
-        return;
-      }
-      speak(texts[i], Number(S.rate), function () { i += 1; setTimeout(step, 260); });
+      if (!TTS.sequenceRunning) return;
+      if (i >= list.length) { endSequence(false); return; }
+      var item = list[i];
+      renderCaption(item, i, list.length);
+      speak(item.text, Number(S.rate),
+        function () { i += 1; setTimeout(step, 320); },
+        function (idx) { if (TTS.sequenceRunning) highlightCaption(idx); },
+        true);
     }
     step();
   }
@@ -985,6 +1083,7 @@
   }
 
   function refreshAfterBank(preferScene, preferWord) {
+    if (TTS.sequenceRunning) endSequence(true);   // 词库变动时停掉字幕播放
     var scenes = allScenes();
     if (preferScene && scenes.indexOf(preferScene) !== -1) S.scene = preferScene;
     if (scenes.indexOf(S.scene) === -1 || !wordsOf(S.scene).length) S.scene = DEFAULT_SCENE;
@@ -1109,13 +1208,12 @@
     });
     $("speakWord").addEventListener("click", function () { var w = currentWord(); if (w) speak(w.word); });
     $("speakExample").addEventListener("click", function () { var w = currentWord(); if (w) speak(w.example || w.word); });
-    $("playScene").addEventListener("click", function () {
-      speakSequence(wordsOf(S.scene).map(function (row) { return row[4]; }).filter(Boolean));
-    });
+    $("playScene").addEventListener("click", function () { speakSequence(captionItems()); });
     $("toggleTrans").addEventListener("click", function () {
       S.showTranslation = !S.showTranslation;
       save();
       $("wordTranslation").hidden = !S.showTranslation;
+      if (TTS.sequenceRunning) $("captionZh").hidden = !S.showTranslation;
       this.querySelector("span").textContent = S.showTranslation ? "隐藏翻译" : "显示翻译";
     });
     $("knowWord").addEventListener("click", function () { nextWord(true); });
