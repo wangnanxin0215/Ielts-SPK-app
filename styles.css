@@ -381,3 +381,23 @@ a { color: inherit; text-decoration: none; }
   .caption-word strong { font-size: 16px; }
   .caption-en { font-size: 14px; }
 }
+.voice-controls{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    margin-top:8px;
+    flex-wrap:wrap;
+}
+
+.voice-controls select{
+    padding:6px 10px;
+    border-radius:10px;
+    border:1px solid #dcdcdc;
+    background:#fff;
+    font-size:14px;
+    cursor:pointer;
+}
+
+.voice-controls select:hover{
+    border-color:#26483c;
+}
