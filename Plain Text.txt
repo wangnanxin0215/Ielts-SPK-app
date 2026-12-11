@@ -1,3 +1,2 @@
-1 /icon /icon-192.png
-2 /icon /icon /-512.png
-
+/icons/icon-192.png
+/icons/icon-512.png
