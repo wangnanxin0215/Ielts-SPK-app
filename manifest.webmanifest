@@ -1,16 +1,13 @@
 {
+  "id": "/Ielts-SPK-app/",
   "name": "Fluently IELTS Speaking Coach",
   "short_name": "Fluently",
-
   "start_url": "./",
-
   "display": "standalone",
-
+  "orientation": "portrait",
   "background_color": "#ffffff",
-
-  "theme_color": "#2563eb",
-
-  "description": "AI-powered IELTS speaking practice platform",
+  "theme_color": "#26483c",
+  "description": "IELTS vocabulary and speaking practice platform",
 
   "icons": [
     {
