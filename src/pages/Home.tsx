@@ -7,7 +7,10 @@
  * - PronunciationCard：录音跟读练习，可回放自我纠音；  
  * - 右侧进度与复习提示模块。  
  */  
-import { useEffect, useRef, useState } from 'react'  
+import { useEffect, useRef, useState } from 'react'
+
+let speechVoice = 'us'
+let speechRate = 1.0
 import {  
   ArrowDown,  
   ArrowLeft,  
@@ -27,7 +30,8 @@ import {
   Sparkles,  
   Volume2,  
 } from 'lucide-react'  
-/** 单词结构：包含词形、音标、释义与中英例句。 */  
+
+/** 单词结构：包含词形、音标、释义与中英例句。 */  
 type Word = {  
   word: string  
   phonetic: string  
@@ -36,7 +40,8 @@ type Word = {
   example: string  
   translation: string  
 }  
-/** 场景对话中一条消息（用户或「AI」本地规则回复）。 */  
+
+/** 场景对话中一条消息（用户或「AI」本地规则回复）。 */  
 interface ConversationMessage {  
   /** 唯一标识。 */  
   id: number  
@@ -45,7 +50,8 @@ interface ConversationMessage {
   /** 消息正文。 */  
   text: string  
 }  
-/** 按场景分组的雅思听力核心词汇子集（参考你的 516 词表）。 */  
+
+/** 按场景分组的雅思听力核心词汇子集（参考你的 516 词表）。 */  
 const vocabularyByScene: Record<string, Word[]> = {  
   'S1 住宿租房': [  
     {  
@@ -848,14 +854,16 @@ const vocabularyByScene: Record<string, Word[]> = {
     },  
   ],  
 }  
-/** 当前选中的单词回调参数，用于让其他模块与词汇卡联动。 */  
+
+/** 当前选中的单词回调参数，用于让其他模块与词汇卡联动。 */  
 interface ActiveWordPayload {  
   /** 当前选中的单词对象。 */  
   word: Word  
   /** 当前所在的听力场景键。 */  
   scene: keyof typeof vocabularyByScene  
 }  
-/** 首页中的顶部导航与学习进度。 */  
+
+/** 首页中的顶部导航与学习进度。 */  
 function TopBar() {  
   return (  
     <header className="flex items-center justify-between gap-5 border-b border-[#e9e8e2] px-6 py-4 sm:px-10">  
@@ -878,21 +886,76 @@ function TopBar() {
           发音练习  
         </a>  
       </nav>  
-      <div className="flex items-center gap-3">  
-        <div className="hidden items-center gap-1.5 rounded-full bg-[#f4efe2] px-3 py-1.5 text-xs font-semibold text-[#846c38] sm:flex">  
-          <Flame size={14} /> 7 天连学  
-        </div>  
-        <button  
-          aria-label="查看个人资料"  
-          className="grid h-9 w-9 place-items-center rounded-full bg-[#e5e9df] text-xs font-bold text-[#415648]"  
-        >  
-          L  
-        </button>  
-      </div>  
+     <div className="flex items-center gap-3">
+
+  <select
+    onChange={(e) => {
+      speechVoice = e.target.value
+    }}
+    className="rounded border px-2 py-1 text-xs"
+  >
+    <option value="us">🇺🇸 美音</option>
+    <option value="uk">🇬🇧 英音</option>
+  </select>
+
+  <select
+    onChange={(e) => {
+      speechRate = parseFloat(e.target.value)
+    }}
+    className="rounded border px-2 py-1 text-xs"
+  >
+    <option value="0.85">慢速</option>
+    <option value="1.0" selected>标准</option>
+    <option value="1.15">IELTS</option>
+    <option value="1.3">Native</option>
+  </select>
+
+  <div className="hidden items-center gap-1.5 rounded-full bg-[#f4efe2] px-3 py-1.5 text-xs font-semibold text-[#846c38] sm:flex">
+    <Flame size={14} /> 7 天连学
+  </div>
+
+  <button
+    aria-label="查看个人资料"
+    className="grid h-9 w-9 place-items-center rounded-full bg-[#e5e9df] text-xs font-bold text-[#415648]"
+  >
+    L
+  </button>
+
+</div>
     </header>  
   )  
 }  
-/** 学习页面欢迎标题与当日目标。 */  
+
+/** 学习页面欢迎标题与当日目标。 */  
+function getBestVoice(type: 'us' | 'uk' = 'us') {
+
+  const voices =
+    window.speechSynthesis.getVoices()
+
+  if(type === 'uk') {
+
+    return (
+      voices.find(v =>
+        v.name.includes('Google UK English')
+      )
+      ||
+      voices.find(v =>
+        v.lang === 'en-GB'
+      )
+    )
+
+  }
+
+  return (
+    voices.find(v =>
+      v.name.includes('Google US English')
+    )
+    ||
+    voices.find(v =>
+      v.lang === 'en-US'
+    )
+  )
+}
 function WelcomeSection() {  
   return (  
     <section className="mb-7 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">  
@@ -922,26 +985,72 @@ function WelcomeSection() {
     </section>  
   )  
 }  
-/** 重点词汇卡片，支持按场景切换词汇与语音朗读，并把当前单词同步给其他模块。 */  
+
+/** 重点词汇卡片，支持按场景切换词汇与语音朗读，并把当前单词同步给其他模块。 */  
 function VocabularyCard({ onWordChange }: { onWordChange?: (payload: ActiveWordPayload) => void }) {  
   const sceneKeys = Object.keys(vocabularyByScene) as (keyof typeof vocabularyByScene)[]  
   const [scene, setScene] = useState<keyof typeof vocabularyByScene>('S3 学术话题')  
   const [index, setIndex] = useState(0)  
   const [showTranslation, setShowTranslation] = useState(true)  
   const [isPlaying, setIsPlaying] = useState(false)  
-  const words = vocabularyByScene[scene]  
+
+  const words = vocabularyByScene[scene]  
   const word = words[index]  
-  useEffect(() => {  
+
+  useEffect(() => {  
     // 切换场景时重置到第一个单词，并清除播放状态  
     setIndex(0)  
     setIsPlaying(false)  
   }, [scene])  
-  useEffect(() => {  
+
+  useEffect(() => {  
     // 将当前选中的单词同步给外部（首页）  
     onWordChange?.({ word, scene })  
   }, [word, scene, onWordChange])  
-  /** 使用浏览器内置语音朗读当前单词或例句。 */  
-  function speak(text: string) {  
+
+  /** 使用浏览器内置语音朗读当前单词或例句。 */  
+ function speak(text: string) {
+
+  if (
+    typeof window === 'undefined'
+    ||
+    !('speechSynthesis' in window)
+  ) return
+
+  window.speechSynthesis.cancel()
+
+  const utterance =
+    new SpeechSynthesisUtterance(text)
+
+  const voice =
+    getBestVoice(
+      speechVoice as 'us' | 'uk'
+    )
+
+  if(voice){
+
+    utterance.voice = voice
+
+    utterance.lang =
+      voice.lang
+
+  }
+
+  utterance.rate =
+    speechRate
+
+  utterance.pitch = 1.0
+
+  utterance.onstart =
+    () => setIsPlaying(true)
+
+  utterance.onend =
+    () => setIsPlaying(false)
+
+  window.speechSynthesis
+    .speak(utterance)
+}
+  {  
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return  
     window.speechSynthesis.cancel()  
     const utterance = new SpeechSynthesisUtterance(text)  
@@ -951,14 +1060,17 @@ function VocabularyCard({ onWordChange }: { onWordChange?: (payload: ActiveWordP
     utterance.onend = () => setIsPlaying(false)  
     window.speechSynthesis.speak(utterance)  
   }  
-  /** 切换到当前场景中的下一个复习词汇。 */  
+
+  /** 切换到当前场景中的下一个复习词汇。 */  
   function nextWord() {  
     setIndex((current) => (current + 1) % words.length)  
     setIsPlaying(false)  
   }  
-  const currentNumber = String(index + 1).padStart(2, '0')  
+
+  const currentNumber = String(index + 1).padStart(2, '0')  
   const totalNumber = String(words.length).padStart(2, '0')  
-  return (  
+
+  return (  
     <section  
       id="vocabulary"  
       className="rounded-[22px] border border-[#eae9e2] bg-white p-5 shadow-[0_6px_24px_rgba(39,48,37,.035)] sm:p-7"  
@@ -979,7 +1091,8 @@ function VocabularyCard({ onWordChange }: { onWordChange?: (payload: ActiveWordP
           </span>  
         </div>  
       </div>  
-      <div className="mt-4 flex flex-wrap gap-2">  
+
+      <div className="mt-4 flex flex-wrap gap-2">  
         {sceneKeys.map((key) => (  
           <button  
             key={key}  
@@ -995,7 +1108,8 @@ function VocabularyCard({ onWordChange }: { onWordChange?: (payload: ActiveWordP
           </button>  
         ))}  
       </div>  
-      <div className="mt-6 flex flex-col justify-between gap-5 sm:flex-row sm:items-start">  
+
+      <div className="mt-6 flex flex-col justify-between gap-5 sm:flex-row sm:items-start">  
         <div>  
           <div className="flex flex-wrap items-center gap-3">  
             <h2 className="text-[32px] font-semibold leading-none tracking-[-.045em] text-[#263c33] sm:text-[36px]">  
@@ -1024,13 +1138,15 @@ function VocabularyCard({ onWordChange }: { onWordChange?: (payload: ActiveWordP
           <CircleHelp size={14} /> {showTranslation ? '隐藏翻译' : '显示翻译'}  
         </button>  
       </div>  
-      <div className="mt-6 rounded-2xl bg-[#f7f7f2] px-4 py-4 sm:px-5">  
+
+      <div className="mt-6 rounded-2xl bg-[#f7f7f2] px-4 py-4 sm:px-5">  
         <p className="text-sm leading-relaxed text-[#405247]">“{word.example}”</p>  
         {showTranslation && (  
           <p className="mt-1.5 text-xs text-[#96978e]">{word.translation}</p>  
         )}  
       </div>  
-      <div className="mt-5 flex flex-wrap items-center justify-between gap-3">  
+
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-3">  
         <div className="flex items-center gap-1.5 text-[11px] text-[#96978e]">  
           <Headphones size={14} /> 美式发音 · 跟读练习  
         </div>  
@@ -1049,7 +1165,8 @@ function VocabularyCard({ onWordChange }: { onWordChange?: (payload: ActiveWordP
           </button>  
         </div>  
       </div>  
-      {isPlaying && (  
+
+      {isPlaying && (  
         <p className="mt-3 flex items-center gap-1.5 text-[11px] text-[#829170]">  
           <AudioLines size={13} /> 正在朗读…  
         </p>  
@@ -1057,7 +1174,8 @@ function VocabularyCard({ onWordChange }: { onWordChange?: (payload: ActiveWordP
     </section>  
   )  
 }  
-/**  
+
+/**  
  * 场景对话练习卡片：围绕当前词汇进行多轮口语练习。  
  *  
  * 新增：  
@@ -1080,30 +1198,37 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
   const [speechHint, setSpeechHint] = useState<string | null>(null)  
   /** 语音识别实例引用，避免重复创建。 */  
   const recognitionRef = useRef<any | null>(null)  
-  /** 当前话题与提示，根据是否有选中单词动态变化。 */  
+
+  /** 当前话题与提示，根据是否有选中单词动态变化。 */  
   const topicTitle = activeWord ? `围绕 “${activeWord.word}” 说一段话` : '谈谈一个环保的选择'  
   const topicSubtitle = activeWord  
     ? `Try to describe a real situation where you would naturally use the word "${activeWord.word}".`  
     : 'Describe a positive change you have made to your lifestyle.'  
-  const questionEnglish = activeWord  
+
+  const questionEnglish = activeWord  
     ? `Can you use the word "${activeWord.word}" in a sentence about your life?`  
     : 'What sustainable habits have you adopted recently?'  
-  const practiceHint = activeWord ? `练习重点：${activeWord.word}` : '练习重点：sustainable · make a difference'  
-  /** 初始化浏览器语音识别（若可用）。 */  
+
+  const practiceHint = activeWord ? `练习重点：${activeWord.word}` : '练习重点：sustainable · make a difference'  
+
+  /** 初始化浏览器语音识别（若可用）。 */  
   useEffect(() => {  
     if (typeof window === 'undefined') return  
     const SpeechRecognitionClass =  
       // 不同浏览器前缀不同，这里使用 any 规避类型限制。  
       (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition  
-    if (!SpeechRecognitionClass) {  
+
+    if (!SpeechRecognitionClass) {  
       setSpeechSupported(false)  
       return  
     }  
-    const recognition = new SpeechRecognitionClass()  
+
+    const recognition = new SpeechRecognitionClass()  
     recognition.lang = 'en-US'  
     recognition.interimResults = false  
     recognition.maxAlternatives = 1  
-    recognition.onresult = (event: any) => {  
+
+    recognition.onresult = (event: any) => {  
       const transcript = Array.from(event.results)  
         .map((result: any) => result[0]?.transcript ?? '')  
         .join(' ')  
@@ -1112,17 +1237,21 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
       // 将识别结果追加到当前输入框，方便用户再手动修正。  
       setDraft((previous) => (previous ? `${previous} ${transcript}` : transcript))  
     }  
-    recognition.onerror = () => {  
+
+    recognition.onerror = () => {  
       setListening(false)  
       setSpeechHint('语音识别发生错误，请稍后再试或改用键盘输入。')  
     }  
-    recognition.onend = () => {  
+
+    recognition.onend = () => {  
       // 自然结束或被 stop()，统一视为停止监听。  
       setListening(false)  
     }  
-    recognitionRef.current = recognition  
+
+    recognitionRef.current = recognition  
     setSpeechSupported(true)  
-    return () => {  
+
+    return () => {  
       try {  
         recognition.stop()  
       } catch {  
@@ -1131,14 +1260,16 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
       recognitionRef.current = null  
     }  
   }, [])  
-  /** 开关语音输入，将用户语音转成文字填入输入框。 */  
+
+  /** 开关语音输入，将用户语音转成文字填入输入框。 */  
   function toggleSpeechInput() {  
     if (!recognitionRef.current) {  
       setSpeechSupported(false)  
       setSpeechHint('当前浏览器不支持语音识别，请继续使用键盘输入。')  
       return  
     }  
-    if (listening) {  
+
+    if (listening) {  
       // 正在识别时再次点击，主动停止。  
       try {  
         recognitionRef.current.stop()  
@@ -1148,7 +1279,8 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
       setListening(false)  
       return  
     }  
-    // 新一轮语音输入开始前清空上一次的错误提示。  
+
+    // 新一轮语音输入开始前清空上一次的错误提示。  
     setSpeechHint(null)  
     try {  
       recognitionRef.current.start()  
@@ -1159,7 +1291,8 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
       setSpeechHint('语音识别启动过于频繁，请稍等几秒再试一次。')  
     }  
   }  
-  /** 根据轮次生成一个简单的「AI」回复（本地规则模板版）。 */  
+
+  /** 根据轮次生成一个简单的「AI」回复（本地规则模板版）。 */  
   function buildAiReply(nextTurn: number): string {  
     if (activeWord) {  
       const w = activeWord.word  
@@ -1174,7 +1307,8 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
       }  
       return `Keep going! You can continue your story or change the situation, but try to use "${w}" naturally at least once.`  
     }  
-    // 没有关联词汇时的通用环保话题回复  
+
+    // 没有关联词汇时的通用环保话题回复  
     if (nextTurn === 1) {  
       return 'That sounds like a meaningful change. How has this habit affected your daily routine?'  
     }  
@@ -1186,8 +1320,41 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
     }  
     return 'You are doing well. Feel free to keep talking, or pick another small habit and compare it with the first one.'  
   }  
-  /** 朗读任意一句英文，提供语音示范。 */  
-  function readLine(text: string) {  
+
+  /** 朗读任意一句英文，提供语音示范。 */  
+ function readLine(text: string) {
+
+  window.speechSynthesis.cancel()
+
+  const u =
+    new SpeechSynthesisUtterance(text)
+
+  const voice =
+    getBestVoice(
+      speechVoice as 'us' | 'uk'
+    )
+
+  if(voice){
+
+    u.voice = voice
+
+    u.lang =
+      voice.lang
+
+  }
+
+  u.rate =
+    speechRate
+
+  u.onstart =
+    () => setPlayingLine(true)
+
+  u.onend =
+    () => setPlayingLine(false)
+
+  window.speechSynthesis
+    .speak(u)
+} {  
     if (!('speechSynthesis' in window)) return  
     window.speechSynthesis.cancel()  
     const utterance = new SpeechSynthesisUtterance(text)  
@@ -1197,7 +1364,8 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
     utterance.onend = () => setPlayingLine(false)  
     window.speechSynthesis.speak(utterance)  
   }  
-  /** 重置对话，用当前话题的首个 AI 提问开启新一轮。 */  
+
+  /** 重置对话，用当前话题的首个 AI 提问开启新一轮。 */  
   function resetConversation() {  
     setMessages([  
       {  
@@ -1210,16 +1378,19 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
     setTurnCount(0)  
     setPlayingLine(false)  
   }  
-  useEffect(() => {  
+
+  useEffect(() => {  
     // 选中单词或话题变化时，自动重开一轮对话  
     resetConversation()  
     // eslint-disable-next-line react-hooks/exhaustive-deps  
   }, [questionEnglish])  
-  /** 发送当前输入，并生成下一条 AI 回复。 */  
+
+  /** 发送当前输入，并生成下一条 AI 回复。 */  
   function handleSend() {  
     const trimmed = draft.trim()  
     if (!trimmed) return  
-    const userMsg: ConversationMessage = {  
+
+    const userMsg: ConversationMessage = {  
       id: Date.now(),  
       role: 'user',  
       text: trimmed,  
@@ -1231,11 +1402,13 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
       role: 'ai',  
       text: aiReply,  
     }  
-    setMessages((prev) => [...prev, userMsg, aiMsg])  
+
+    setMessages((prev) => [...prev, userMsg, aiMsg])  
     setDraft('')  
     setTurnCount(nextTurn)  
   }  
-  return (  
+
+  return (  
     <section  
       id="conversation"  
       className="rounded-[22px] border border-[#eae9e2] bg-white p-5 shadow-[0_6px_24px_rgba(39,48,37,.035)] sm:p-6"  
@@ -1251,11 +1424,13 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
           PART 2  
         </span>  
       </div>  
-      <h2 className="mt-4 text-lg font-semibold tracking-tight text-[#2d4035]">  
+
+      <h2 className="mt-4 text-lg font-semibold tracking-tight text-[#2d4035]">  
         {topicTitle}  
       </h2>  
       <p className="mt-1 text-xs text-[#92938b]">{topicSubtitle}</p>  
-      <div className="mt-5 max-h-[260px] space-y-2 overflow-y-auto pr-1">  
+
+      <div className="mt-5 max-h-[260px] space-y-2 overflow-y-auto pr-1">  
         {messages.map((message) =>  
           message.role === 'ai' ? (  
             <div key={message.id} className="flex gap-3">  
@@ -1282,7 +1457,8 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
           ),  
         )}  
       </div>  
-      <div className="mt-4 border-t border-[#f0efe9] pt-3">  
+
+      <div className="mt-4 border-t border-[#f0efe9] pt-3">  
         <div className="flex flex-col gap-2 sm:flex-row sm:items-end">  
           <textarea  
             rows={2}  
@@ -1348,7 +1524,8 @@ function ConversationCard({ activeWord }: { activeWord?: Word | null }) {
     </section>  
   )  
 }  
-/**  
+
+/**  
  * 发音跟读区，提供浏览器录音能力与多句跟读及纠音示例。  
  * 会根据当前在词汇卡中选中的单词，动态把该单词的例句作为第一句跟读内容，  
  * 并允许你在本地回放刚才的录音，做自我纠音。  
@@ -1363,7 +1540,8 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
   const [audioUrl, setAudioUrl] = useState<string | null>(null)  
   /** 暂存本次录音的音频数据块。 */  
   const chunksRef = useRef<BlobPart[]>([])  
-  /** 固定示例句集合，每句包含重点词与纠音提示。 */  
+
+  /** 固定示例句集合，每句包含重点词与纠音提示。 */  
   const baseSentences = [  
     {  
       text: 'We need to find more sustainable ways to travel.',  
@@ -1384,7 +1562,8 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
       tip: 'perspective 中 per- 要弱读 /pər/，重音在第二音节 /ˈspek/。',  
     },  
   ]  
-  /** 若有当前选中单词，则优先用它的例句作为第一句。 */  
+
+  /** 若有当前选中单词，则优先用它的例句作为第一句。 */  
   const dynamicSentence =  
     activeWord != null  
       ? {  
@@ -1394,11 +1573,14 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
           tip: `跟读这句例句，特别注意单词 “${activeWord.word}” 的重音与连读。`,  
         }  
       : null  
-  const sentences = dynamicSentence ? [dynamicSentence, ...baseSentences] : baseSentences  
-  const current = sentences[currentIndex]  
+
+  const sentences = dynamicSentence ? [dynamicSentence, ...baseSentences] : baseSentences  
+
+  const current = sentences[currentIndex]  
   const isFirst = currentIndex === 0  
   const isLast = currentIndex === sentences.length - 1  
-  useEffect(() => {  
+
+  useEffect(() => {  
     // 当切换到新的词汇时，重置到第一句，并清理上一次录音  
     setCurrentIndex(0)  
     setRecording(false)  
@@ -1409,7 +1591,8 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
       return null  
     })  
   }, [activeWord])  
-  useEffect(() => {  
+
+  useEffect(() => {  
     // 组件卸载时释放录音 URL  
     return () => {  
       if (audioUrl) {  
@@ -1417,7 +1600,8 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
       }  
     }  
   }, [audioUrl])  
-  /** 开始或结束一次录音，并在结束时生成可回放音频。 */  
+
+  /** 开始或结束一次录音，并在结束时生成可回放音频。 */  
   async function toggleRecording() {  
     if (recording && recorder) {  
       recorder.stop()  
@@ -1426,20 +1610,24 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
       setNotice(`录音已完成。示例纠音：${current.tip}`)  
       return  
     }  
-    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {  
+
+    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {  
       setNotice('当前浏览器不支持录音，请尝试使用最新版 Chrome。')  
       return  
     }  
-    try {  
+
+    try {  
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true })  
       const mediaRecorder = new MediaRecorder(stream)  
-      chunksRef.current = []  
+
+      chunksRef.current = []  
       mediaRecorder.ondataavailable = (event: BlobEvent) => {  
         if (event.data && event.data.size > 0) {  
           chunksRef.current.push(event.data)  
         }  
       }  
-      mediaRecorder.onstop = () => {  
+
+      mediaRecorder.onstop = () => {  
         // 关闭麦克风流  
         stream.getTracks().forEach((track) => track.stop())  
         if (chunksRef.current.length > 0) {  
@@ -1451,7 +1639,8 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
           })  
         }  
       }  
-      mediaRecorder.start()  
+
+      mediaRecorder.start()  
       setRecorder(mediaRecorder)  
       setRecording(true)  
       setHasRecorded(false)  
@@ -1460,26 +1649,58 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
       setNotice('无法访问麦克风，请检查浏览器的麦克风权限。')  
     }  
   }  
-  /** 播放当前这次录音，帮助自我检查发音。 */  
+
+  /** 播放当前这次录音，帮助自我检查发音。 */  
   function playRecording() {  
     if (!audioUrl) return  
     const audio = new Audio(audioUrl)  
     void audio.play()  
   }  
-  /** 朗读当前示例句，提供标准发音参考。 */  
-  function speakCurrentSentence() {  
+
+  /** 朗读当前示例句，提供标准发音参考。 */  
+ function speakCurrentSentence() {
+
+  window.speechSynthesis.cancel()
+
+  const u =
+    new SpeechSynthesisUtterance(
+      current.text
+    )
+
+  const voice =
+    getBestVoice(
+      speechVoice as 'us' | 'uk'
+    )
+
+  if(voice){
+
+    u.voice = voice
+
+    u.lang =
+      voice.lang
+
+  }
+
+  u.rate =
+    speechRate
+
+  window.speechSynthesis
+    .speak(u)
+} {  
     const utterance = new SpeechSynthesisUtterance(current.text)  
     utterance.lang = 'en-US'  
     window.speechSynthesis?.speak(utterance)  
   }  
-  /** 切换到指定索引的句子，并重置提示及录音状态。 */  
+
+  /** 切换到指定索引的句子，并重置提示及录音状态。 */  
   function goToSentence(index: number) {  
     setCurrentIndex(index)  
     setRecording(false)  
     setNotice('')  
     setHasRecorded(false)  
   }  
-  return (  
+
+  return (  
     <section  
       id="practice"  
       className="rounded-[22px] border border-[#eae9e2] bg-[#29463b] p-5 text-white shadow-[0_8px_25px_rgba(30,55,43,.1)] sm:p-6"  
@@ -1492,11 +1713,13 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
           跟读练习  
         </span>  
       </div>  
-      <h2 className="mt-5 text-lg font-semibold">让每个音节都更清晰</h2>  
+
+      <h2 className="mt-5 text-lg font-semibold">让每个音节都更清晰</h2>  
       <p className="mt-1 text-xs text-[#c2cec1]">  
         按顺序跟读每一句，也可以返回前面重复练习。  
       </p>  
-      <div className="mt-5 rounded-2xl bg-white/10 px-4 py-3.5">  
+
+      <div className="mt-5 rounded-2xl bg-white/10 px-4 py-3.5">  
         <p className="text-sm leading-relaxed text-white">“{current.text}”</p>  
         <p className="mt-1.5 text-[11px] text-[#c3cfbf]">  
           重点词：  
@@ -1504,7 +1727,8 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
           {current.phonetic}  
         </p>  
       </div>  
-      <div className="mt-4 flex gap-2">  
+
+      <div className="mt-4 flex gap-2">  
         <button  
           onClick={speakCurrentSentence}  
           className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/20 px-3 py-2.5 text-xs font-semibold text-white transition hover:bg-white/10"  
@@ -1530,7 +1754,8 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
           )}  
         </button>  
       </div>  
-      {notice && (  
+
+      {notice && (  
         <p  
           aria-live="polite"  
           className="mt-3 rounded-xl bg-white/10 px-3 py-2 text-[11px] leading-relaxed text-[#e7eadf]"  
@@ -1538,7 +1763,8 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
           {notice}  
         </p>  
       )}  
-      {audioUrl && (  
+
+      {audioUrl && (  
         <div className="mt-2 flex items-center gap-2 text-[11px] text-[#c2cec1]">  
           <button  
             type="button"  
@@ -1550,7 +1776,8 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
           <span>听一遍自己的发音，再对照上方提示做微调。</span>  
         </div>  
       )}  
-      <div className="mt-3 flex items-center justify-between text-[11px] text-[#c2cec1]">  
+
+      <div className="mt-3 flex items-center justify-between text-[11px] text-[#c2cec1]">  
         <span>  
           句子 {currentIndex + 1} / {sentences.length}  
           {hasRecorded ? ' · 已完成跟读，可再次练习或切换下一句' : ''}  
@@ -1578,13 +1805,15 @@ function PronunciationCard({ activeWord }: { activeWord?: Word | null }) {
           </button>  
         </div>  
       </div>  
-      <p className="mt-3 text-[10px] leading-relaxed text-[#b8c5b6]">  
+
+      <p className="mt-3 text-[10px] leading-relaxed text-[#b8c5b6]">  
         发音识别与自动纠错需连接语音分析服务；当前提供录音入口、本地回放、标准发音参考和重点发音提示。  
       </p>  
     </section>  
   )  
 }  
-/** 页面右侧的学习进度摘要。 */  
+
+/** 页面右侧的学习进度摘要。 */  
 function ProgressCard() {  
   return (  
     <section className="rounded-[22px] border border-[#eae9e2] bg-white p-5">  
@@ -1630,7 +1859,8 @@ function ProgressCard() {
     </section>  
   )  
 }  
-/** 学习提示与剩余复习数量。 */  
+
+/** 学习提示与剩余复习数量。 */  
 function ReviewNote() {  
   return (  
     <div className="flex items-start gap-3 rounded-2xl border border-[#eee9da] bg-[#f8f5ec] p-4">  
@@ -1646,10 +1876,12 @@ function ReviewNote() {
     </div>  
   )  
 }  
-/** 雅思学习工作台主页面。 */  
+
+/** 雅思学习工作台主页面。 */  
 export default function HomePage() {  
   const [activeWordPayload, setActiveWordPayload] = useState<ActiveWordPayload | null>(null)  
-  return (  
+
+  return (  
     <main className="min-h-screen bg-[#f8f8f4] font-sans text-[#27382f]">  
       <TopBar />  
       <div className="mx-auto max-w-[1100px] px-5 pb-12 pt-8 sm:px-8 sm:pt-10">  
